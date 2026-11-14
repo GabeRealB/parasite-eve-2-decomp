@@ -201,6 +201,7 @@ GEN_COLLISION_INC = SPLAT_DIR / "gen_collision_inc.py"
 GEN_SHAPE_INC = SPLAT_DIR / "gen_shape_inc.py"
 GEN_ROOM_INC = SPLAT_DIR / "gen_room_inc.py"
 GEN_FONT_INC = SPLAT_DIR / "gen_font_inc.py"
+CHECK_SUMS = SPLAT_DIR / "check_sums.py"
 
 
 def asset_includes(version: str) -> list[tuple[Path, Path, int | str]]:
@@ -1097,7 +1098,9 @@ def write_scoped_checksum(version_dir: str, names: list[str], exe_name: str) -> 
         sys.exit(1)
     dest = Path(f"{BUILD_DIR}/{version_dir}/out/checksum.scoped.sha")
     dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    text = "\n".join(lines) + "\n"
+    if not dest.is_file() or dest.read_text(encoding="utf-8") != text:    # unchanged, the check need not run again
+        dest.write_text(text, encoding="utf-8")
     return str(dest)
 
 
@@ -1438,18 +1441,12 @@ def ninja_build(
         command=f"{LD} {ENDIAN} {OPT_FLAGS} -nostdlib --no-check-sections -Map $out.map -T $script $published -o $out $in",
     )
 
-    if PLATFORM == Platform.Windows:
-        ninja_rules_file.rule(
-            "sha256sum",
-            description="checksum",
-            command=f"cmd.exe /c {SPLAT_DIR / 'sha256sum.bat'} $in",
-        )
-    else:
-        ninja_rules_file.rule(
-            "sha256sum",
-            description="checksum",
-            command="sha256sum --ignore-missing --check $in",
-        )
+    # The images held to their checksums, the same on every platform; its output is written once all match.
+    ninja_rules_file.rule(
+        "checksum",
+        description="checksum",
+        command=f"{PYTHON} {CHECK_SUMS} $in --stamp $out",
+    )
 
     ninja_rules_file.rule(
         "asset-inc",
@@ -1836,18 +1833,14 @@ def ninja_build(
     ninja_file.build(outputs="objdiff", rule="phony", inputs="objdiff.json")
 
     version_dir = GAME_VERSIONS[game_version_idx].metadata.version_dir
-    if PLATFORM == Platform.Windows:
-        checksum_target = f"{CONFIG_DIR}/{version_dir}"
-    else:
-        checksum_target = f"{CONFIG_DIR}/{version_dir}/checksum.sha"
+    checksum_target = f"{CONFIG_DIR}/{version_dir}/checksum.sha"
 
     if scoped_names is not None:
-        # A scoped build produces only some of the outputs, and the
-        # sha256sum rule passes --ignore-missing - so checking the full
-        # list would quietly verify whichever targets happened to survive
-        # from an earlier run. Write a checksum file holding exactly the
-        # scoped targets instead, so the check covers what was just built
-        # and nothing else.
+        # A scoped build produces only some of the outputs: the full list
+        # would fail on the others, or verify whichever survived from an
+        # earlier run. Write a checksum file holding exactly the scoped
+        # targets instead, so the check covers what was just built and
+        # nothing else.
         checksum_target = write_scoped_checksum(
             version_dir,
             scoped_names,
@@ -1857,9 +1850,9 @@ def ninja_build(
     checked = f"{BUILD_DIR}/{GAME_VERSIONS[game_version_idx].metadata.version_dir}/out/checksum.ok"
     ninja_file.build(
         outputs=checked,
-        rule="sha256sum",
+        rule="checksum",
         inputs=checksum_target,
-        implicit=checksum_build_requirements,
+        implicit=checksum_build_requirements + [str(CHECK_SUMS)],
     )
     ninja_file.default(checked)
 

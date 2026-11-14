@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Hold what the editor deployed of a project's build to the checksums the ninja build is held to.
 
-    check_project_build.py DEPLOYED CHECKSUMS --executable NAME --stamp OUT
+    check_build.py DEPLOYED CHECKSUMS --executable NAME --stamp OUT
 
 DEPLOYED is the folder the editor's build writes a configuration's images to (`<project>/build/<config>/`, by
 `pe2-cli project build`), CHECKSUMS the release's `configs/<release>/checksum.sha`, whose images are named as the ninja

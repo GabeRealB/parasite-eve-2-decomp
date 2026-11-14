@@ -154030,3 +154030,22 @@ size in a header is not documentation there: it overrides the source. Aya's face
 and nothing measures them, so `aya.h` declares them unsized (`extern GpuImageUpload* gAyaMistEyesRestSequence[];`),
 and a sequence edited longer keeps its terminator. Where a header must state a size, write the definition with the
 same size rather than `[]`, so that the two are compared by eye at least; the compiler compares nothing.
+
+## A 64-bit cc1 put a constant-address store in a delay slot once in a few thousand compiles (gcc-psx, 2026-11-14)
+
+Problem: one full build failed the checksum on `actor_356100` alone, and every rebuild after it matched. The unit's
+`.i` was unchanged; the build's `.c.s` had `_actorContactApplyBearingPushback`'s store to the scratchpad in a branch's
+delay slot (`#nop`, `.set noreorder`, `beq`, `sw $6,528483324`), where every other compile stores it before the branch
+and leaves the slot to the assembler. Tens of thousands of recompiles, alone or 24 at a time, and nine full rebuilds
+never made it again.
+
+Cause: GCC 2.8.1's `simple_memory_operand` (`config/mips/mips.c`) answers `case CONST_INT: return SMALL_INT (op);` -
+of the MEM, not of its address. `INTVAL` of a MEM is its pointer to the address. On the 32-bit hosts GCC 2.8.1 was
+built for, no heap pointer is within 32 KiB of 0, so a constant address was never one instruction. A cc1 built for a
+64-bit host with a 32-bit `HOST_WIDE_INT` reads the pointer's low 32 bits, which a randomizing allocator leaves in range
+about once in 65,536; the store is then length 1 and `reorg` may fill a delay slot with it. A cc1 forced to answer yes
+writes exactly the failing output.
+
+Fix: gcc-psx 2.8.1-2 answers no (`return FALSE`), as the original always did; every unit compiles as before. Any old
+GCC built for a 64-bit host may read a pointer as an integer like this: a checksum failure that a plain rebuild clears,
+with an unchanged `.i`, is the compiler's, not the source's.

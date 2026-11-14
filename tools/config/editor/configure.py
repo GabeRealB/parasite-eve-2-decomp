@@ -48,9 +48,11 @@ import project_lock  # noqa: E402
 import releases as known  # noqa: E402
 from cli import EDITOR, dist_cli  # noqa: E402
 
-# What every project holds, in the layer of the game's nodes: the PlayStation target its packages build for, and ffmpeg,
-# its movies' video files.
-EXTENSIONS = ["pe2.psx", "pe2.ffmpeg"]
+# What every project holds, in the layer of the game's nodes: the tools its packages are built with (each only the
+# programs it offers and what they are fetched from), the PlayStation target, and ffmpeg, its movies' video files. A tool
+# before what requires it.
+EXTENSIONS = ["pe2.python", "pe2.aro-cpp", "pe2.gcc-psx", "pe2.binutils-mipsel", "pe2.binutils-mipsel-maspsx", "pe2.psx",
+              "pe2.ffmpeg"]
 NODES = "game"                      # the layer of the game's nodes, `.layers/game`
 FILES = "game-files"                # the generated layer filling them, its plan `.layers/game-files.plan.jsonl`
 MOUNTS = [("packages", ROOT / "packages", True)]

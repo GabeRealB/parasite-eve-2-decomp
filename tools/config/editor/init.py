@@ -26,6 +26,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent))   # tools/config: declarations
+import build  # noqa: E402
 import declarations as declared  # noqa: E402
 import nodes  # noqa: E402
 import plan as plans  # noqa: E402
@@ -61,13 +62,19 @@ def derived_uid(path: str, taken: set[str]) -> str:
 def layer_nodes(decl: declared.Declarations, registry: dict, releases: list[str]) -> dict[str, tuple[str, dict]]:
     """Every node of the layer by its path: its uid and its table."""
     made: dict[str, tuple[str, dict]] = {}
+    # How a package's tree is built, after its template's stack: the game's build operations (`build`).
+    built = {"package": build.package_layers(), "library": build.library_layers()}
     for path, d in decl.by_path.items():
         layout = path.startswith("disc/") and path.count("/") == 2
         if layout:
             if path.split("/")[1] in releases:
                 made[path] = (d.uid, nodes.layout_node(d.table, registry))
         else:
-            made[path] = (d.uid, nodes.asset_node(path, d.table, registry, releases))
+            table = d.table
+            if table.get("template") in built:
+                table = {**table, "layers": [*built[table["template"]], *table.get("layers", [])]}
+            made[path] = (d.uid, nodes.asset_node(path, table, registry, releases))
+    made.update(build.nodes())
     return made
 
 

@@ -582,12 +582,19 @@ comments, tests or docs. Only this side knows the editor, so what pairs the two 
   `tools/peassets/`' `image_codec.py` (`texture/color.py`), `xa_codec.py`, `bs_codec.py` and `str_codec.py` do.
 - **The packages' rules**: `pe2.packages` names packages and resolves includes as `tools/config/declarations.py`
   does (`Declarations.names`, `Package.resolved`) and reads option types as `option_types.py`; `pe2.psx` writes
-  the executable header `tools/config/splat/psx_exe.py` writes, and its maspsx patches
-  (`editor/extensions/psx/patches/`) are `tools/patches/maspsx-*.patch`, rooted where its download unpacks.
-- **The toolchain's pins**: `pe2.psx`'s `[[setup]]` entries (gcc-psx, binutils-mipsel, aro-cpp, maspsx's archive) are
-  pinned again in `tools/config/fetched_tools.toml`, which `tools/config/fetch_tools.py` fetches for the decomp's build into
-  `local/tools/`: keep the two in step, so both build with the same tools while neither needs the other. The decomp
-  applies its own `tools/patches/maspsx-*.patch` to the maspsx it fetches.
+  the executable header `tools/config/splat/psx_exe.py` writes; the maspsx patches of `pe2.binutils-mipsel-maspsx`
+  (`editor/extensions/tools/binutils-mipsel-maspsx/patches/`) are `tools/patches/maspsx-*.patch`, rooted where its
+  download unpacks.
+- **The toolchain's pins**: the tool extensions' `[[setup]]` entries (`editor/extensions/tools/`: gcc-psx,
+  binutils-mipsel, aro-cpp, python, maspsx's archive) are pinned again in `tools/config/fetched_tools.toml`, which
+  `tools/config/fetch_tools.py` fetches for the decomp's build into `local/tools/`: keep the two in step, so both build
+  with the same tools while neither needs the other. The decomp applies its own `tools/patches/maspsx-*.patch` to the
+  maspsx it fetches.
+- **The game's build in the editor**: `tools/config/editor/build.py` writes the game's layer a generator node
+  (`build/ps1`) describing the matching build - each program's arguments, the flags of `cc1`, maspsx and `as` - which
+  `pe2.packages@generate` makes the package and library builds of, and gives every package node its build's layers
+  (`uid://<build/ps1>#package`, `#library`). The splat build passes the same flags (`tools/config/splat/configure.py`):
+  keep the two in step; both are held to `checksum.sha`.
 - **The project lock**: `tools/config/editor/project_lock.py` takes the editor's lock by the same file and frames
   (`project::lock`, `project::wire`); its frames are what `project::wire`'s test reads.
 - **What the Python side declares of the game's nodes**: `tools/config/editor/sounds.py declare` writes a
