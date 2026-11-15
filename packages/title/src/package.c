@@ -114,20 +114,20 @@ STATIC_ASSERT(CHROME_FULL_BRIGHTNESS % PE2_OPTION(CHROME_FADE_STEP) == 0, chrome
 
 /// Page-local V origins, in texels, of the chrome's rows: its cells.
 enum {
-    CHROME_ATLAS_V_PROMPT    = PE2_VALUE(chrome, cell, prompt, _v),
-    CHROME_ATLAS_V_COPYRIGHT = PE2_VALUE(chrome, cell, copyright, _v),
-    CHROME_ATLAS_V_CURSOR    = PE2_VALUE(chrome, cell, cursor, _v),
-    CHROME_ATLAS_V_NEW_GAME  = PE2_VALUE(chrome, cell, new_game, _v),
-    CHROME_ATLAS_V_CONTINUE  = PE2_VALUE(chrome, cell, continue, _v),
-    CHROME_ATLAS_V_OPTION    = PE2_VALUE(chrome, cell, option, _v),
-    CHROME_ROW_WIDTH         = PE2_VALUE(chrome, cell, prompt, _w),
-    CHROME_ROW_HEIGHT        = PE2_VALUE(chrome, cell, prompt, _h),
+    CHROME_ATLAS_V_PROMPT    = PE2_VALUE(chrome, derive, v, _cell, prompt),
+    CHROME_ATLAS_V_COPYRIGHT = PE2_VALUE(chrome, derive, v, _cell, copyright),
+    CHROME_ATLAS_V_CURSOR    = PE2_VALUE(chrome, derive, v, _cell, cursor),
+    CHROME_ATLAS_V_NEW_GAME  = PE2_VALUE(chrome, derive, v, _cell, new_game),
+    CHROME_ATLAS_V_CONTINUE  = PE2_VALUE(chrome, derive, v, _cell, continue),
+    CHROME_ATLAS_V_OPTION    = PE2_VALUE(chrome, derive, v, _cell, option),
+    CHROME_ROW_WIDTH         = PE2_VALUE(chrome, derive, w, _cell, prompt),
+    CHROME_ROW_HEIGHT        = PE2_VALUE(chrome, derive, h, _cell, prompt),
 };
 
 /// Every row is drawn the one size, from the page's left edge.
-#define CHROME_ROW_FITS(name)                                                                           \
-    (PE2_VALUE(chrome, cell, name, _u) == 0 && PE2_VALUE(chrome, cell, name, _w) == CHROME_ROW_WIDTH && \
-     PE2_VALUE(chrome, cell, name, _h) == CHROME_ROW_HEIGHT)
+#define CHROME_ROW_FITS(name)                                                                                           \
+    (PE2_VALUE(chrome, derive, u, _cell, name) == 0 && PE2_VALUE(chrome, derive, w, _cell, name) == CHROME_ROW_WIDTH && \
+     PE2_VALUE(chrome, derive, h, _cell, name) == CHROME_ROW_HEIGHT)
 STATIC_ASSERT(CHROME_ROW_FITS(prompt) && CHROME_ROW_FITS(copyright) && CHROME_ROW_FITS(cursor), chrome_rows_fit);
 STATIC_ASSERT(CHROME_ROW_FITS(new_game) && CHROME_ROW_FITS(continue) && CHROME_ROW_FITS(option), chrome_menu_rows_fit);
 
@@ -256,7 +256,7 @@ static void _drawChromeRow(s32 screenY, s32 atlasV, s32 brightness);
 /// cleared screen work and runs the first prompt update immediately.
 static void _initializeScreenTask(Task* task)
 {
-    enum { MENU_FILE_ID = PE2_VALUE(menu, _id) };
+    enum { MENU_FILE_ID = PE2_VALUE(menu, derive, id) };
     STATIC_ASSERT(FS_FILE_GROUP(MENU_FILE_ID) == CD_COMMAND_DISPLAY_FILE_GROUP, menu_file_is_a_display_resource);
     /// Low-31-bit mask for the spawn payload's initialization-tick countdown.
     ///
@@ -316,7 +316,7 @@ static inline void _prependChromeDrawMode(void)
 
     drawMode       = gGpuPrimCursor;
     gGpuPrimCursor = drawMode + 1;
-    setDrawTPage(drawMode, false, true, getTPage(PE2_VALUE(chrome, _depth), GPU_BLEND_ADD, PE2_VALUE(chrome, _page_x), PE2_VALUE(chrome, _page_y)));
+    setDrawTPage(drawMode, false, true, getTPage(PE2_VALUE(chrome, derive, depth), GPU_BLEND_ADD, PE2_VALUE(chrome, derive, page_x), PE2_VALUE(chrome, derive, page_y)));
     addPrim(gGpuCurrentOt, drawMode);
 }
 
@@ -342,7 +342,7 @@ static void _drawChromeRow(s32 screenY, s32 atlasV, s32 brightness)
     sprite->x0                          = -CHROME_ROW_WIDTH / 2;
     sprite->w                           = CHROME_ROW_WIDTH;
     sprite->h                           = CHROME_ROW_HEIGHT;
-    sprite->clut                        = getClut(PE2_VALUE(chrome, _palette_x), PE2_VALUE(chrome, _palette_y));
+    sprite->clut                        = getClut(PE2_VALUE(chrome, derive, palette_x), PE2_VALUE(chrome, derive, palette_y));
     GPU_PRIMITIVE_COLOR_WORD(sprite, 0) = (brightnessByte << 16) | (brightnessByte << 8) | brightnessByte;
     setlen(sprite, (sizeof(*sprite) - sizeof(sprite->tag)) / sizeof(u_long));
     sprite->u0 = 0;
@@ -428,7 +428,7 @@ static void _updateScreenTask(Task* task)
             if (gGameMainPersistentState.discNumber == GAME_MAIN_DISC_1) {
                 taskCallExit(task);
                 gDisplayState.demoScene = gameMainGetInitializationCount() + 2;
-                gDisplayState.demoScene = gDisplayState.demoScene % PE2_VALUE(demos, _count) + 1;
+                gDisplayState.demoScene = gDisplayState.demoScene % PE2_VALUE(demos, derive, count) + 1;
                 printf(_gAttractDemoStartMessage);
                 taskSpawn(TASK_BANK_SYSTEM, TASK_SYSTEM_LAUNCH_SESSION, START_SESSION_DEMO_ARG, 0);
                 gDisplayState.control.flags.imageSource = DISPLAY_IMAGE_NONE;
@@ -611,7 +611,7 @@ void titleExitTask(Task* task)
 /// this call; loading finishes asynchronously.
 static inline void _enqueueBackgroundLoad(void)
 {
-    enum { SCREEN_FILE_ID = PE2_VALUE(screen, _id) };
+    enum { SCREEN_FILE_ID = PE2_VALUE(screen, derive, id) };
     u8 fileKey[4];
     u8 fileArgs[sizeof(gCdCmdQueue.entries[0].args)];
 
@@ -658,9 +658,9 @@ static void _introMovieTask(Task* task)
         case INTRO_QUEUE_MOVIE:
             movieLocation = gGameSession->location;
             if (gGameMainPersistentState.discNumber == GAME_MAIN_DISC_2) {
-                movieLocation.view = PE2_VALUE(file, streams, intro_disc_2, _id);
+                movieLocation.view = PE2_VALUE(file, derive, id, _streams, intro_disc_2);
             } else {
-                movieLocation.view = PE2_VALUE(file, streams, intro_disc_1, _id);
+                movieLocation.view = PE2_VALUE(file, derive, id, _streams, intro_disc_1);
             }
             // Playback uses only the slot byte; the queue copies all four bytes.
             movieArgs[0] = streamFindMovieSlot(&movieLocation, 0, 0);
@@ -786,13 +786,13 @@ static void _startupTask(Task* startupTask)
 }
 
 /// The first demo's file, from which the others are found by their index.
-enum { DEMO_FIRST_FILE_ID = PE2_VALUE(demos, items, 0, _id) };
+enum { DEMO_FIRST_FILE_ID = PE2_VALUE(demos, derive, id, _items, 0) };
 
 /// Main loads a numbered demo for scenes 1 up to its fixed replay, and the title numbers them from 1.
-STATIC_ASSERT(PE2_VALUE(demos, _count) > 0 && PE2_VALUE(demos, _count) < DISPLAY_DEMO_FIXED_REPLAY, demo_count_fits_main);
+STATIC_ASSERT(PE2_VALUE(demos, derive, count) > 0 && PE2_VALUE(demos, derive, count) < DISPLAY_DEMO_FIXED_REPLAY, demo_count_fits_main);
 /// A demo's file is the first's, as many hundreds on as its index: each at index 0, one group holding them all.
-STATIC_ASSERT(PE2_VALUE(demos, _count) < 2 || PE2_VALUE(demos, _step) == 100, demos_are_a_hundred_apart);
-STATIC_ASSERT(FS_FILE_INDEX(DEMO_FIRST_FILE_ID) == 0 && FS_FILE_HUNDREDS(DEMO_FIRST_FILE_ID) + PE2_VALUE(demos, _count) <= 100,
+STATIC_ASSERT(PE2_VALUE(demos, derive, count) < 2 || PE2_VALUE(demos, derive, step) == 100, demos_are_a_hundred_apart);
+STATIC_ASSERT(FS_FILE_INDEX(DEMO_FIRST_FILE_ID) == 0 && FS_FILE_HUNDREDS(DEMO_FIRST_FILE_ID) + PE2_VALUE(demos, derive, count) <= 100,
               demos_share_a_group);
 
 void titleEnqueueAttractDemoFile(s32 demoIndex)

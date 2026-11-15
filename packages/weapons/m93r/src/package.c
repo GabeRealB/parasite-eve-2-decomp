@@ -35,14 +35,12 @@ PE2_OPTION_DEF(MOVING_READY_BLEND_FRAMES, int, 6)
 PE2_EDITOR_LABEL("Model")
 /// The model held in the player's weapon hand.
 PE2_BIND(model, model)
-PE2_BIND_ARG(model, _symbol, gM93rWeaponModel)
-PE2_VALUE(model)
+PE2_VALUE(model, symbol, gM93rWeaponModel)
 
 PE2_EDITOR_LABEL("Animation")
 /// The player's clips while the M93R is equipped, by slot.
 PE2_BIND(bank, animation_bank)
-PE2_BIND_ARG(bank, _symbol, gM93rPlayerAnimationBank)
-PE2_VALUE(bank)
+PE2_VALUE(bank, symbol, gM93rPlayerAnimationBank)
 
 /// A sound of the M93R's bank, by slot (`WEAPON_SOUND_SLOT_*`).
 #define SOUND(slot) SOUND_WEAPON(WEAPON_INDEX_M93R, (slot))

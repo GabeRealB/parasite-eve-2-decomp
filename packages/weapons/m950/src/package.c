@@ -31,14 +31,12 @@ PE2_OPTION_DEF(CANCEL_FRAMES, int, 9)
 PE2_EDITOR_LABEL("Model")
 /// The model held in the player's weapon hand.
 PE2_BIND(model, model)
-PE2_BIND_ARG(model, _symbol, gM950WeaponModel)
-PE2_VALUE(model)
+PE2_VALUE(model, symbol, gM950WeaponModel)
 
 PE2_EDITOR_LABEL("Animation")
 /// The player's clips while it is equipped, by slot.
 PE2_BIND(bank, animation_bank)
-PE2_BIND_ARG(bank, _symbol, gM950PlayerAnimationBank)
-PE2_VALUE(bank)
+PE2_VALUE(bank, symbol, gM950PlayerAnimationBank)
 
 /// A sound of the M950's bank, by slot (`WEAPON_SOUND_SLOT_*`).
 #define SOUND(slot) SOUND_WEAPON(WEAPON_INDEX_M950, (slot))

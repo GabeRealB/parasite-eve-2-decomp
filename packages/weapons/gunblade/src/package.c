@@ -53,8 +53,8 @@ static SVECTOR _gTrailEndpointOffsets[] = {
 };
 
 /// The model and the player's clips: here, as the package stores them after the data above.
-PE2_VALUE(model)
-PE2_VALUE(bank)
+PE2_VALUE(model, symbol, gGunbladeModel)
+PE2_VALUE(bank, symbol, gGunbladePlayerAnimationBank)
 
 /// Borrowed trail task receiving the ammunition selector for a deferred charge flash.
 ///
@@ -232,12 +232,10 @@ PE2_OPTION_DEF(FLASH_BOUNCING_SPARK_COLOR, int, 0x100)
 PE2_EDITOR_LABEL("Model")
 /// The model held in the player's weapon hand.
 PE2_BIND(model, model)
-PE2_BIND_ARG(model, _symbol, gGunbladeModel)
 
 PE2_EDITOR_LABEL("Animation")
 /// The player's clips while it is equipped, by slot.
 PE2_BIND(bank, animation_bank)
-PE2_BIND_ARG(bank, _symbol, gGunbladePlayerAnimationBank)
 
 /// A sound of the Gunblade's bank, by slot (`WEAPON_SOUND_SLOT_*`, or one below).
 #define SOUND(slot) SOUND_WEAPON(WEAPON_INDEX_GUNBLADE, (slot))

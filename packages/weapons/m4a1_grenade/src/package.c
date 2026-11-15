@@ -72,15 +72,12 @@ PE2_OPTION_DEF(WATER_TOWER_SURFACE_CLASS, int, 1)
 PE2_EDITOR_LABEL("Model")
 /// The model held in the player's weapon hand.
 PE2_BIND(model, model)
-PE2_BIND_ARG(model, _symbol, gM4a1GrenadeWeaponModel)
 
 PE2_EDITOR_LABEL("Animation")
 /// The player's clips while it is equipped, by slot.
 PE2_BIND(bank, animation_bank)
-PE2_BIND_ARG(bank, _symbol, gM4a1GrenadePlayerAnimationBank)
 
 PE2_BIND(grenade_model, model)
-PE2_BIND_ARG(grenade_model, _symbol, gM4a1GrenadeProjectileModel)
 
 /// A sound of the M4A1 Grenade's bank, by slot (`WEAPON_SOUND_SLOT_*`, or one below); one bank per round
 /// (`GRENADE_ROUND_*`, the variant in bits 24..27).
@@ -157,8 +154,8 @@ static inline void _playWeaponImpact(const WorldCollisionContact* weaponContacts
 }
 
 /// The model and the player's clips: here, as the package stores them after the data above.
-PE2_VALUE(model)
-PE2_VALUE(bank)
+PE2_VALUE(model, symbol, gM4a1GrenadeWeaponModel)
+PE2_VALUE(bank, symbol, gM4a1GrenadePlayerAnimationBank)
 
 /// Blast-sphere radii in game-coordinate units for the three grenade rounds.
 ///
@@ -177,7 +174,7 @@ static u16 _gBlastRadii[4] = {
 
 /// The launched grenade's model, after the data above: its material reads the weapon's 4-bit sheet as 8-bit texels
 /// (`bits`).
-PE2_VALUE(grenade_model)
+PE2_VALUE(grenade_model, symbol, gM4a1GrenadeProjectileModel)
 
 void m4a1GrenadeAttackState(Task* playerTask)
 {

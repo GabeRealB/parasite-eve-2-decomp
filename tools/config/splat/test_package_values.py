@@ -11,7 +11,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))   # tools/config: declarations
 from declarations import Declaration, Declarations  # noqa: E402
-from gen_package_values import LINE, Options, Query, Read_, Slot, Use, answer, defined, failing, reached, slot_problem, slots_of, uses  # noqa: E402
+from gen_package_values import LINE, Options, Query, Read_, Slot, Use, answer, defined, failing, reached, refused_attribute, slot_problem, slots_of, uses  # noqa: E402
 from package_tokenizers import Reader, material_clut, material_tpage, tokens  # noqa: E402
 from option_types import Types  # noqa: E402
 
@@ -31,14 +31,14 @@ class TypedOption(unittest.TestCase):
     def test_a_registered_type_reads_whole_and_by_path(self) -> None:
         text = self.TYPE + "PE2_OPTION_DEF(LEVELS, _Level[2], { { 8, 0x90, { 1, 2 } }, { -1, 0, { 3, 4 } } })\nPE2_OPTION_AT(LEVELS, 1, steps, 0)\n"
         header = options_of(text).header({"option": {"LEVELS": [{}, {"limit": 7}]}}, CONFIG)
-        for line in ("pe2_option_LEVELS { { 8, 144, { 1, 2 } }, { -1, 7, { 3, 4 } } }", "pe2_option_LEVELS_1_limit 7",
-                     "pe2_option_LEVELS_1_steps_0 3", "pe2_option_LEVELS_0_wedges 8"):
+        for line in ("pe2_option$LEVELS { { 8, 144, { 1, 2 } }, { -1, 7, { 3, 4 } } }", "pe2_option$LEVELS$1$limit 7",
+                     "pe2_option$LEVELS$1$steps$0 3", "pe2_option$LEVELS$0$wedges 8"):
             self.assertIn(f"#define {line}\n", header)
 
     def test_a_primitive_is_held_to_its_range(self) -> None:
         header = options_of("PE2_OPTION_DEF(Y, s16, -1024)\nPE2_OPTION_DEF(C, char, 200)\n").header({}, CONFIG)
-        self.assertIn("#define pe2_option_Y -1024\n", header)
-        self.assertIn("#define pe2_option_C 200\n", header)
+        self.assertIn("#define pe2_option$Y -1024\n", header)
+        self.assertIn("#define pe2_option$C 200\n", header)
         self.assertEqual(Option.wrong(self, "PE2_OPTION_DEF(Y, s16, 40000)"), "a.c:1: Y: the value is a s16, -32768 to 32767, and is 40000")
 
     def test_what_is_wrong_is_said_where(self) -> None:
@@ -61,13 +61,13 @@ class DynamicOption(unittest.TestCase):
 
     def test_its_length_is_what_the_package_sets(self) -> None:
         header = options_of(self.TEXT).header({}, CONFIG)
-        self.assertIn("#define pe2_option_WAVES { { 1, { 2, 3 } }, { 4, { 5, 6 } } }\n", header)
-        self.assertIn("#define pe2_option_WAVES_count 2\n", header)
+        self.assertIn("#define pe2_option$WAVES { { 1, { 2, 3 } }, { 4, { 5, 6 } } }\n", header)
+        self.assertIn("#define pe2_option_count$WAVES 2\n", header)
         longer = options_of(self.TEXT).header({"option": {"WAVES": [{"wedges": 9}, {}, {"wedges": 7, "steps": [8, 9]}]}}, CONFIG)
-        self.assertIn("#define pe2_option_WAVES { { 9, { 2, 3 } }, { 4, { 5, 6 } }, { 7, { 8, 9 } } }\n", longer)
-        self.assertIn("#define pe2_option_WAVES_count 3\n", longer)
+        self.assertIn("#define pe2_option$WAVES { { 9, { 2, 3 } }, { 4, { 5, 6 } }, { 7, { 8, 9 } } }\n", longer)
+        self.assertIn("#define pe2_option_count$WAVES 3\n", longer)
         shorter = options_of(self.TEXT).header({"option": {"WAVES": [{}]}}, CONFIG)
-        self.assertIn("#define pe2_option_WAVES { { 1, { 2, 3 } } }\n", shorter)
+        self.assertIn("#define pe2_option$WAVES { { 1, { 2, 3 } } }\n", shorter)
 
     def test_what_is_wrong_is_said_where(self) -> None:
         self.assertEqual(Option.wrong(self, self.TEXT, {"option": {"WAVES": []}}),
@@ -86,7 +86,7 @@ class Scanning(unittest.TestCase):
         self.assertEqual(uses(text), [Use("PE2_VALUE", ("f",), 4)])
 
     def test_arguments_hold_parentheses_and_strings(self) -> None:
-        self.assertEqual(uses('PE2_BIND_ARG(a, _b, f(1, 2), "x,y")')[0].args, ("a", "_b", "f(1, 2)", '"x,y"'))
+        self.assertEqual(uses('PE2_VALUE(a, b, f(1, 2), "x,y")')[0].args, ("a", "b", "f(1, 2)", '"x,y"'))
 
     def test_a_use_runs_over_lines_and_the_next_is_counted(self) -> None:
         found = uses("PE2_VALUE(\n  a,\n  b)\nPE2_VALUE(c)")
@@ -105,9 +105,17 @@ class Scanning(unittest.TestCase):
 
 class Macros(unittest.TestCase):
     def test_a_read_is_named_as_pe2_value_pastes_it(self) -> None:
-        self.assertEqual(Read_.of(("a",)).name(), "pe2_value_a")
-        self.assertEqual(Read_.of(("a", "_height")).name(), "pe2_value_a__height")
-        self.assertEqual(Read_.of(("a", "b", "c", "_d")).name(), "pe2_value_a_b_c__d")
+        self.assertEqual(Read_.of(("a",)).name(), "pe2_value$a")
+        self.assertEqual(Read_.of(("a", "_height")).name(), "pe2_value$a$_height")
+        self.assertEqual(Read_.of(("a", "b", "c", "_d", "e")).name(), "pe2_value$a$b$c$_d$e")
+        self.assertNotEqual(Read_.of(("a", "k", "v_w")).name(), Read_.of(("a", "k_v", "w")).name())
+
+    def test_a_read_is_its_query_in_pairs_then_its_fragment(self) -> None:
+        self.assertEqual(Read_.of(("a",)).parts(), ({}, ()))
+        self.assertEqual(Read_.of(("a", "symbol", "_gA", "_cell", "p", "v")).parts(), ({"symbol": ["_gA"]}, ("cell", "p", "v")))
+        self.assertEqual(Read_.of(("a", "_count")).parts(), ({}, ("count",)))
+        with self.assertRaises(ValueError):
+            Read_.of(("a", "symbol")).parts()
 
     def test_a_failure_fires_at_its_use(self) -> None:
         self.assertEqual(failing("x", 'a "b"'), '#define x _Pragma("GCC error \\"a \\"b\\"\\"") pe2_error_x\n')
@@ -125,14 +133,14 @@ class Option(unittest.TestCase):
 
     def test_each_type_as_c_reads_it(self) -> None:
         header = options_of(self.TEXT).header({"option": {"COUNT": 31, "FLAG": True, "NAME": "a", "FINISH": "gloss"}}, CONFIG)
-        for line in ("pe2_option_COUNT 31", "pe2_option_FLAG 1", 'pe2_option_NAME "a"', "pe2_option_FINISH 1",
-                     "pe2_option_FINISH_is_matte 0", "pe2_option_FINISH_is_gloss 1"):
+        for line in ("pe2_option$COUNT 31", "pe2_option$FLAG 1", 'pe2_option$NAME "a"', "pe2_option$FINISH 1",
+                     "pe2_option_is$FINISH$matte 0", "pe2_option_is$FINISH$gloss 1"):
             self.assertIn(f"#define {line}\n", header)
 
     def test_a_default_is_what_a_package_does_not_set(self) -> None:
         text = 'PE2_OPTION_DEF(T, int, 900)\nPE2_OPTION_DEF(Y, int, 0x38)\nPE2_OPTION_DEF(N, int, -1)\nPE2_OPTION_DEF(B, bool, true)\nPE2_OPTION_DEF(S, string, "a")\n'
         header = options_of(text).header({"option": {"T": 600}}, CONFIG)
-        for line in ("pe2_option_T 600", "pe2_option_Y 56", "pe2_option_N -1", "pe2_option_B 1", 'pe2_option_S "a"'):
+        for line in ("pe2_option$T 600", "pe2_option$Y 56", "pe2_option$N -1", "pe2_option$B 1", 'pe2_option$S "a"'):
             self.assertIn(f"#define {line}\n", header)
         self.assertNotIn("pe2_unset_", header)
         self.assertEqual(self.wrong("PE2_OPTION_DEF(T, int, fast)"), "a.c:1: T is int, and its default is fast")
@@ -141,15 +149,15 @@ class Option(unittest.TestCase):
 
     def test_one_with_no_value_divides_by_zero_and_says_so_past_the_first_pass(self) -> None:
         header = options_of("PE2_OPTION_DEF(COUNT, int)\n").header({}, CONFIG)
-        self.assertIn("#define pe2_option_COUNT (0/pe2_unset_COUNT)\n", header)
+        self.assertIn("#define pe2_option$COUNT (0/pe2_unset_COUNT)\n", header)
         before, after = header.split("#ifndef PE2_FIRST_PASS\n")
         self.assertNotIn("pe2_error", before)
         self.assertIn("COUNT has no value on this package", after)
 
     def test_the_config_is_named_and_tested(self) -> None:
         header = options_of("").header({}, CONFIG)
-        self.assertIn('#define pe2_config_release "USA"\n#define pe2_config_release_is_USA 1\n', header)
-        self.assertIn('#define pe2_config_target "psx"\n#define pe2_config_target_is_psx 1\n', header)
+        self.assertIn('#define pe2_config$release "USA"\n#define pe2_config_is$release$USA 1\n', header)
+        self.assertIn('#define pe2_config$target "psx"\n#define pe2_config_is$target$psx 1\n', header)
 
     def wrong(self, text: str, fields: dict | None = None) -> str:
         with self.assertRaises(SystemExit) as raised:
@@ -168,16 +176,20 @@ class Option(unittest.TestCase):
 
 
 class Slots(unittest.TestCase):
-    def test_args_are_kept_by_their_path(self) -> None:
-        slots, reads, _ = slots_of(["PE2_BIND(a, model) PE2_BIND_ARG(a, _symbol, gA) PE2_BIND_ARG(a, b, _symbol, gB) PE2_VALUE(a) PE2_VALUE(a, _seam)"])
+    def test_a_read_gives_how_its_value_is_made(self) -> None:
+        slots, reads, _ = slots_of(["PE2_BIND(a, model) PE2_VALUE(a, symbol, gA) PE2_VALUE(a, _seam)"])
         self.assertEqual(slots["a"].type, "model")
-        self.assertEqual(slots["a"].args, {((), "symbol"): ["gA"], (("b",), "symbol"): ["gB"]})
-        self.assertEqual({read.name() for read in reads}, {"pe2_value_a", "pe2_value_a__seam"})
+        self.assertEqual({read.name() for read in reads}, {"pe2_value$a$symbol$gA", "pe2_value$a$_seam"})
+
+    def test_a_slot_saying_of_itself_what_no_slot_says_is_refused_naming_what_one_may(self) -> None:
+        self.assertIsNone(refused_attribute("a", Slot("model", {"self", "hidden"})))
+        self.assertEqual(refused_attribute("a", Slot("model", {"hiden"})), "a: there is no attribute hiden; there is self, hidden")
 
     def test_a_slot_says_what_it_is_after_its_type_and_a_query_is_named_as_pasted(self) -> None:
-        slots, _, queries = slots_of(["PE2_BIND(self, package, _self, _hidden) PE2_BIND(file, file) PE2_QUERY(file, contains, self)"])
+        slots, _, queries = slots_of(["PE2_BIND(self, package, self, hidden) PE2_BIND(a, model, hiden) PE2_BIND(file, file) PE2_QUERY(file, contains, self)"])
         self.assertEqual((slots["self"].type, slots["self"].attributes), ("package", {"self", "hidden"}))
-        self.assertEqual([query.name() for query in queries], ["pe2_query_file_contains_self"])
+        self.assertEqual(refused_attribute("a", slots["a"]), "a: there is no attribute hiden; there is self, hidden")
+        self.assertEqual([query.name() for query in queries], ["pe2_query$file$contains$self"])
 
 
 def tree(root: Path, text: str) -> Declarations:
@@ -261,6 +273,7 @@ class Tokens(unittest.TestCase):
         self.assertEqual(self.said(by["a/body"], None, {}), "it needs symbol")
         self.assertEqual(self.said(by["a/prefab"], None, {"symbol": ["g"]}), "it needs member")
         self.assertEqual(self.said(by["a/vram"], None, {}), "nothing tokenizes a vram_slot")
+        self.assertEqual(self.said(by["a/body"], None, {"symbl": ["g"]}), "it takes no symbl: it takes derive, symbol")
 
     def test_an_image_is_read_by_its_declaration(self) -> None:
         sheet = self.declared.by_path["a/sheet"]
@@ -268,12 +281,12 @@ class Tokens(unittest.TestCase):
         self.assertEqual(tokens(self.reader, sheet, "height", {}), "256")
 
     def test_a_member_is_a_model_read_from_the_prefab(self) -> None:
-        node, reads_as, args = reached(self.declared, "uid://p#outfit/casual/body", ())
+        node, reads_as, args = reached(self.declared, "uid://p/outfit/casual/body", ())
         self.assertEqual((node.path, reads_as, args), ("a/prefab", "model", {"member": ["outfit/casual/body"]}))
         self.assertEqual(self.reader.member(node, "outfit/casual/body").path, "a/body")
 
     def test_a_slot_is_what_fills_it(self) -> None:
-        bound = {"body": "uid://p#outfit/casual/body", "eyes": "uid://s"}
+        bound = {"body": "uid://p/outfit/casual/body", "eyes": "uid://s"}
         self.assertIsNone(slot_problem(self.declared, bound, "body", "model"))
         self.assertIsNone(slot_problem(self.declared, bound, "eyes", "image"))
         self.assertEqual(slot_problem(self.declared, bound, "eyes", "model"), "eyes is declared model, and what fills it is image")

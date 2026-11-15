@@ -168,7 +168,7 @@ template = "material"
 shader = "textured"
 surface = "opaque"
 blend = "add"
-main = { uid = "uid://11xizcvgfpstc", path = "res://weapons/m4a1_pyke/texture.node", output = "cells/body@default" }
+main = { uid = "uid://11xizcvgfpstc", path = "res://weapons/m4a1_pyke/texture.node", output = "cells/body", query = { palette = "default" } }
 
 [model]
 uid = "uid://1ntph7vhz4ny7"

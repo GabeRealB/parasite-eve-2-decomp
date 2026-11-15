@@ -240,7 +240,7 @@ template = "material"
 shader = "textured"
 surface = "opaque"
 blend = "add"
-main = { uid = "uid://7gmlhblwc2a7", path = "res://weapons/mm1/texture.node", output = "cells/body@default" }
+main = { uid = "uid://7gmlhblwc2a7", path = "res://weapons/mm1/texture.node", output = "cells/body", query = { palette = "default" } }
 
 [grenade_model]
 uid = "uid://jh2rvt8x4gfp"
@@ -290,7 +290,7 @@ template = "material"
 shader = "textured"
 surface = "opaque"
 blend = "mix"
-main = { uid = "uid://7gmlhblwc2a7", path = "res://weapons/mm1/texture.node", output = "cells/body@default" }
+main = { uid = "uid://7gmlhblwc2a7", path = "res://weapons/mm1/texture.node", output = "cells/body", query = { palette = "default" } }
 
 [model]
 uid = "uid://sko4uwk7xz9v"

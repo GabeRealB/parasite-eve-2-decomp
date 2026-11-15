@@ -44,21 +44,19 @@ PE2_EDITOR_LABEL("Model")
 /// The model held in the player's weapon hand.
 PE2_BIND(model, model)
 #if PE2_OPTION(WEAPON_INDEX) == WEAPON_INDEX_SP12
-PE2_BIND_ARG(model, _symbol, gSp12WeaponModel)
+PE2_VALUE(model, symbol, gSp12WeaponModel)
 #else
-PE2_BIND_ARG(model, _symbol, gPa3WeaponModel)
+PE2_VALUE(model, symbol, gPa3WeaponModel)
 #endif
-PE2_VALUE(model)
 
 PE2_EDITOR_LABEL("Animation")
 /// The player's clips while it is equipped, by slot.
 PE2_BIND(bank, animation_bank)
 #if PE2_OPTION(WEAPON_INDEX) == WEAPON_INDEX_SP12
-PE2_BIND_ARG(bank, _symbol, gSp12PlayerAnimationBank)
+PE2_VALUE(bank, symbol, gSp12PlayerAnimationBank)
 #else
-PE2_BIND_ARG(bank, _symbol, gPa3PlayerAnimationBank)
+PE2_VALUE(bank, symbol, gPa3PlayerAnimationBank)
 #endif
-PE2_VALUE(bank)
 
 /// A sound of the bank of the weapon being built, by slot (`WEAPON_SOUND_SLOT_*`, `SHOTGUN_SOUND_SLOT_*`, or one below).
 #define SOUND(slot) SOUND_WEAPON(PE2_OPTION(WEAPON_INDEX), (slot))

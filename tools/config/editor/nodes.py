@@ -59,10 +59,12 @@ def is_reference(item) -> bool:
 
 
 def uids_alone(item):
-    """References - `{ uid, path = "res://..." [, output] }` - as their uids alone, everywhere."""
+    """References - `{ uid, path = "res://..." [, output] [, query] [, fragment] }` - as their uids alone, everywhere,
+    written as the editor reads them: `uid://<uid>[/<output>][?<key>=<value>[&...]][#<fragment>]`."""
     if is_reference(item):
-        output = item.get("output")
-        return item["uid"] + (f"#{output}" if output else "")
+        output, query, fragment = item.get("output"), item.get("query") or {}, item.get("fragment")
+        asked = "&".join(f"{key}={value}" for key, value in query.items())
+        return item["uid"] + (f"/{output}" if output else "") + (f"?{asked}" if asked else "") + (f"#{fragment}" if fragment else "")
     if isinstance(item, dict):
         return {k: uids_alone(v) for k, v in item.items()}
     if isinstance(item, list):

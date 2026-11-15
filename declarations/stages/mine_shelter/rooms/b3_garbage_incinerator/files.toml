@@ -1003,7 +1003,7 @@ pages = [
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://8hu6rvh17qqg", path = "res://stages/mine_shelter/rooms/b3_garbage_incinerator/views/view26.node", output = "palettes/row_0.view35" } },
+    { palette = { uid = "uid://8hu6rvh17qqg", path = "res://stages/mine_shelter/rooms/b3_garbage_incinerator/views/view26.node", output = "palettes/row_0_view35" } },
 ]
 upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
 
@@ -1067,7 +1067,7 @@ pages = [
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://zq87vo2u81c5", path = "res://stages/mine_shelter/rooms/b3_garbage_incinerator/views/view28.node", output = "palettes/row_0.view37" } },
+    { palette = { uid = "uid://zq87vo2u81c5", path = "res://stages/mine_shelter/rooms/b3_garbage_incinerator/views/view28.node", output = "palettes/row_0_view37" } },
 ]
 upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
 

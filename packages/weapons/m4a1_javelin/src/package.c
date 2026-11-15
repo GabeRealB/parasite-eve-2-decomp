@@ -76,12 +76,10 @@ PE2_OPTION_DEF(CONTACT_FLASH_SIZE, int, 512)
 PE2_EDITOR_LABEL("Model")
 /// The model held in the player's weapon hand.
 PE2_BIND(model, model)
-PE2_BIND_ARG(model, _symbol, gM4a1JavelinWeaponModel)
 
 PE2_EDITOR_LABEL("Animation")
 /// The player's clips while it is equipped, by slot.
 PE2_BIND(bank, animation_bank)
-PE2_BIND_ARG(bank, _symbol, gM4a1JavelinPlayerAnimationBank)
 
 /// A sound of the M4A1 Javelin's bank, by slot (`WEAPON_SOUND_SLOT_*`, or one below).
 #define SOUND(slot) SOUND_WEAPON(WEAPON_INDEX_M4A1_JAVELIN, (slot))
@@ -174,8 +172,8 @@ static u16 _gBeamSegmentFlags[] = {
 static u16 _gBeamFadeColours[] = { 0x12, 0x124, 0x248, 0x36C };
 
 /// The model and the player's clips: here, as the package stores them after the data above.
-PE2_VALUE(model)
-PE2_VALUE(bank)
+PE2_VALUE(model, symbol, gM4a1JavelinWeaponModel)
+PE2_VALUE(bank, symbol, gM4a1JavelinPlayerAnimationBank)
 
 /// Cached screen direction shared by visible segments of the airborne guide beam.
 ///

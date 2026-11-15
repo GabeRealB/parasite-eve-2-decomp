@@ -56,12 +56,10 @@ PE2_OPTION_DEF(TRAIL_LIFETIME_FRAMES, int, 13)
 PE2_EDITOR_LABEL("Model")
 /// The model held in the player's weapon hand.
 PE2_BIND(model, model)
-PE2_BIND_ARG(model, _symbol, gM4a1BayonetWeaponModel)
 
 PE2_EDITOR_LABEL("Animation")
 /// The player's clips while it is equipped, by slot.
 PE2_BIND(bank, animation_bank)
-PE2_BIND_ARG(bank, _symbol, gM4a1BayonetPlayerAnimationBank)
 
 /// A sound of the M4A1 Bayonet's bank, by slot (`WEAPON_SOUND_SLOT_*`, or one below).
 #define SOUND(slot) SOUND_WEAPON(WEAPON_INDEX_M4A1_BAYONET, (slot))
@@ -96,8 +94,8 @@ static SVECTOR _gTrailTipOffset[1] = { { 0, 0x0300, 0x0040, 0 } };
 static SVECTOR _gTrailNearOffset = { 0, 0x0180, 0x0040, 0 };
 
 /// The model and the player's clips: here, as the package stores them after the data above.
-PE2_VALUE(model)
-PE2_VALUE(bank)
+PE2_VALUE(model, symbol, gM4a1BayonetWeaponModel)
+PE2_VALUE(bank, symbol, gM4a1BayonetPlayerAnimationBank)
 
 static GfxCoord _gBladeTrailFirstHistory[8]  = { 0 };
 static GfxCoord _gBladeTrailSecondHistory[8] = { 0 };

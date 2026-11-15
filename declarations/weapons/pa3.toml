@@ -239,7 +239,7 @@ template = "material"
 shader = "textured"
 surface = "opaque"
 blend = "mix"
-main = { uid = "uid://3wocbnkcxwgv", path = "res://weapons/pa3/texture.node", output = "cells/body@default" }
+main = { uid = "uid://3wocbnkcxwgv", path = "res://weapons/pa3/texture.node", output = "cells/body", query = { palette = "default" } }
 
 [model]
 uid = "uid://jreojj7ljyvk"

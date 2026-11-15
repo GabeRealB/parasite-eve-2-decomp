@@ -150,7 +150,7 @@ template = "material"
 shader = "textured"
 surface = "opaque"
 blend = "add"
-main = { uid = "uid://r83olx2s5cxz", path = "res://weapons/m4a1_bayonet/texture.node", output = "cells/body@default" }
+main = { uid = "uid://r83olx2s5cxz", path = "res://weapons/m4a1_bayonet/texture.node", output = "cells/body", query = { palette = "default" } }
 
 [model]
 uid = "uid://e044tvyv3w12"

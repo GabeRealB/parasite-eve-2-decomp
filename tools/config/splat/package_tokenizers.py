@@ -398,6 +398,11 @@ def tokens(reader: Reader, node: Declaration, derived: str | None, args: Args) -
     tokenizer = TOKENIZERS.get(type_of(node))
     if tokenizer is None:
         raise ValueError(f"nothing tokenizes a {type_of(node)}")
+    # What a read asks by, the tokenizer has to take: its entries' args, besides `derive`.
+    takes = sorted({arg for entry in [tokenizer.whole, *tokenizer.derived.values()] if entry for arg in entry.args})
+    unknown = next((key for key in sorted(args) if key not in takes), None)
+    if unknown:
+        raise ValueError(f"it takes no {unknown}: it takes {', '.join(['derive', *takes])}")
     entry = tokenizer.derived.get(derived) if derived else tokenizer.whole
     if entry is None:
         if derived is None:

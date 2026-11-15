@@ -54,14 +54,12 @@ PE2_OPTION_DEF(SHOT_DELAY_FRAMES, int, 2)
 PE2_EDITOR_LABEL("Model")
 /// The model held in the player's weapon hand.
 PE2_BIND(model, model)
-PE2_BIND_ARG(model, _symbol, gM249WeaponModel)
-PE2_VALUE(model)
+PE2_VALUE(model, symbol, gM249WeaponModel)
 
 PE2_EDITOR_LABEL("Animation")
 /// The player's clips while it is equipped, by slot.
 PE2_BIND(bank, animation_bank)
-PE2_BIND_ARG(bank, _symbol, gM249PlayerAnimationBank)
-PE2_VALUE(bank)
+PE2_VALUE(bank, symbol, gM249PlayerAnimationBank)
 
 /// A sound of the M249's bank, by slot (`WEAPON_SOUND_SLOT_*`).
 #define SOUND(slot) SOUND_WEAPON(WEAPON_INDEX_M249, (slot))

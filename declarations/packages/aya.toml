@@ -4,11 +4,11 @@
 uid = "uid://pkq6zctcq1as"
 template = "package"
 sources.private = ["src/package.c"]
-bind.hand_left_open = "uid://vinvx0m1i1zv#outfit/mist/stored_hand_left"
-bind.hand_left_closed = "uid://vinvx0m1i1zv#outfit/mist/hand_left"
-bind.hand_right_open = "uid://vinvx0m1i1zv#outfit/mist/stored_hand_right"
-bind.hand_right_closed = "uid://vinvx0m1i1zv#outfit/mist/hand_right"
-bind.body = "uid://vinvx0m1i1zv#outfit/mist/body"
+bind.hand_left_open = "uid://vinvx0m1i1zv/outfit/mist/stored_hand_left"
+bind.hand_left_closed = "uid://vinvx0m1i1zv/outfit/mist/hand_left"
+bind.hand_right_open = "uid://vinvx0m1i1zv/outfit/mist/stored_hand_right"
+bind.hand_right_closed = "uid://vinvx0m1i1zv/outfit/mist/hand_right"
+bind.body = "uid://vinvx0m1i1zv/outfit/mist/body"
 bind.eyes_open = { uid = "uid://wdmdjpvyovur", path = "res://characters/aya/mist/eyes_open.node" }
 bind.eyes_half_closed = { uid = "uid://16y82c6qbdb33", path = "res://characters/aya/mist/eyes_half_closed.node" }
 bind.eyes_closed = { uid = "uid://hly3xgviep0o", path = "res://characters/aya/mist/eyes_closed.node" }
@@ -26,11 +26,11 @@ link_script = "psx/link.ld"
 uid = "uid://gz0onrpki7ki"
 template = "package"
 sources.private = ["src/package.c"]
-bind.body = "uid://vinvx0m1i1zv#outfit/dryfield/body"
-bind.hand_left_open = "uid://vinvx0m1i1zv#outfit/dryfield/stored_hand_left"
-bind.hand_left_closed = "uid://vinvx0m1i1zv#outfit/dryfield/hand_left"
-bind.hand_right_open = "uid://vinvx0m1i1zv#outfit/dryfield/stored_hand_right"
-bind.hand_right_closed = "uid://vinvx0m1i1zv#outfit/dryfield/hand_right"
+bind.body = "uid://vinvx0m1i1zv/outfit/dryfield/body"
+bind.hand_left_open = "uid://vinvx0m1i1zv/outfit/dryfield/stored_hand_left"
+bind.hand_left_closed = "uid://vinvx0m1i1zv/outfit/dryfield/hand_left"
+bind.hand_right_open = "uid://vinvx0m1i1zv/outfit/dryfield/stored_hand_right"
+bind.hand_right_closed = "uid://vinvx0m1i1zv/outfit/dryfield/hand_right"
 bind.eyes_open = { uid = "uid://1zmsq0rqx0gu", path = "res://characters/aya/dryfield/eyes_open.node" }
 bind.eyes_half_closed = { uid = "uid://zb8ivzhp5t0w", path = "res://characters/aya/dryfield/eyes_half_closed.node" }
 bind.eyes_closed = { uid = "uid://klal2y9l8ael", path = "res://characters/aya/dryfield/eyes_closed.node" }
@@ -49,10 +49,10 @@ link_script = "psx/link.ld"
 uid = "uid://1poz67b78tdpm"
 template = "package"
 sources.private = ["src/package.c"]
-bind.body = "uid://vinvx0m1i1zv#outfit/akropolis/body"
-bind.hand_left_both = "uid://vinvx0m1i1zv#outfit/akropolis/hand_left"
-bind.hand_right_open = "uid://vinvx0m1i1zv#outfit/akropolis/stored_hand_right"
-bind.hand_right_closed = "uid://vinvx0m1i1zv#outfit/akropolis/hand_right"
+bind.body = "uid://vinvx0m1i1zv/outfit/akropolis/body"
+bind.hand_left_both = "uid://vinvx0m1i1zv/outfit/akropolis/hand_left"
+bind.hand_right_open = "uid://vinvx0m1i1zv/outfit/akropolis/stored_hand_right"
+bind.hand_right_closed = "uid://vinvx0m1i1zv/outfit/akropolis/hand_right"
 bind.eyes_open = { uid = "uid://11qcitnj36yhn", path = "res://characters/aya/akropolis/eyes_open.node" }
 bind.eyes_half_closed = { uid = "uid://jqj9ppjaox1", path = "res://characters/aya/akropolis/eyes_half_closed.node" }
 bind.eyes_closed = { uid = "uid://rr9dfll5tpb9", path = "res://characters/aya/akropolis/eyes_closed.node" }
@@ -71,11 +71,11 @@ link_script = "psx/link.ld"
 uid = "uid://18drk5dg73b83"
 template = "package"
 sources.private = ["src/package.c"]
-bind.hand_left_open = "uid://vinvx0m1i1zv#outfit/range/stored_hand_left"
-bind.hand_left_closed = "uid://vinvx0m1i1zv#outfit/range/hand_left"
-bind.hand_right_open = "uid://vinvx0m1i1zv#outfit/range/stored_hand_right"
-bind.hand_right_closed = "uid://vinvx0m1i1zv#outfit/range/hand_right"
-bind.body = "uid://vinvx0m1i1zv#outfit/range/body"
+bind.hand_left_open = "uid://vinvx0m1i1zv/outfit/range/stored_hand_left"
+bind.hand_left_closed = "uid://vinvx0m1i1zv/outfit/range/hand_left"
+bind.hand_right_open = "uid://vinvx0m1i1zv/outfit/range/stored_hand_right"
+bind.hand_right_closed = "uid://vinvx0m1i1zv/outfit/range/hand_right"
+bind.body = "uid://vinvx0m1i1zv/outfit/range/body"
 bind.eyes_open = { uid = "uid://wdmdjpvyovur", path = "res://characters/aya/mist/eyes_open.node" }
 bind.eyes_half_closed = { uid = "uid://16y82c6qbdb33", path = "res://characters/aya/mist/eyes_half_closed.node" }
 bind.eyes_closed = { uid = "uid://hly3xgviep0o", path = "res://characters/aya/mist/eyes_closed.node" }

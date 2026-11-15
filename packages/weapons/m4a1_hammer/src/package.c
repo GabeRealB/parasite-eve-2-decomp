@@ -82,12 +82,10 @@ PE2_OPTION_DEF(IMPACT_LIFETIME, int, 25)
 PE2_EDITOR_LABEL("Model")
 /// The model held in the player's weapon hand.
 PE2_BIND(model, model)
-PE2_BIND_ARG(model, _symbol, gM4a1HammerModel)
 
 PE2_EDITOR_LABEL("Animation")
 /// The player's clips while it is equipped, by slot.
 PE2_BIND(bank, animation_bank)
-PE2_BIND_ARG(bank, _symbol, gM4a1HammerPlayerAnimationBank)
 
 /// A sound of the M4A1 Hammer's bank, by slot (`WEAPON_SOUND_SLOT_*`, or one below).
 #define SOUND(slot) SOUND_WEAPON(WEAPON_INDEX_M4A1_HAMMER, (slot))
@@ -432,8 +430,8 @@ void m4a1HammerImpactFlashTask(Task* task)
 #include <effects/beam_strip/draw.inc.c>
 
 /// The model and the player's clips: here, as the package stores them after the data above.
-PE2_VALUE(model)
-PE2_VALUE(bank)
+PE2_VALUE(model, symbol, gM4a1HammerModel)
+PE2_VALUE(bank, symbol, gM4a1HammerPlayerAnimationBank)
 
 void m4a1HammerAttackState(Task* playerTask)
 {

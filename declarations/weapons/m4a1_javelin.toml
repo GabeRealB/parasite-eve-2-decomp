@@ -272,7 +272,7 @@ template = "material"
 shader = "textured"
 surface = "opaque"
 blend = "add"
-main = { uid = "uid://hrsm4u7pwwtu", path = "res://weapons/m4a1_javelin/texture.node", output = "cells/body@default" }
+main = { uid = "uid://hrsm4u7pwwtu", path = "res://weapons/m4a1_javelin/texture.node", output = "cells/body", query = { palette = "default" } }
 
 [model]
 uid = "uid://45afihoe7e99"

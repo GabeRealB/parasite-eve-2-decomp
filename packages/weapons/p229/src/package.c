@@ -43,12 +43,10 @@ PE2_OPTION_DEF(PRIMARY_COOLDOWN_FRAMES, int, 0xC)
 PE2_EDITOR_LABEL("Model")
 /// The model held in the player's weapon hand.
 PE2_BIND(model, model)
-PE2_BIND_ARG(model, _symbol, gP229WeaponModel)
 
 PE2_EDITOR_LABEL("Animation")
 /// The player's clips while it is equipped, by slot.
 PE2_BIND(bank, animation_bank)
-PE2_BIND_ARG(bank, _symbol, gP229PlayerAnimationBank)
 
 /// A sound of the P229's bank, by slot (`WEAPON_SOUND_SLOT_*`, or one below).
 #define SOUND(slot) SOUND_WEAPON(WEAPON_INDEX_P229, (slot))
@@ -78,8 +76,8 @@ static s16 _gMuzzleFlashAngles[MUZZLE_FLASH_STREAK_COUNT];
 DEFINE_ALIAS(_muzzleFlashTask, p229MuzzleFlashTask);
 
 /// The model and the player's clips: here, as the package stores them after the data above.
-PE2_VALUE(model)
-PE2_VALUE(bank)
+PE2_VALUE(model, symbol, gP229WeaponModel)
+PE2_VALUE(bank, symbol, gP229PlayerAnimationBank)
 
 void p229AttackState(Task* playerTask)
 {

@@ -52,16 +52,17 @@ uid = "uid://p"
 [prefab.groups.outfit.casual.body]
 model = { slot = { uid = "uid://m", path = "res://c/model.node" } }
 """})
-        self.assertEqual(declared.holding("uid://p#outfit/casual/body").path, "c/model")
+        self.assertEqual(declared.holding("uid://p/outfit/casual/body").path, "c/model")
         self.assertEqual(declared.holding("uid://p").path, "c/prefab")
-        self.assertEqual(uid_of("uid://p#outfit/casual/body"), ("uid://p", "outfit/casual/body"))
+        self.assertEqual(uid_of("uid://p/outfit/casual/body"), ("uid://p", "outfit/casual/body"))
+        self.assertEqual(uid_of("uid://p/tokens?symbol=g#cell/a/v"), ("uid://p", "tokens"))
 
     def test_a_reference_naming_nothing_is_a_problem(self) -> None:
         declared = tree(self.root, {"c.toml": '[a]\nuid = "uid://1"\nslot = { uid = "uid://gone", path = "res://c/b.node" }\n'})
         self.assertEqual(declared.problems(), ["c/a: uid://gone names nothing"])
 
     def test_a_text_naming_nothing_is_a_problem_too(self) -> None:
-        declared = tree(self.root, {"c.toml": '[a]\nuid = "uid://1"\nbind.x = "uid://gone#outfit/a"\n'})
+        declared = tree(self.root, {"c.toml": '[a]\nuid = "uid://1"\nbind.x = "uid://gone/outfit/a"\n'})
         self.assertEqual(declared.problems(), ["c/a: uid://gone names nothing"])
 
     def test_a_uid_twice_is_a_problem(self) -> None:

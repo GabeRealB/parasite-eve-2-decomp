@@ -41,28 +41,13 @@ PE2_OPTION_DEF(SHOT_COOLDOWN_FRAMES, int, 40)
 PE2_EDITOR_LABEL("Model")
 /// The model held in the player's weapon hand.
 PE2_BIND(model, model)
-#if PE2_OPTION(LAUNCHER) == 1
-PE2_BIND_ARG(model, _symbol, gMm1WeaponModel)
-#else
-PE2_BIND_ARG(model, _symbol, gGrenadePistolWeaponModel)
-#endif
 
 PE2_EDITOR_LABEL("Animation")
 /// The player's clips while it is equipped, by slot.
 PE2_BIND(bank, animation_bank)
-#if PE2_OPTION(LAUNCHER) == 1
-PE2_BIND_ARG(bank, _symbol, gMm1PlayerAnimationBank)
-#else
-PE2_BIND_ARG(bank, _symbol, gGrenadePistolPlayerAnimationBank)
-#endif
 
 /// The launched grenade's model.
 PE2_BIND(grenade_model, model)
-#if PE2_OPTION(LAUNCHER) == 1
-PE2_BIND_ARG(grenade_model, _symbol, gMm1ShellModel)
-#else
-PE2_BIND_ARG(grenade_model, _symbol, gGrenadePistolShellModel)
-#endif
 
 /// A sound of the bank of the launcher being built, by slot (`WEAPON_SOUND_SLOT_*`, or one below).
 #define SOUND(slot) SOUND_WEAPON(WEAPON_INDEX, (slot))
@@ -82,8 +67,13 @@ static void _launcherGrenadeSpawn(Task* task);
 #define WEAPON_INDEX (WEAPON_INDEX_GRENADE_PISTOL + (PE2_OPTION(LAUNCHER)))
 
 /// The model and the player's clips: here, as the package stores them after the data above.
-PE2_VALUE(model)
-PE2_VALUE(bank)
+#if PE2_OPTION(LAUNCHER) == 1
+PE2_VALUE(model, symbol, gMm1WeaponModel)
+PE2_VALUE(bank, symbol, gMm1PlayerAnimationBank)
+#else
+PE2_VALUE(model, symbol, gGrenadePistolWeaponModel)
+PE2_VALUE(bank, symbol, gGrenadePistolPlayerAnimationBank)
+#endif
 
 /// Grenade Pistol/MM1 muzzle offsets in integer launcher-local coordinates.
 ///
@@ -117,7 +107,11 @@ static u16 _gLauncherGrenadeBlastRadii[4] = {
 static u8 _gLauncherGrenadeInitialFlightDivisors[4] = { 12, 8, 0, 0 };
 
 /// The launched grenade's model.
-PE2_VALUE(grenade_model)
+#if PE2_OPTION(LAUNCHER) == 1
+PE2_VALUE(grenade_model, symbol, gMm1ShellModel)
+#else
+PE2_VALUE(grenade_model, symbol, gGrenadePistolShellModel)
+#endif
 
 void grenadePistolAttackState(Task* playerTask)
 {

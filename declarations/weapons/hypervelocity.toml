@@ -321,7 +321,7 @@ template = "material"
 shader = "textured"
 surface = "opaque"
 blend = "add"
-main = { uid = "uid://1o3hjqi9hokyq", path = "res://weapons/hypervelocity/texture.node", output = "cells/body@default" }
+main = { uid = "uid://1o3hjqi9hokyq", path = "res://weapons/hypervelocity/texture.node", output = "cells/body", query = { palette = "default" } }
 
 [hinge_model]
 uid = "uid://1fj5b5l9fwomh"
@@ -371,7 +371,7 @@ template = "material"
 shader = "textured"
 surface = "opaque"
 blend = "add"
-main = { uid = "uid://1o3hjqi9hokyq", path = "res://weapons/hypervelocity/texture.node", output = "cells/body@default" }
+main = { uid = "uid://1o3hjqi9hokyq", path = "res://weapons/hypervelocity/texture.node", output = "cells/body", query = { palette = "default" } }
 
 [root_model]
 uid = "uid://1pdb82bm1zkcv"
@@ -421,7 +421,7 @@ template = "material"
 shader = "textured"
 surface = "opaque"
 blend = "add"
-main = { uid = "uid://1o3hjqi9hokyq", path = "res://weapons/hypervelocity/texture.node", output = "cells/body@default" }
+main = { uid = "uid://1o3hjqi9hokyq", path = "res://weapons/hypervelocity/texture.node", output = "cells/body", query = { palette = "default" } }
 
 [slide_model]
 uid = "uid://62snmdelcba3"

@@ -55,7 +55,11 @@ class Writing(unittest.TestCase):
 class Nodes(unittest.TestCase):
     def test_references_are_their_uids_and_outputs(self):
         made = nodes.uids_alone({"page": {"slot": REF, "at": [0, 0]}, "p": [dict(REF, output="palettes/a")]})
-        self.assertEqual(made, {"page": {"slot": "uid://abc", "at": [0, 0]}, "p": ["uid://abc#palettes/a"]})
+        self.assertEqual(made, {"page": {"slot": "uid://abc", "at": [0, 0]}, "p": ["uid://abc/palettes/a"]})
+        asked = nodes.uids_alone(dict(REF, output="cells/b", query={"palette": "a"}))
+        self.assertEqual(asked, "uid://abc/cells/b?palette=a")
+        part = nodes.uids_alone(dict(REF, output="skeleton", fragment="joints/3"))
+        self.assertEqual(part, "uid://abc/skeleton#joints/3")
 
     def test_a_texture_is_its_source_without_what_its_import_derives(self):
         table = {

@@ -28,14 +28,21 @@ from option_types import Types, spelled  # noqa: E402
 from stage0 import Stage0  # noqa: E402
 
 KNOWN = frozenset({
-    "PE2_BIND", "PE2_BIND_ARG", "PE2_BIND_SELF", "PE2_EDITOR_LABEL", "PE2_VALUE", "PE2_QUERY",
+    "PE2_BIND", "PE2_BIND_SELF", "PE2_EDITOR_LABEL", "PE2_VALUE", "PE2_QUERY",
     "PE2_OPTION_DEF", "PE2_OPTION", "PE2_OPTION_IS", "PE2_OPTION_AT", "PE2_OPTION_COUNT", "PE2_CONFIG", "PE2_CONFIG_IS", "PE2_TYPE",
 })
 # What declares a package's slots and options, and how the editor shows them: all of it in one of the package's units,
 # whose order is the order the editor lists them in.
-DECLARING = frozenset({"PE2_BIND", "PE2_BIND_ARG", "PE2_BIND_SELF", "PE2_OPTION_DEF", "PE2_EDITOR_LABEL"})
+DECLARING = frozenset({"PE2_BIND", "PE2_BIND_SELF", "PE2_OPTION_DEF", "PE2_EDITOR_LABEL"})
+# The key of a read naming what the tokenizer derives of the value; none, the whole value.
+DERIVE = "derive"
+# The most arguments a `pe2.h` macro takes.
+ARGUMENTS = 32
 # The keys a query asks by.
 QUERIES = ("contains",)
+# What a slot may say of itself after its type: filled with the package built where the package's
+# declaration does not fill it; kept out of the editor.
+ATTRIBUTES = ("self", "hidden")
 CONFIG_KEYS = ("name", "release", "target")
 OPTION_TYPES = ("int", "bool", "string", "enum")
 UNSET = "pe2_unset_"
@@ -283,20 +290,20 @@ class Options:
             unset = f"(0/{UNSET}{name})"
             if value is None:
                 unwritten += failing(f"{UNSET}{name}", f"{name} has no value on this package")
-            header += f"#define pe2_option_{name} {value if value is not None else unset}\n"
+            header += f"#define pe2_option${name} {value if value is not None else unset}\n"
             if self.shape_of(name) is not None and value is not None:
                 shaped = self.shaped_value(name, fields)
                 if isinstance(shaped, list):
-                    header += f"#define pe2_option_{name}_count {len(shaped)}\n"
+                    header += f"#define pe2_option_count${name} {len(shaped)}\n"
                 for path, leaf in self.types.leaves(shaped):
                     if path:
-                        header += f"#define pe2_option_{name}_{'_'.join(path)} {leaf}\n"
+                        header += f"#define {joined('pe2_option', (name, *path))} {leaf}\n"
             if option.type == "enum":
                 for at, member in enumerate(option.members):
                     held = unset if value is None else str(int(value == str(at)))
-                    header += f"#define pe2_option_{name}_is_{member} {held}\n"
+                    header += f"#define pe2_option_is${name}${member} {held}\n"
         for key in CONFIG_KEYS:
-            header += f'#define pe2_config_{key} "{config[key]}"\n#define pe2_config_{key}_is_{config[key]} 1\n'
+            header += f'#define pe2_config${key} "{config[key]}"\n#define pe2_config_is${key}${config[key]} 1\n'
         # Past the first pass: there, an undefined name in `#if` is what divides by zero.
         return header + f"#ifndef PE2_FIRST_PASS\n{unwritten}#endif\n"
 
@@ -343,9 +350,8 @@ def gathered(package: Package, declarations: Declarations, target: str) -> tuple
 @dataclass
 class Slot:
     type: str | None = None
-    # What it is beside its type, after it (`_self`: filled by default with the package built; `_hidden`).
+    # What it is beside its type, after it (`self`: filled by default with the package built; `hidden`).
     attributes: set[str] = field(default_factory=set)
-    args: dict[tuple[tuple[str, ...], str], list[str]] = field(default_factory=dict)
 
 
 @dataclass(frozen=True, order=True)
@@ -356,27 +362,40 @@ class Query:
 
     def name(self) -> str:
         """The macro it reads, as `PE2_QUERY` pastes it."""
-        return f"pe2_query_{self.binding}_{self.key}" + "".join(f"_{arg}" for arg in self.args)
+        return joined("pe2_query", (self.binding, self.key, *self.args))
+
+
+def joined(prefix: str, args: tuple[str, ...]) -> str:
+    """A name `pe2.h` pastes: a prefix and arguments, joined by `$`."""
+    return "$".join((prefix, *args))
 
 
 @dataclass(frozen=True, order=True)
 class Read_:
+    """A use of a value: `PE2_VALUE(slot, key, value, ..., _part, part, ...)`."""
     binding: str
-    path: tuple[str, ...]
-    derived: str | None
+    args: tuple[str, ...]
 
     @staticmethod
     def of(args: tuple[str, ...]) -> Read_ | None:
-        if not args:
-            return None
-        path = args[1:]
-        derived = path[-1][1:] if path and path[-1].startswith("_") else None
-        return Read_(args[0], path[:-1] if derived else path, derived)
+        return Read_(args[0], tuple(args[1:])) if args else None
+
+    def parts(self) -> tuple[Args, tuple[str, ...]]:
+        """Its query and its fragment: keys with their values, in pairs, to the first argument starting with `_`, which
+        starts the fragment - each value whatever it starts with, as it always follows its key."""
+        query: Args = {}
+        at = 0
+        while at < len(self.args) and not self.args[at].startswith("_"):
+            if at + 1 >= len(self.args):
+                raise ValueError(f"{self.args[at]} is given no value")
+            query[self.args[at]] = [self.args[at + 1]]
+            at += 2
+        fragment = self.args[at:]
+        return query, (fragment[0][1:], *fragment[1:]) if fragment else ()
 
     def name(self) -> str:
         """The macro it reads, as `PE2_VALUE` pastes it."""
-        joined = "".join(f"_{word}" for word in self.path)
-        return f"pe2_value_{self.binding}{joined}" + (f"__{self.derived}" if self.derived else "")
+        return joined("pe2_value", (self.binding, *self.args))
 
 
 def slots_of(texts: list[str]) -> tuple[dict[str, Slot], set[Read_], set[Query]]:
@@ -392,7 +411,7 @@ def slots_of(texts: list[str]) -> tuple[dict[str, Slot], set[Read_], set[Query]]
             if found.name == "PE2_BIND":
                 slot = slots.setdefault(name, Slot())
                 slot.type = slot.type or (rest[0] if rest else None)
-                slot.attributes |= {word[1:] for word in rest[1:] if word.startswith("_")}
+                slot.attributes |= set(rest[1:])
             elif found.name == "PE2_QUERY" and rest:
                 slots.setdefault(name, Slot())
                 queries.add(Query(name, rest[0], tuple(rest[1:])))
@@ -401,10 +420,6 @@ def slots_of(texts: list[str]) -> tuple[dict[str, Slot], set[Read_], set[Query]]
                 read = Read_.of(found.args)
                 if read:
                     reads.add(read)
-            elif found.name == "PE2_BIND_ARG":
-                at = next((index for index, word in enumerate(rest) if word.startswith("_")), None)
-                if at is not None:
-                    slots.setdefault(name, Slot()).args[rest[:at], rest[at][1:]] = list(rest[at + 1:])
     return slots, reads, queries
 
 
@@ -420,10 +435,19 @@ def slot_problem(declarations: Declarations, bound: dict, name: str, kind: str |
     return None if own == kind else f"{name} is declared {kind}, and what fills it is {own}"
 
 
+def refused_attribute(name: str, slot: Slot) -> str | None:
+    """Why a slot is refused where it says of itself what no slot says (`hiden`), naming what a slot may say."""
+    unknown = sorted(said for said in slot.attributes if said not in ATTRIBUTES)
+    if not unknown:
+        return None
+    return f"{name}: there is no attribute {unknown[0]}; there is {', '.join(ATTRIBUTES)}"
+
+
 def said(binding: str, why: str) -> str:
     """What is wrong with a read, as the source's author is told it."""
     if why.startswith("it needs "):
-        return f"{binding} needs PE2_BIND_ARG({binding}, _{why.removeprefix('it needs ')}, <value>)"
+        arg = why.removeprefix("it needs ")
+        return f"{binding} needs {arg}: PE2_VALUE({binding}, {arg}, <value>)"
     return f"{binding}: {why}"
 
 
@@ -464,10 +488,11 @@ def values(slots: dict[str, Slot], reads: set[Read_], queries: set[Query], packa
     header = ""
     bound = bound_of(slots, package)
     for name, slot in sorted(slots.items()):
-        wrong = None if slot.type == "package" else slot_problem(reader.declarations, bound, name, slot.type)
-        header += failing(f"pe2_bind_{name}", wrong) if wrong else f"#define pe2_bind_{name}\n"
+        wrong = refused_attribute(name, slot) or (
+            None if slot.type == "package" else slot_problem(reader.declarations, bound, name, slot.type))
+        header += failing(f"pe2_bind${name}", wrong) if wrong else f"#define pe2_bind${name}\n"
     written: dict[str, Read_] = {}
-    for read in sorted(reads, key=lambda read: (read.binding, read.path, read.derived or "")):
+    for read in sorted(reads):
         name = read.name()
         if name in written:
             header += failing(name, f"{written[name]} and {read} are one name")
@@ -479,9 +504,12 @@ def values(slots: dict[str, Slot], reads: set[Read_], queries: set[Query], packa
                 raise ValueError("it has no PE2_BIND")
             if read.binding not in bound:
                 raise ValueError("nothing fills it on this package")
-            node, _, led = reached(reader.declarations, bound[read.binding], read.path)
-            args: Args = {arg: given for (path, arg), given in slot.args.items() if path == read.path}
-            header += defined(name, tokens(reader, node, read.derived, {**args, **led}))
+            if len(read.args) + 1 > ARGUMENTS:
+                raise ValueError(f"it has {len(read.args) + 1} arguments, and pe2.h takes {ARGUMENTS}")
+            args, fragment = read.parts()
+            derive = args.pop(DERIVE, [None])[0]
+            node, _, led = reached(reader.declarations, bound[read.binding], fragment)
+            header += defined(name, tokens(reader, node, derive, {**args, **led}))
         except (KeyError, ValueError) as why:
             header += failing(name, said(read.binding, str(why)))
     for query in sorted(queries):

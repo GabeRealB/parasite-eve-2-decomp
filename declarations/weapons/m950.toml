@@ -154,7 +154,7 @@ template = "material"
 shader = "textured"
 surface = "opaque"
 blend = "add"
-main = { uid = "uid://1mcmcori39oln", path = "res://weapons/m950/texture.node", output = "cells/body@default" }
+main = { uid = "uid://1mcmcori39oln", path = "res://weapons/m950/texture.node", output = "cells/body", query = { palette = "default" } }
 
 [model]
 uid = "uid://1vzgenacr5abs"

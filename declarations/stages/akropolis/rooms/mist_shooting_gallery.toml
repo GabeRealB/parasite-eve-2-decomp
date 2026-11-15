@@ -8,17 +8,17 @@ mode = "indexed_4bpp"
 size = [256, 256]
 palettes.clock_digits = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 0] }
 palettes.bullseyes = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 1] }
-cells."clock_digits.0" = { rect = [0, 0, 16, 24], palette = "clock_digits" }
-cells."clock_digits.1" = { rect = [16, 0, 16, 24], palette = "clock_digits" }
-cells."clock_digits.2" = { rect = [32, 0, 16, 24], palette = "clock_digits" }
-cells."clock_digits.3" = { rect = [48, 0, 16, 24], palette = "clock_digits" }
-cells."clock_digits.4" = { rect = [64, 0, 16, 24], palette = "clock_digits" }
-cells."clock_digits.5" = { rect = [80, 0, 16, 24], palette = "clock_digits" }
-cells."clock_digits.6" = { rect = [96, 0, 16, 24], palette = "clock_digits" }
-cells."clock_digits.7" = { rect = [112, 0, 16, 24], palette = "clock_digits" }
-cells."clock_digits.8" = { rect = [128, 0, 16, 24], palette = "clock_digits" }
-cells."clock_digits.9" = { rect = [144, 0, 16, 24], palette = "clock_digits" }
-cells."clock_digits.colon" = { rect = [160, 0, 16, 24], palette = "clock_digits" }
+cells."clock_digits_0" = { rect = [0, 0, 16, 24], palette = "clock_digits" }
+cells."clock_digits_1" = { rect = [16, 0, 16, 24], palette = "clock_digits" }
+cells."clock_digits_2" = { rect = [32, 0, 16, 24], palette = "clock_digits" }
+cells."clock_digits_3" = { rect = [48, 0, 16, 24], palette = "clock_digits" }
+cells."clock_digits_4" = { rect = [64, 0, 16, 24], palette = "clock_digits" }
+cells."clock_digits_5" = { rect = [80, 0, 16, 24], palette = "clock_digits" }
+cells."clock_digits_6" = { rect = [96, 0, 16, 24], palette = "clock_digits" }
+cells."clock_digits_7" = { rect = [112, 0, 16, 24], palette = "clock_digits" }
+cells."clock_digits_8" = { rect = [128, 0, 16, 24], palette = "clock_digits" }
+cells."clock_digits_9" = { rect = [144, 0, 16, 24], palette = "clock_digits" }
+cells."clock_digits_colon" = { rect = [160, 0, 16, 24], palette = "clock_digits" }
 cells.bullseyes = { rect = [0, 24, 128, 232], palette = "bullseyes", mode = "indexed_8bpp" }
 
 [bullseye_page.import]

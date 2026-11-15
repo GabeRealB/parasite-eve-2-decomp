@@ -175,7 +175,7 @@ template = "material"
 shader = "textured"
 surface = "opaque"
 blend = "add"
-main = { uid = "uid://pgm5vz11u2z2", path = "res://weapons/mongoose/texture.node", output = "cells/body@default" }
+main = { uid = "uid://pgm5vz11u2z2", path = "res://weapons/mongoose/texture.node", output = "cells/body", query = { palette = "default" } }
 
 [model]
 uid = "uid://13246ibt2l5sm"

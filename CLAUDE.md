@@ -104,8 +104,8 @@ implement this once each: `tools/config/declarations.py` and the editor's
 (`self`), never how a package reaches a library.
 
 **A slot can say more of itself, and the build answers questions about it.** After
-its type, `_self` fills a slot, where the declaration does not, with the package
-being built, and `_hidden` keeps it out of the editor. `PE2_QUERY(file, contains,
+its type, `self` fills a slot, where the declaration does not, with the package
+being built, and `hidden` keeps it out of the editor. `PE2_QUERY(file, contains,
 self)` is 1 or 0: whether what one slot holds names, anywhere in it, what another
 holds. A package cannot know which file holds it, as one package may sit in
 several, so `PE2_BIND_SELF(file)` binds a file and holds it, by a `STATIC_ASSERT`
@@ -113,7 +113,7 @@ on that query, to being one that names the package (`title`, whose intro ids are
 its file's streams).
 
 **A package declares its slots and options in one of its units.** Every
-`PE2_BIND`, `PE2_BIND_SELF`, `PE2_BIND_ARG`, `PE2_OPTION_DEF` and
+`PE2_BIND`, `PE2_BIND_SELF`, `PE2_OPTION_DEF` and
 `PE2_EDITOR_LABEL` of a package is in one C file it compiles - `src/package.c`
 for Aya's costumes, `src/package.c` for the title - and the editor lists them in
 the order they are written there. Never in a header (or an included `.inc.c`):
@@ -121,6 +121,20 @@ whatever includes it would read it. Both builds fail by name on a declaration
 outside the package's units and on a second unit declaring one. What reads
 them - `PE2_VALUE`, `PE2_OPTION`, `PE2_QUERY` - may be anywhere in the
 package.
+
+**A read adds a query and a fragment to its slot's reference.**
+`PE2_VALUE(slot, key, value, ..., _part, part, ...)` reads what the slot's
+reference names: after the slot, how it is written, in pairs (`symbol, gBody`:
+the name a definition is given; `derive, height`: what the value's tokenizer
+derives of it); from the first argument starting with `_`, the part read, a
+step at a time (`PE2_VALUE(chrome, derive, v, _cell, prompt)`,
+`PE2_VALUE(demos, derive, id, _items, 0)`). A value always follows its key,
+whatever it starts with. A binding names a value (asset, output, query) and
+never a part; `tokens` is never written in a reference: the package system
+asks the value's tokenizer itself. `pe2.h` pastes every name it reads with `$`
+(`pe2_value$chrome$derive$v$_cell$prompt`), so no two reads come to one name,
+up to 32 arguments; a variant's own name for a definition is its own read
+under `#if` (`weapons/grenade_pistol`).
 
 **What a designer tunes is an option.** A package's tuning constants - timings,
 counts, screen positions - are `PE2_OPTION_DEF`s, read with `PE2_OPTION`, each
@@ -581,7 +595,9 @@ comments, tests or docs. Only this side knows the editor, so what pairs the two 
   `formats::bundle` what `doc/BUNDLE_FORMAT.md` does; `codecs::texture`, `xa`, `bs` and `formats::str` decode as
   `tools/peassets/`' `image_codec.py` (`texture/color.py`), `xa_codec.py`, `bs_codec.py` and `str_codec.py` do.
 - **The packages' rules**: `pe2.packages` names packages and resolves includes as `tools/config/declarations.py`
-  does (`Declarations.names`, `Package.resolved`) and reads option types as `option_types.py`; `pe2.psx` writes
+  does (`Declarations.names`, `Package.resolved`) and reads option types as `option_types.py`; what `pe2.h` lists as
+  the package system's own - a slot's attributes, the questions, the config keys, the option types - is what both
+  define (`ATTRIBUTES`, `QUERIES`, `CONFIG_KEYS`, `OPTION_TYPES`; `gen_package_values.py`, `gather.rs`); `pe2.psx` writes
   the executable header `tools/config/splat/psx_exe.py` writes; the maspsx patches of `pe2.binutils-mipsel-maspsx`
   (`editor/extensions/tools/binutils-mipsel-maspsx/patches/`) are `tools/patches/maspsx-*.patch`, rooted where its
   download unpacks.
@@ -593,7 +609,7 @@ comments, tests or docs. Only this side knows the editor, so what pairs the two 
 - **The game's build in the editor**: `tools/config/editor/build.py` writes the game's layer a generator node
   (`build/ps1`) describing the matching build - each program's arguments, the flags of `cc1`, maspsx and `as` - which
   `pe2.packages@generate` makes the package and library builds of, and gives every package node its build's layers
-  (`uid://<build/ps1>#package`, `#library`). The splat build passes the same flags (`tools/config/splat/configure.py`):
+  (`uid://<build/ps1>/package`, `/library`). The splat build passes the same flags (`tools/config/splat/configure.py`):
   keep the two in step; both are held to `checksum.sha`.
 - **The project lock**: `tools/config/editor/project_lock.py` takes the editor's lock by the same file and frames
   (`project::lock`, `project::wire`); its frames are what `project::wire`'s test reads.

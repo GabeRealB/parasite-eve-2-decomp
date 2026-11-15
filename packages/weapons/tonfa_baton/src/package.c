@@ -58,15 +58,12 @@ PE2_OPTION_DEF(GRIP_OFFSET_Y, int, 0x60)
 PE2_EDITOR_LABEL("Model")
 /// The model held in the player's weapon hand.
 PE2_BIND(model, model)
-PE2_BIND_ARG(model, _symbol, gTonfaBatonWeaponModel)
 
 PE2_BIND(shaft_model, model)
-PE2_BIND_ARG(shaft_model, _symbol, gTonfaBatonShaftModel)
 
 PE2_EDITOR_LABEL("Animation")
 /// The player's clips while it is equipped, by slot.
 PE2_BIND(bank, animation_bank)
-PE2_BIND_ARG(bank, _symbol, gTonfaBatonPlayerAnimationBank)
 
 /// A sound of the Tonfa Baton's bank, by slot (`WEAPON_SOUND_SLOT_*`, or one below).
 #define SOUND(slot) SOUND_WEAPON(WEAPON_INDEX_TONFA_BATON, (slot))
@@ -126,9 +123,9 @@ static SVECTOR _gTrailEndpointOffsets[TRAIL_ENDPOINT_COUNT] = {
 };
 
 /// Its model, its shaft's and the player's clips: here, as the package stores them after the data above.
-PE2_VALUE(model)
-PE2_VALUE(shaft_model)
-PE2_VALUE(bank)
+PE2_VALUE(model, symbol, gTonfaBatonWeaponModel)
+PE2_VALUE(shaft_model, symbol, gTonfaBatonShaftModel)
+PE2_VALUE(bank, symbol, gTonfaBatonPlayerAnimationBank)
 
 // Pose requests shared by the argument reset and the angle step.
 enum {

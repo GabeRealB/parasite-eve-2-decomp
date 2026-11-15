@@ -159,7 +159,7 @@ template = "material"
 shader = "textured"
 surface = "opaque"
 blend = "mix"
-main = { uid = "uid://hfgl2pkqzuth", path = "res://weapons/grenade_pistol/texture.node", output = "cells/body@default" }
+main = { uid = "uid://hfgl2pkqzuth", path = "res://weapons/grenade_pistol/texture.node", output = "cells/body", query = { palette = "default" } }
 
 [grenade_model]
 uid = "uid://jf6rqotve2qh"
@@ -209,7 +209,7 @@ template = "material"
 shader = "textured"
 surface = "opaque"
 blend = "add"
-main = { uid = "uid://hfgl2pkqzuth", path = "res://weapons/grenade_pistol/texture.node", output = "cells/body@default" }
+main = { uid = "uid://hfgl2pkqzuth", path = "res://weapons/grenade_pistol/texture.node", output = "cells/body", query = { palette = "default" } }
 
 [model]
 uid = "uid://667xvubvl6gj"

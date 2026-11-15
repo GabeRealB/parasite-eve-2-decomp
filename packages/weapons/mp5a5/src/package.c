@@ -48,12 +48,10 @@ PE2_OPTION_DEF(SECONDARY_COOLDOWN_FRAMES, int, 0x12)
 PE2_EDITOR_LABEL("Model")
 /// The model held in the player's weapon hand.
 PE2_BIND(model, model)
-PE2_BIND_ARG(model, _symbol, gMp5a5WeaponModel)
 
 PE2_EDITOR_LABEL("Animation")
 /// The player's clips while it is equipped, by slot.
 PE2_BIND(bank, animation_bank)
-PE2_BIND_ARG(bank, _symbol, gMp5a5PlayerAnimationBank)
 
 /// A sound of the weapon's bank, by slot (`WEAPON_SOUND_SLOT_*`, or one below).
 #define SOUND(slot) SOUND_WEAPON(PE2_OPTION(WEAPON_INDEX), (slot))
@@ -77,8 +75,8 @@ static s16 _gMuzzleFlashAngles[MUZZLE_FLASH_STREAK_COUNT];
 DEFINE_ALIAS(_muzzleFlashTask, mp5a5MuzzleFlashTask);
 
 /// The model and the player's clips: here, as the package stores them after the data above.
-PE2_VALUE(model)
-PE2_VALUE(bank)
+PE2_VALUE(model, symbol, gMp5a5WeaponModel)
+PE2_VALUE(bank, symbol, gMp5a5PlayerAnimationBank)
 
 void mp5a5AttackState(Task* playerTask)
 {

@@ -66,12 +66,10 @@ PE2_OPTION_DEF(NOZZLE_FIRE_RED_MIN, int, 0x800)
 PE2_EDITOR_LABEL("Model")
 /// The model held in the player's weapon hand.
 PE2_BIND(model, model)
-PE2_BIND_ARG(model, _symbol, gM4a1PykeWeaponModel)
 
 PE2_EDITOR_LABEL("Animation")
 /// The player's clips while it is equipped, by slot.
 PE2_BIND(bank, animation_bank)
-PE2_BIND_ARG(bank, _symbol, gM4a1PykePlayerAnimationBank)
 
 /// Attack tuning and ids; times in dispatch ticks.
 enum {
@@ -203,8 +201,8 @@ enum { FLAMETHROWER_FLAME_ATTACK_KEY = FLAMETHROWER_FLAME_KEY };
 DEFINE_ALIAS(_flamethrowerFlameTask, m4a1PykeFlameTask);
 
 /// The model and the player's clips: here, as the package stores them after the data above.
-PE2_VALUE(model)
-PE2_VALUE(bank)
+PE2_VALUE(model, symbol, gM4a1PykeWeaponModel)
+PE2_VALUE(bank, symbol, gM4a1PykePlayerAnimationBank)
 
 void m4a1PykeAttackState(Task* playerTask)
 {

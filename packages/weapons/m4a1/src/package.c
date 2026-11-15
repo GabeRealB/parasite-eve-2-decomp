@@ -36,14 +36,12 @@ PE2_OPTION_DEF(RECOVERY_COOLDOWN_FRAMES, int, 0xC)
 PE2_EDITOR_LABEL("Model")
 /// The model held in the player's weapon hand.
 PE2_BIND(model, model)
-PE2_BIND_ARG(model, _symbol, gM4a1RifleModel)
-PE2_VALUE(model)
+PE2_VALUE(model, symbol, gM4a1RifleModel)
 
 PE2_EDITOR_LABEL("Animation")
 /// The player's clips while it is equipped, by slot.
 PE2_BIND(bank, animation_bank)
-PE2_BIND_ARG(bank, _symbol, gM4a1PlayerAnimationBank)
-PE2_VALUE(bank)
+PE2_VALUE(bank, symbol, gM4a1PlayerAnimationBank)
 
 /// A sound of the bank of the M4A1 Rifle or its upgrade being built, by slot (`WEAPON_SOUND_SLOT_*`).
 #define SOUND(slot) SOUND_WEAPON(PE2_OPTION(WEAPON_INDEX), (slot))

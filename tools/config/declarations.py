@@ -325,10 +325,12 @@ class Package:
 
 
 def uid_of(reference: str | dict) -> tuple[str, str | None]:
-    """A reference's uid and the output it names, if it does: `uid://a#outfit/mist/body`, or `{ uid, path, output }`."""
+    """A reference's uid and the output it names, if it does: `uid://a/outfit/mist/body` (its query left out), or
+    `{ uid, path, output }`."""
     if isinstance(reference, str):
-        uid, _, output = reference.partition("#")
-        return uid, output or None
+        named = reference.partition("#")[0].partition("?")[0]
+        digits, _, output = named.removeprefix(UID).partition("/")
+        return UID + digits, output or None
     return reference["uid"], reference.get("output")
 
 

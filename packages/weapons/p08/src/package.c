@@ -43,21 +43,19 @@ PE2_EDITOR_LABEL("Model")
 /// The model held in the player's weapon hand.
 PE2_BIND(model, model)
 #if PE2_OPTION_IS(FLASH, mongoose)
-PE2_BIND_ARG(model, _symbol, gMongooseWeaponModel)
+PE2_VALUE(model, symbol, gMongooseWeaponModel)
 #else
-PE2_BIND_ARG(model, _symbol, gP08WeaponModel)
+PE2_VALUE(model, symbol, gP08WeaponModel)
 #endif
-PE2_VALUE(model)
 
 PE2_EDITOR_LABEL("Animation")
 /// The player's clips while it is equipped, by slot.
 PE2_BIND(bank, animation_bank)
 #if PE2_OPTION_IS(FLASH, mongoose)
-PE2_BIND_ARG(bank, _symbol, gMongoosePlayerAnimationBank)
+PE2_VALUE(bank, symbol, gMongoosePlayerAnimationBank)
 #else
-PE2_BIND_ARG(bank, _symbol, gP08PlayerAnimationBank)
+PE2_VALUE(bank, symbol, gP08PlayerAnimationBank)
 #endif
-PE2_VALUE(bank)
 
 /// The muzzle profiles the flash reads: both P08s share the handgun's (1), though the P08's weapon index is 4.
 enum {

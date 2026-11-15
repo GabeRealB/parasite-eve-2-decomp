@@ -83,18 +83,14 @@ PE2_OPTION_DEF(SHOCK_RING_FADE_STEP, int, 0x10)
 PE2_EDITOR_LABEL("Model")
 /// The model held in the player's weapon hand.
 PE2_BIND(root_model, model)
-PE2_BIND_ARG(root_model, _symbol, gHypervelocityRootModel)
 
 PE2_BIND(slide_model, model)
-PE2_BIND_ARG(slide_model, _symbol, gHypervelocitySlideModel)
 
 PE2_BIND(hinge_model, model)
-PE2_BIND_ARG(hinge_model, _symbol, gHypervelocityHingeModel)
 
 PE2_EDITOR_LABEL("Animation")
 /// The player's clips while it is equipped, by slot.
 PE2_BIND(bank, animation_bank)
-PE2_BIND_ARG(bank, _symbol, gHypervelocityPlayerAnimationBank)
 
 /// The Hypervelocity's slots the attack state plays alone (`HYPERVELOCITY_SOUND`; the charge's are public).
 enum {
@@ -247,10 +243,10 @@ static SVECTOR _gMuzzleOffset = { 0, 0x240, 0x80, 0 };
 
 /// Its three models - its body, the slide and the hinge - and the player's clips: here, as the package stores them
 /// after the data above.
-PE2_VALUE(root_model)
-PE2_VALUE(slide_model)
-PE2_VALUE(hinge_model)
-PE2_VALUE(bank)
+PE2_VALUE(root_model, symbol, gHypervelocityRootModel)
+PE2_VALUE(slide_model, symbol, gHypervelocitySlideModel)
+PE2_VALUE(hinge_model, symbol, gHypervelocityHingeModel)
+PE2_VALUE(bank, symbol, gHypervelocityPlayerAnimationBank)
 
 /// Low-nibble model component selector and charge-driven motions in spawnArg1.
 enum {

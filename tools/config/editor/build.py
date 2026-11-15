@@ -3,7 +3,7 @@
 `build/ps1` is a generator node (`pe2.graph@generator`): the build described - each program the tool extensions offer, and
 the arguments the original build started its original with - which `pe2.packages@generate` makes operations of, for the
 configuration built. A package's node takes what `pe2.packages@gather` made of it to the operation of its kind
-(`uid://<build/ps1>#package`, `#library`), whose outputs are its image (`native`, deployed), its objects and what it
+(`uid://<build/ps1>/package`, `/library`), whose outputs are its image (`native`, deployed), its objects and what it
 publishes: a graph of `run` boxes and of the pieces pe2.packages and pe2.psx give: a unit's first pass and the values it reads (`with`, `resolve`), each C unit
 preprocessed, compiled by GCC 2.8.1 and assembled through maspsx, each assembly unit assembled, the objects collected,
 linked by the package's script against what it binds, cut to its image (`objcopy -j .image`) and finished
@@ -93,7 +93,7 @@ DESCRIPTION = {
 }
 
 # What the generator makes: the build of a package and of a library, and what those use.
-PARTS = ["first-pass", "unit.c", "unit.s", "package", "library"]
+PARTS = ["first_pass", "unit/c", "unit/s", "package", "library"]
 
 
 def generator() -> dict:
@@ -118,7 +118,7 @@ OUTPUTS = {"retain": "cache", "pull": ["pe2.events@build", "pe2.events@files-cha
 
 def package_layers() -> list[dict]:
     return [
-        {"id": "built", "op": f"{uid_of(ROOT)}#package"},
+        {"id": "built", "op": f"{uid_of(ROOT)}/package"},
         {"op": "output", "name": "resolved", "value": {"from": "built.resolved"}, "retain": "transient"},
         {"op": "output", "name": "objects", "value": {"from": "built.objects"}, "retain": "cache"},
         {"op": "output", "name": "symbols", "value": {"from": "built.symbols"}, "retain": "cache"},
@@ -129,7 +129,7 @@ def package_layers() -> list[dict]:
 
 def library_layers() -> list[dict]:
     return [
-        {"id": "built", "op": f"{uid_of(ROOT)}#library"},
+        {"id": "built", "op": f"{uid_of(ROOT)}/library"},
         {"op": "output", "name": "resolved", "value": {"from": "built.resolved"}, "retain": "transient"},
         {"op": "output", "name": "objects", "value": {"from": "built.objects"}, "retain": "cache"},
     ]
