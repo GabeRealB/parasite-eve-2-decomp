@@ -6,9 +6,9 @@
 
 With no project in DIR (`project/` by default), one is made by the editor's own commands (`pe2-cli project new`, then
 `layer add`, `mount add`, `mount locate`, `config add`): the layer of the game's nodes `layers/game` below the
-project's own `layers/project`, the generated layer `layers/game-files` its plan fills with their files, the unmanaged
-mount `roms` where the disc images are (`roms/` in the project, or wherever `--roms` says, which this machine's
-`.local/settings.toml` keeps), a read-only mount of this checkout's `packages/`, and a configuration per release the
+project's own `layers/project`, the generated layer `game-files` its plan fills with their files (this machine's
+alone, in the project's `.local/`), the unmanaged mount `roms` where the disc images are (`roms/` in the project, or
+wherever `--roms` says, which this machine's `.local/settings.toml` keeps), a read-only mount of this checkout's `packages/`, and a configuration per release the
 decompilation builds. The extensions the project builds and plays its movies with are added (`pe2.psx`, `pe2.ffmpeg`),
 and the game's nodes are written from the declarations (every asset's node, and the plan filling them,
 `layers/game-files.plan.jsonl`, stating the discs it reads by name, size and sha1), and the editor runs the plan

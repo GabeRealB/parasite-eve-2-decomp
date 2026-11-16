@@ -259,7 +259,8 @@ for the editor is made from the declarations: `python3 config.py editor --roms r
 `pe2-cli project layer import` makes the layer's records) and the plan filling
 them with their files (`layers/game-files.plan.jsonl`, stating the discs it
 reads by size and sha1), the plan run by `pe2-cli project extract` into
-the generated layer `layers/game-files` (only what changed is made again; `pe2-cli
+the generated layer `game-files` - its records and what they hold in the project's
+`.local/`, this machine's alone and never shipped (only what changed is made again; `pe2-cli
 project status` says whether the layer is as its plan says, `verify` checks its
 files, both without the discs). The discs are in the unmanaged mount `roms` -
 read by path, never indexed - wherever this machine's `.local/settings.toml` says.
@@ -962,7 +963,7 @@ own discs. Anything you move out of those trees and into `src/` or `include/`
 is being committed, so that move is a licensing decision, not a formatting one.
 
 Game content lives in files, not in the executable - in a project's generated layer
-(`project/layers/game-files/`): `pe2img` (textures), `pe2clut` (palettes), `pe2pkg` (room/actor overlays), `cap` (dialogue),
+(`game-files`, in `project/.local/`; served with the rest at `project/assets/`): `pe2img` (textures), `pe2clut` (palettes), `pe2pkg` (room/actor overlays), `cap` (dialogue),
 `audio`, `movie`, `bs`. See [`doc/ASSET_FORMATS.md`](doc/ASSET_FORMATS.md).
 
 **Only assets have to stay out of `src/` and `include/`.** Everything else a
