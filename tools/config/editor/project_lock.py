@@ -170,11 +170,7 @@ def hold(project: Path, who: str, cli: Path):
         return None
     found = places(project, cli)
     lock, owner = Path(found["lock"]), Path(found["owner"])
-    local = Path(found["local"])
-    local.mkdir(parents=True, exist_ok=True)
-    ignore = local / ".gitignore"       # this machine's state ignores itself, whoever makes it first (cache.rs, `make`)
-    if not ignore.exists():
-        ignore.write_text("*\n", encoding="utf-8")
+    lock.parent.mkdir(parents=True, exist_ok=True)     # the folder its processes find each other in, as the editor makes it
     handle = open(lock, "a+b")
     lease = None
     if not _try(handle):

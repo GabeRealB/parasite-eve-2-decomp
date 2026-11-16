@@ -255,14 +255,14 @@ instances of the data compiled into overlays, the folders' streaming lists) into
 `assets/USA`: the CI/matching extract, and nothing a repack alone needs. A project
 for the editor is made from the declarations: `python3 config.py editor --roms rom/image` makes one in `project/`
 (gitignored) - the game's nodes
-(`.layers/game`, written by `tools/config/editor/` as a tree of files that
+(`layers/game`, written by `tools/config/editor/` as a tree of files that
 `pe2-cli project layer import` makes the layer's records) and the plan filling
-them with their files (`.layers/game-files.plan.jsonl`, stating the discs it
+them with their files (`layers/game-files.plan.jsonl`, stating the discs it
 reads by size and sha1), the plan run by `pe2-cli project extract` into
-the generated layer `.layers/game-files` (only what changed is made again; `pe2-cli
+the generated layer `layers/game-files` (only what changed is made again; `pe2-cli
 project status` says whether the layer is as its plan says, `verify` checks its
 files, both without the discs). The discs are in the unmanaged mount `roms` -
-read by path, never indexed - wherever this machine's `project.local.toml` says.
+read by path, never indexed - wherever this machine's `.local/settings.toml` says.
 The project itself is made by the editor's commands (`pe2-cli project new`, `layer
 add`, `layer add --generated --fills`, `mount add`, `mount locate`, `config add`),
 never by writing its `project.toml`. The editor knows nothing of the declarations: it runs
@@ -962,7 +962,7 @@ own discs. Anything you move out of those trees and into `src/` or `include/`
 is being committed, so that move is a licensing decision, not a formatting one.
 
 Game content lives in files, not in the executable - in a project's generated layer
-(`project/.layers/game-files/`): `pe2img` (textures), `pe2clut` (palettes), `pe2pkg` (room/actor overlays), `cap` (dialogue),
+(`project/layers/game-files/`): `pe2img` (textures), `pe2clut` (palettes), `pe2pkg` (room/actor overlays), `cap` (dialogue),
 `audio`, `movie`, `bs`. See [`doc/ASSET_FORMATS.md`](doc/ASSET_FORMATS.md).
 
 **Only assets have to stay out of `src/` and `include/`.** Everything else a

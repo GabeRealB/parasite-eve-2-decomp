@@ -5,13 +5,13 @@
     config.py editor build-tools [--jobs N]
 
 With no project in DIR (`project/` by default), one is made by the editor's own commands (`pe2-cli project new`, then
-`layer add`, `mount add`, `mount locate`, `config add`): the layer of the game's nodes `.layers/game` below the
-project's own `.layers/project`, the generated layer `.layers/game-files` its plan fills with their files, the unmanaged
+`layer add`, `mount add`, `mount locate`, `config add`): the layer of the game's nodes `layers/game` below the
+project's own `layers/project`, the generated layer `layers/game-files` its plan fills with their files, the unmanaged
 mount `roms` where the disc images are (`roms/` in the project, or wherever `--roms` says, which this machine's
-`project.local.toml` keeps), a read-only mount of this checkout's `packages/`, and a configuration per release the
+`.local/settings.toml` keeps), a read-only mount of this checkout's `packages/`, and a configuration per release the
 decompilation builds. The extensions the project builds and plays its movies with are added (`pe2.psx`, `pe2.ffmpeg`),
 and the game's nodes are written from the declarations (every asset's node, and the plan filling them,
-`.layers/game-files.plan.jsonl`, stating the discs it reads by name, size and sha1), and the editor runs the plan
+`layers/game-files.plan.jsonl`, stating the discs it reads by name, size and sha1), and the editor runs the plan
 (`pe2-cli project extract`), which finds the discs in `roms`. A project is of every release declared (`--release` for
 fewer). `--fresh` writes the game's nodes and plan anew in a project there is, and extracts again; the project's own
 layer is kept.
@@ -53,8 +53,8 @@ from cli import EDITOR, dist_cli  # noqa: E402
 # before what requires it.
 EXTENSIONS = ["pe2.python", "pe2.aro-cpp", "pe2.gcc-psx", "pe2.binutils-mipsel", "pe2.binutils-mipsel-maspsx", "pe2.psx",
               "pe2.ffmpeg"]
-NODES = "game"                      # the layer of the game's nodes, `.layers/game`
-FILES = "game-files"                # the generated layer filling them, its plan `.layers/game-files.plan.jsonl`
+NODES = "game"                      # the layer of the game's nodes, `layers/game`
+FILES = "game-files"                # the generated layer filling them, its plan `layers/game-files.plan.jsonl`
 MOUNTS = [("packages", ROOT / "packages", True)]
 # The languages a project's configs may be built in, English the game's own.
 LANGUAGES = ["en", "fr", "de", "es", "it"]
@@ -107,7 +107,7 @@ def editing(directory: Path, cli: Path):
 
 
 def locate(directory: Path, roms: Path | None, cli: Path) -> None:
-    """Where the disc images are on this machine: `roms/` in the project unless said (`project.local.toml`)."""
+    """Where the disc images are on this machine: `roms/` in the project unless said (`.local/settings.toml`)."""
     if roms is None:
         (directory / "roms").mkdir(exist_ok=True)
     else:
