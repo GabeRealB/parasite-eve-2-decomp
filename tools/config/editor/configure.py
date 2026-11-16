@@ -165,7 +165,7 @@ def write_layer(directory: Path, cli: Path, wanted: list[str]) -> None:
     finally:
         shutil.rmtree(staging.parent, ignore_errors=True)
     made = plans.make(decl, registry, wanted)
-    plan = directory / ".layers" / f"{FILES}.plan.jsonl"
+    plan = Path(next(layer["plan"] for layer in project_lock.places(directory, cli)["layers"] if layer["name"] == FILES))
     plan.write_text(made.text(), encoding="utf-8")
     print(f"wrote the game's nodes, and the plan filling them ({len(made.ops)} operations) into {plan}")
 
@@ -173,7 +173,7 @@ def write_layer(directory: Path, cli: Path, wanted: list[str]) -> None:
 def fill(directory: Path, cli: Path, wanted: list[str], extract: bool) -> None:
     """The game's nodes and their plan written from the declarations, and the editor's extraction run unless not
     `extract`, holding the project's lock."""
-    _lock = project_lock.hold(directory, "config.py editor")
+    _lock = project_lock.hold(directory, "config.py editor", cli)
     write_layer(directory, cli, wanted)
     if extract:
         subprocess.run([str(cli), "project", "extract", "--project", str(directory)], check=True)

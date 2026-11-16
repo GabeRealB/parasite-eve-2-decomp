@@ -613,6 +613,10 @@ comments, tests or docs. Only this side knows the editor, so what pairs the two 
   keep the two in step; both are held to `checksum.sha`.
 - **The project lock**: `tools/config/editor/project_lock.py` takes the editor's lock by the same file and frames
   (`project::lock`, `project::wire`); its frames are what `project::wire`'s test reads.
+- **Where a project keeps things is the editor's to say**: the Python side never builds a path into a project - its
+  lock, the owner file, where its host listens, a layer's folder or plan - but asks `pe2-cli project paths`
+  (`project_lock.places`), and reads a layer the editor keeps as records through `pe2-cli project layer export`.
+  `pe2-cli project dump` writes what a project resolves to, nothing of how it is stored, so two compare.
 - **What the Python side declares of the game's nodes**: `tools/config/editor/sounds.py declare` writes a
   package's sounds (USA only, for the banks of the packages the repository builds) into `<group>/sounds.toml` -
   each instrument, script and sample once, named by the first bank binding it and its place there, never from the

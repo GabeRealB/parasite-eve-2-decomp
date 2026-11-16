@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """The project lock, as the editor takes it (editor/crates/project/src/lock.rs): one process at a time works on a
-project - the editor, an extraction, a build. Each holds an exclusive OS lock on `<project>/.cache/lock` for as long as
-it runs (`flock` on Unix, `LockFile` on Windows), so it is released however the process ends; `.cache/lock.owner` names
-the holder for whoever finds the project locked. A tool that finds it held waits, saying who holds it.
+project - the editor, an extraction, a build. Each holds an exclusive OS lock on the project's lock file for as long as
+it runs (`flock` on Unix, `LockFile` on Windows), so it is released however the process ends; the owner file beside it
+names the holder for whoever finds the project locked. A tool that finds it held waits, saying who holds it. Where the
+project keeps them - the lock, its owner file, the host's socket or pipe - is the editor's to say
+(`pe2-cli project paths`), never built here.
 
     python3 tools/config/editor/project_lock.py DIR WHO -- COMMAND [ARG ...]    run a command holding DIR's lock
 
@@ -15,6 +17,7 @@ borrowing it closes - with the lock, here.
 """
 from __future__ import annotations
 
+import json
 import os
 import subprocess
 import sys
@@ -41,22 +44,19 @@ def _try(handle) -> bool:
         return False
 
 
-def _host_address(project: Path) -> tuple[str, str]:
-    """Where the host serving a project listens, as `project::host::local_name` names it: a Unix socket in its cache -
-    or in the temporary folder, named by the project's path hashed, where that is too long for a socket - or a pipe."""
-    import hashlib
-    root = str(project)
-    if os.name == "nt":
-        # Rust's canonical path is verbatim (`\\?\D:\...`), and it is what is hashed.
-        if not root.startswith("\\\\?\\"):
-            root = "\\\\?\\UNC\\" + root[2:] if root.startswith("\\\\") else "\\\\?\\" + root
-    digest = hashlib.sha1(root.lower().encode()).hexdigest()[:16]
-    if os.name == "nt":
-        return "pipe", rf"\\.\pipe\pe2-host-{digest}"
-    path = project / ".cache" / "host.sock"
-    if len(os.fsencode(str(path))) >= 100:
-        path = Path(os.environ.get("TMPDIR") or "/tmp") / f"pe2-host-{digest}.sock"
-    return "unix", str(path)
+def places(project: Path, cli: Path) -> dict:
+    """Where the project keeps what other programs reach of it, as the editor says (`pe2-cli project paths`): its
+    folder of this machine's state (`local`), the lock and its owner file, where its host listens (`host`: a `unix`
+    socket or a `pipe`), and each layer's folder and plan."""
+    told = subprocess.run([str(cli), "project", "paths", "--project", str(project)],
+                          check=True, capture_output=True, text=True).stdout
+    return json.loads(told)
+
+
+def _host_address(found: dict) -> tuple[str, str]:
+    """Where the host serving a project listens, as the editor names it: a Unix socket, or a pipe."""
+    ((kind, address),) = found["host"].items()
+    return kind, address
 
 
 def _head(major: int, n: int) -> bytes:
@@ -109,11 +109,11 @@ def _item(data: bytes, at: int):
     return {20: False, 21: True}.get(info), at
 
 
-def _borrow(project: Path, who: str):
+def _borrow(found: dict, who: str):
     """Borrow the project from the host holding it: the connection, held for as long as it is borrowed; None where no
     host holds it. Said and answered as CBOR frames (`project::wire`)."""
     import socket
-    kind, address = _host_address(project)
+    kind, address = _host_address(found)
     said = _frame({"say": "lend", "who": who})
     try:
         if kind == "pipe":
@@ -137,11 +137,11 @@ def _borrow(project: Path, who: str):
     return None
 
 
-def _wait(handle, project: Path, who: str):
+def _wait(handle, found: dict, who: str):
     """Wait for the lock, asking for it again and again - borrowing it from the host, where it holds it, each time -
     rather than waiting on the lock, which a host never lets go of unasked. The borrowed connection, or None."""
     while True:
-        lease = _borrow(project, who)
+        lease = _borrow(found, who)
         if _try(handle):
             return lease
         if lease is not None:
@@ -161,30 +161,31 @@ class Held:
             self.lease.close()
 
 
-def hold(project: Path, who: str):
+def hold(project: Path, who: str, cli: Path):
     """Lock the project for this process - borrowed from the host serving it, where it holds it - waiting while another
-    holds it. Returns what holds it, until it is closed or the process ends; None when a parent process already holds
-    it for this one."""
+    holds it, where the editor's `cli` says the project keeps its lock. Returns what holds it, until it is closed or the
+    process ends; None when a parent process already holds it for this one."""
     project = project.resolve()
     if os.environ.get(HELD) == str(project):
         return None
-    cache = project / ".cache"
-    cache.mkdir(parents=True, exist_ok=True)
-    ignore = cache / ".gitignore"       # the cache ignores itself, whoever makes it first (cache.rs, `make`)
+    found = places(project, cli)
+    lock, owner = Path(found["lock"]), Path(found["owner"])
+    local = Path(found["local"])
+    local.mkdir(parents=True, exist_ok=True)
+    ignore = local / ".gitignore"       # this machine's state ignores itself, whoever makes it first (cache.rs, `make`)
     if not ignore.exists():
         ignore.write_text("*\n", encoding="utf-8")
-    handle = open(cache / "lock", "a+b")
+    handle = open(lock, "a+b")
     lease = None
     if not _try(handle):
-        lease = _borrow(project, who)
+        lease = _borrow(found, who)
         if not _try(handle):
             if lease is not None:
                 lease.close()
-            owner = cache / "lock.owner"
             holder = owner.read_text(encoding="utf-8").strip() if owner.exists() else "another process"
             print(f"waiting: the project is in use by {holder}", file=sys.stderr)
-            lease = _wait(handle, project, who)
-    (cache / "lock.owner").write_text(f"{who} (process {os.getpid()})", encoding="utf-8")
+            lease = _wait(handle, found, who)
+    owner.write_text(f"{who} (process {os.getpid()})", encoding="utf-8")
     os.environ[HELD] = str(project)
     return Held(handle, lease)
 
@@ -194,7 +195,12 @@ def main() -> int:
     if len(args) < 4 or args[2] != "--":
         print(__doc__.strip().split("\n\n")[1], file=sys.stderr)
         return 2
-    _handle = hold(Path(args[0]), args[1])
+    from cli import dist_cli  # noqa: E402
+    cli = dist_cli()
+    if cli is None:
+        print("the editor's `pe2-cli` says where a project keeps its lock: lay it out (cargo xtask dist)", file=sys.stderr)
+        return 2
+    _handle = hold(Path(args[0]), args[1], cli)
     return subprocess.call(args[3:])
 
 
