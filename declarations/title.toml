@@ -1,7 +1,7 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [background]
-uid = "uid://f1e963jhv4i4"
+uid = "uid://1py2rjatcfdcc"
 template = "background"
 format = "bs"
 
@@ -19,13 +19,13 @@ sha1 = "51e3bfec6e0392baacaf9e9e9d3cf8054db030db"
 # The title screen's chrome: one texture page of the prompt, the copyright line, the cursor and the menu's labels, a
 # row each. The file stores it as two images and their two palettes, alike, both uploaded to one place.
 [chrome]
-uid = "uid://ise7wq932mjc"
+uid = "uid://24mf2zy1et9cr"
 template = "texture"
-page = { slot = { uid = "uid://1wuaueevtzyud", path = "res://engine/vram/title_chrome.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://7vftvvh0kp515", path = "res://engine/vram/title_chrome.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [256, 128]
-palettes.default = { slot = { uid = "uid://155w90bcvxfkw", path = "res://engine/vram/screen_palettes.node" }, at = [0, 0] }
-palettes.default_2 = { slot = { uid = "uid://155w90bcvxfkw", path = "res://engine/vram/screen_palettes.node" }, at = [0, 0] }
+palettes.default = { slot = { uid = "uid://4pc643pag1b10", path = "res://engine/vram/screen_palettes.node" }, at = [0, 0] }
+palettes.default_2 = { slot = { uid = "uid://4pc643pag1b10", path = "res://engine/vram/screen_palettes.node" }, at = [0, 0] }
 cells.prompt = { rect = [0, 0, 256, 16], palette = "default" }
 cells.copyright = { rect = [0, 16, 256, 16], palette = "default" }
 cells.cursor = { rect = [0, 32, 256, 16], palette = "default" }

@@ -1,13 +1,13 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [lift_page]
-uid = "uid://1uimpwyaq8b9b"
+uid = "uid://7k04b6k9y7k7z"
 template = "texture"
-page = { slot = { uid = "uid://xi3z21iyfb30", path = "res://engine/vram/room_sprite_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://3tcm2nd97rqyw", path = "res://engine/vram/room_sprite_sheet.node" }, at = [0, 0] }
 mode = "indexed_4bpp"
 size = [256, 256]
-palettes.lift = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 2] }
-palettes.cable = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 3] }
+palettes.lift = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 2] }
+palettes.cable = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 3] }
 cells.lift = { rect = [0, 0, 128, 192], palette = "lift", mode = "indexed_8bpp" }
 cells.cable = { rect = [0, 248, 24, 8], palette = "cable" }
 
@@ -26,12 +26,12 @@ sha1 = "7a807ca1db914d0beb8624d4b1bd2b1bc44b55b2"
 palettes = { lift = "a2431ebdaa9ec7d90aeb70c0cf26f2348ff3de7f", cable = "e9023b6d0ddeea9c47f7ffa8ac23fc71d9cdd015" }
 
 [radio]
-uid = "uid://17l7x5n7ilkb6"
+uid = "uid://4z7rbeqe0bp0j"
 template = "texture"
-page = { slot = { uid = "uid://17nhe5wbc0j3b", path = "res://engine/vram/effect_sheet.node" }, at = [192, 0] }
+page = { slot = { uid = "uid://4zf3gxjjk8e57", path = "res://engine/vram/effect_sheet.node" }, at = [192, 0] }
 mode = "indexed_4bpp"
 size = [224, 256]
-palettes.default = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [304, 10] }
+palettes.default = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [304, 10] }
 cells.radio = { rect = [128, 224, 92, 32], palette = "default" }
 
 [radio.import]

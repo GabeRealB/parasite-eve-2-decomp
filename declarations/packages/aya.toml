@@ -1,89 +1,89 @@
 # Aya's packages: what each source's slots hold, the models and frames it stores.
 
 [mist]
-uid = "uid://pkq6zctcq1as"
+uid = "uid://2xdwqnrwx0a8m"
 template = "package"
 sources.private = ["src/package.c"]
-bind.hand_left_open = "uid://vinvx0m1i1zv/outfit/mist/stored_hand_left"
-bind.hand_left_closed = "uid://vinvx0m1i1zv/outfit/mist/hand_left"
-bind.hand_right_open = "uid://vinvx0m1i1zv/outfit/mist/stored_hand_right"
-bind.hand_right_closed = "uid://vinvx0m1i1zv/outfit/mist/hand_right"
-bind.body = "uid://vinvx0m1i1zv/outfit/mist/body"
-bind.eyes_open = { uid = "uid://wdmdjpvyovur", path = "res://characters/aya/mist/eyes_open.node" }
-bind.eyes_half_closed = { uid = "uid://16y82c6qbdb33", path = "res://characters/aya/mist/eyes_half_closed.node" }
-bind.eyes_closed = { uid = "uid://hly3xgviep0o", path = "res://characters/aya/mist/eyes_closed.node" }
-bind.mouth_rest = { uid = "uid://ckn35d9cm31", path = "res://characters/aya/mist/mouth_rest.node" }
+bind.hand_left_open = "uid://3k4kqfsv13mwv/outfit/mist/stored_hand_left"
+bind.hand_left_closed = "uid://3k4kqfsv13mwv/outfit/mist/hand_left"
+bind.hand_right_open = "uid://3k4kqfsv13mwv/outfit/mist/stored_hand_right"
+bind.hand_right_closed = "uid://3k4kqfsv13mwv/outfit/mist/hand_right"
+bind.body = "uid://3k4kqfsv13mwv/outfit/mist/body"
+bind.eyes_open = { uid = "uid://3p94pyfb8yha3", path = "res://characters/aya/mist/eyes_open.node" }
+bind.eyes_half_closed = { uid = "uid://4wx2qv76zyv2z", path = "res://characters/aya/mist/eyes_half_closed.node" }
+bind.eyes_closed = { uid = "uid://20am63ktm7s18", path = "res://characters/aya/mist/eyes_closed.node" }
+bind.mouth_rest = { uid = "uid://018thnvfre1yd", path = "res://characters/aya/mist/mouth_rest.node" }
 
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://upo6m0w1osm2", path = "res://packages/aya.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://3g6f2fmqryhyt", path = "res://packages/aya.node" },
 ]
 
 [mist.target.psx]
 link_script = "psx/link.ld"
 
 [dryfield]
-uid = "uid://gz0onrpki7ki"
+uid = "uid://1y05k4a88vzpj"
 template = "package"
 sources.private = ["src/package.c"]
-bind.body = "uid://vinvx0m1i1zv/outfit/dryfield/body"
-bind.hand_left_open = "uid://vinvx0m1i1zv/outfit/dryfield/stored_hand_left"
-bind.hand_left_closed = "uid://vinvx0m1i1zv/outfit/dryfield/hand_left"
-bind.hand_right_open = "uid://vinvx0m1i1zv/outfit/dryfield/stored_hand_right"
-bind.hand_right_closed = "uid://vinvx0m1i1zv/outfit/dryfield/hand_right"
-bind.eyes_open = { uid = "uid://1zmsq0rqx0gu", path = "res://characters/aya/dryfield/eyes_open.node" }
-bind.eyes_half_closed = { uid = "uid://zb8ivzhp5t0w", path = "res://characters/aya/dryfield/eyes_half_closed.node" }
-bind.eyes_closed = { uid = "uid://klal2y9l8ael", path = "res://characters/aya/dryfield/eyes_closed.node" }
-bind.mouth_rest = { uid = "uid://q0c347avmygk", path = "res://characters/aya/dryfield/mouth_rest.node" }
-bind.mouth_alternate = { uid = "uid://1pf66u5vaq3ux", path = "res://characters/aya/dryfield/mouth_alternate.node" }
+bind.body = "uid://3k4kqfsv13mwv/outfit/dryfield/body"
+bind.hand_left_open = "uid://3k4kqfsv13mwv/outfit/dryfield/stored_hand_left"
+bind.hand_left_closed = "uid://3k4kqfsv13mwv/outfit/dryfield/hand_left"
+bind.hand_right_open = "uid://3k4kqfsv13mwv/outfit/dryfield/stored_hand_right"
+bind.hand_right_closed = "uid://3k4kqfsv13mwv/outfit/dryfield/hand_right"
+bind.eyes_open = { uid = "uid://078kq0tb3f9my", path = "res://characters/aya/dryfield/eyes_open.node" }
+bind.eyes_half_closed = { uid = "uid://4103mptsz9bsg", path = "res://characters/aya/dryfield/eyes_half_closed.node" }
+bind.eyes_closed = { uid = "uid://2b7710bhbjzxd", path = "res://characters/aya/dryfield/eyes_closed.node" }
+bind.mouth_rest = { uid = "uid://2z0jmpwadnbqm", path = "res://characters/aya/dryfield/mouth_rest.node" }
+bind.mouth_alternate = { uid = "uid://70ccac9bj3309", path = "res://characters/aya/dryfield/mouth_alternate.node" }
 
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://upo6m0w1osm2", path = "res://packages/aya.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://3g6f2fmqryhyt", path = "res://packages/aya.node" },
 ]
 
 [dryfield.target.psx]
 link_script = "psx/link.ld"
 
 [akropolis]
-uid = "uid://1poz67b78tdpm"
+uid = "uid://71c76qtxsfqna"
 template = "package"
 sources.private = ["src/package.c"]
-bind.body = "uid://vinvx0m1i1zv/outfit/akropolis/body"
-bind.hand_left_both = "uid://vinvx0m1i1zv/outfit/akropolis/hand_left"
-bind.hand_right_open = "uid://vinvx0m1i1zv/outfit/akropolis/stored_hand_right"
-bind.hand_right_closed = "uid://vinvx0m1i1zv/outfit/akropolis/hand_right"
-bind.eyes_open = { uid = "uid://11qcitnj36yhn", path = "res://characters/aya/akropolis/eyes_open.node" }
-bind.eyes_half_closed = { uid = "uid://jqj9ppjaox1", path = "res://characters/aya/akropolis/eyes_half_closed.node" }
-bind.eyes_closed = { uid = "uid://rr9dfll5tpb9", path = "res://characters/aya/akropolis/eyes_closed.node" }
-bind.mouth_rest = { uid = "uid://1kd4b3khkr641", path = "res://characters/aya/akropolis/mouth_rest.node" }
-bind.mouth_alternate = { uid = "uid://o7dfmsql58ar", path = "res://characters/aya/akropolis/mouth_alternate.node" }
+bind.body = "uid://3k4kqfsv13mwv/outfit/akropolis/body"
+bind.hand_left_both = "uid://3k4kqfsv13mwv/outfit/akropolis/hand_left"
+bind.hand_right_open = "uid://3k4kqfsv13mwv/outfit/akropolis/stored_hand_right"
+bind.hand_right_closed = "uid://3k4kqfsv13mwv/outfit/akropolis/hand_right"
+bind.eyes_open = { uid = "uid://49tzqbcfmbcrv", path = "res://characters/aya/akropolis/eyes_open.node" }
+bind.eyes_half_closed = { uid = "uid://0202ywkwjrrx5", path = "res://characters/aya/akropolis/eyes_half_closed.node" }
+bind.eyes_closed = { uid = "uid://35cxd84mzfkk5", path = "res://characters/aya/akropolis/eyes_closed.node" }
+bind.mouth_rest = { uid = "uid://6dx6fvcvgqkxh", path = "res://characters/aya/akropolis/mouth_rest.node" }
+bind.mouth_alternate = { uid = "uid://2rdm3gaye9nj3", path = "res://characters/aya/akropolis/mouth_alternate.node" }
 
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://upo6m0w1osm2", path = "res://packages/aya.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://3g6f2fmqryhyt", path = "res://packages/aya.node" },
 ]
 
 [akropolis.target.psx]
 link_script = "psx/link.ld"
 
 [range]
-uid = "uid://18drk5dg73b83"
+uid = "uid://524emmeg1p4mk"
 template = "package"
 sources.private = ["src/package.c"]
-bind.hand_left_open = "uid://vinvx0m1i1zv/outfit/range/stored_hand_left"
-bind.hand_left_closed = "uid://vinvx0m1i1zv/outfit/range/hand_left"
-bind.hand_right_open = "uid://vinvx0m1i1zv/outfit/range/stored_hand_right"
-bind.hand_right_closed = "uid://vinvx0m1i1zv/outfit/range/hand_right"
-bind.body = "uid://vinvx0m1i1zv/outfit/range/body"
-bind.eyes_open = { uid = "uid://wdmdjpvyovur", path = "res://characters/aya/mist/eyes_open.node" }
-bind.eyes_half_closed = { uid = "uid://16y82c6qbdb33", path = "res://characters/aya/mist/eyes_half_closed.node" }
-bind.eyes_closed = { uid = "uid://hly3xgviep0o", path = "res://characters/aya/mist/eyes_closed.node" }
-bind.mouth_rest = { uid = "uid://ckn35d9cm31", path = "res://characters/aya/mist/mouth_rest.node" }
+bind.hand_left_open = "uid://3k4kqfsv13mwv/outfit/range/stored_hand_left"
+bind.hand_left_closed = "uid://3k4kqfsv13mwv/outfit/range/hand_left"
+bind.hand_right_open = "uid://3k4kqfsv13mwv/outfit/range/stored_hand_right"
+bind.hand_right_closed = "uid://3k4kqfsv13mwv/outfit/range/hand_right"
+bind.body = "uid://3k4kqfsv13mwv/outfit/range/body"
+bind.eyes_open = { uid = "uid://3p94pyfb8yha3", path = "res://characters/aya/mist/eyes_open.node" }
+bind.eyes_half_closed = { uid = "uid://4wx2qv76zyv2z", path = "res://characters/aya/mist/eyes_half_closed.node" }
+bind.eyes_closed = { uid = "uid://20am63ktm7s18", path = "res://characters/aya/mist/eyes_closed.node" }
+bind.mouth_rest = { uid = "uid://018thnvfre1yd", path = "res://characters/aya/mist/mouth_rest.node" }
 
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://upo6m0w1osm2", path = "res://packages/aya.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://3g6f2fmqryhyt", path = "res://packages/aya.node" },
 ]
 
 [range.target.psx]

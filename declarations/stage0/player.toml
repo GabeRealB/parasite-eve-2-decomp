@@ -1,22 +1,22 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [aya_mist]
-uid = "uid://18186pikpmwr6"
+uid = "uid://50vqr2e77ye2j"
 template = "file"
 
 [[aya_mist.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://cpbbcp5we1s4", path = "res://characters/aya/mist/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://cpbbcp5we1s4", path = "res://characters/aya/mist/texture.node", output = "palettes/default_2" } },
+    { palette = { uid = "uid://1ed1fg54kvs44", path = "res://characters/aya/mist/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://1ed1fg54kvs44", path = "res://characters/aya/mist/texture.node", output = "palettes/default_2" } },
 ]
 
 [[aya_mist.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://cpbbcp5we1s4", path = "res://characters/aya/mist/texture.node" } },
+    { image = { uid = "uid://1ed1fg54kvs44", path = "res://characters/aya/mist/texture.node" } },
 ]
 page_slots = 6
 
@@ -33,22 +33,22 @@ at = [{ stage = 0, file = 10200 }]
 chunks = { palette = "e60cbd12a3db18d303d7e78e762536fa3339bee0", image = "195bbc6bf54e1ad43f58aa097499486b1935ec2c" }
 
 [aya_dryfield]
-uid = "uid://sjomc8qdhlrz"
+uid = "uid://38970t72sfqbz"
 template = "file"
 
 [[aya_dryfield.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://ia3kabh7feir", path = "res://characters/aya/dryfield/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://ia3kabh7feir", path = "res://characters/aya/dryfield/texture.node", output = "palettes/default_2" } },
+    { palette = { uid = "uid://22s1w2p8rewj3", path = "res://characters/aya/dryfield/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://22s1w2p8rewj3", path = "res://characters/aya/dryfield/texture.node", output = "palettes/default_2" } },
 ]
 
 [[aya_dryfield.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://ia3kabh7feir", path = "res://characters/aya/dryfield/texture.node" } },
+    { image = { uid = "uid://22s1w2p8rewj3", path = "res://characters/aya/dryfield/texture.node" } },
 ]
 page_slots = 6
 
@@ -65,21 +65,21 @@ at = [{ stage = 0, file = 10300 }]
 chunks = { palette = "6046c8d1c5ebec9dc1af88d159055ee633ad76e4", image = "ead1d3128ff64d1d4cadc3723a3ffa90fe95add2" }
 
 [p08_snail]
-uid = "uid://qo94o02aiidk"
+uid = "uid://31e81qyt61fw8"
 template = "file"
 
 [[p08_snail.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1uj6fezx064bq", path = "res://weapons/p08/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://7k1x7m8w92bv6", path = "res://weapons/p08/texture.node", output = "palettes/default" } },
 ]
 
 [[p08_snail.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1uj6fezx064bq", path = "res://weapons/p08/texture.node" } },
+    { image = { uid = "uid://7k1x7m8w92bv6", path = "res://weapons/p08/texture.node" } },
 ]
 
 [[p08_snail.slots]]
@@ -89,7 +89,7 @@ type = "sound_bank"
 [[p08_snail.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://b7rdtd73le15", path = "res://packages/weapons/p08.node", output = "p08_snail" }
+package = { uid = "uid://18z4fv9ec1aa9", path = "res://packages/weapons/p08.node", output = "p08_snail" }
 
 [p08_snail.from.USA]
 at = [{ stage = 0, file = 10301 }]
@@ -100,21 +100,21 @@ at = [{ stage = 0, file = 10301 }]
 chunks = { palette = "49f18b6558a40ae37e91182e8a66626de05a613f", image = "595a735a08dd854894c95a6269def6533b52d08b" }
 
 [m93r]
-uid = "uid://13l72aniqazqw"
+uid = "uid://4gm279waeh9br"
 template = "file"
 
 [[m93r.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://syn84z2fmjcr", path = "res://weapons/m93r/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://39sspvktc3wkv", path = "res://weapons/m93r/texture.node", output = "palettes/default" } },
 ]
 
 [[m93r.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://syn84z2fmjcr", path = "res://weapons/m93r/texture.node" } },
+    { image = { uid = "uid://39sspvktc3wkv", path = "res://weapons/m93r/texture.node" } },
 ]
 
 [[m93r.slots]]
@@ -124,7 +124,7 @@ type = "sound_bank"
 [[m93r.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://1wrqha5t1tske", path = "res://packages/weapons/m93r.node" }
+package = { uid = "uid://7v7g8abjccepy", path = "res://packages/weapons/m93r.node" }
 
 [m93r.from.USA]
 at = [{ stage = 0, file = 10302 }]
@@ -135,21 +135,21 @@ at = [{ stage = 0, file = 10302 }]
 chunks = { palette = "cbdb817ed582b80cf2ddc81dd4acce7625598ab3", image = "4d34d0b2ad6a3202548d3e3880aaa1063a48fc99" }
 
 [m950]
-uid = "uid://5mijeayle2e8"
+uid = "uid://0mhm687dme850"
 template = "file"
 
 [[m950.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1mcmcori39oln", path = "res://weapons/m950/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://6n5cfs7t97zyb", path = "res://weapons/m950/texture.node", output = "palettes/default" } },
 ]
 
 [[m950.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1mcmcori39oln", path = "res://weapons/m950/texture.node" } },
+    { image = { uid = "uid://6n5cfs7t97zyb", path = "res://weapons/m950/texture.node" } },
 ]
 
 [[m950.slots]]
@@ -159,7 +159,7 @@ type = "sound_bank"
 [[m950.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://1t5n9w29e3mx7", path = "res://packages/weapons/m950.node" }
+package = { uid = "uid://7e124w3y38j6b", path = "res://packages/weapons/m950.node" }
 
 [m950.from.USA]
 at = [{ stage = 0, file = 10303 }]
@@ -170,21 +170,21 @@ at = [{ stage = 0, file = 10303 }]
 chunks = { palette = "7af0e4f61272c9120136d8a6dbf7ef9737795554", image = "7ef774a59f634b849c01b16e4b48a2f49f53f25d" }
 
 [p08]
-uid = "uid://1ax2nb1f4t4qx"
+uid = "uid://5bcyv4x3rbba9"
 template = "file"
 
 [[p08.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1uj6fezx064bq", path = "res://weapons/p08/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://7k1x7m8w92bv6", path = "res://weapons/p08/texture.node", output = "palettes/default" } },
 ]
 
 [[p08.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1uj6fezx064bq", path = "res://weapons/p08/texture.node" } },
+    { image = { uid = "uid://7k1x7m8w92bv6", path = "res://weapons/p08/texture.node" } },
 ]
 
 [[p08.slots]]
@@ -194,7 +194,7 @@ type = "sound_bank"
 [[p08.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://b7rdtd73le15", path = "res://packages/weapons/p08.node" }
+package = { uid = "uid://18z4fv9ec1aa9", path = "res://packages/weapons/p08.node" }
 
 [p08.from.USA]
 at = [{ stage = 0, file = 10304 }]
@@ -205,22 +205,22 @@ at = [{ stage = 0, file = 10304 }]
 chunks = { palette = "49f18b6558a40ae37e91182e8a66626de05a613f", image = "595a735a08dd854894c95a6269def6533b52d08b" }
 
 [p229]
-uid = "uid://l0kfqaio753o"
+uid = "uid://2crt5t0z37ncm"
 template = "file"
 
 [[p229.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://9hgarq6cdjmo", path = "res://weapons/p229/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://19yne8g5qfftd", path = "res://weapons/unused_85/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://12mst28hcyt50", path = "res://weapons/p229/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://57x5qkz8bf2yh", path = "res://weapons/unused_85/texture.node", output = "palettes/default" } },
 ]
 
 [[p229.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://9hgarq6cdjmo", path = "res://weapons/p229/texture.node" } },
+    { image = { uid = "uid://12mst28hcyt50", path = "res://weapons/p229/texture.node" } },
 ]
 
 [[p229.slots]]
@@ -230,7 +230,7 @@ type = "sound_bank"
 [[p229.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://boogbtqh12io", path = "res://packages/weapons/p229.node" }
+package = { uid = "uid://1ap2jhx9mnb00", path = "res://packages/weapons/p229.node" }
 
 [p229.from.USA]
 at = [{ stage = 0, file = 10305 }]
@@ -241,28 +241,28 @@ at = [{ stage = 0, file = 10305 }]
 chunks = { palette = "b593fae5c2b9e34c67b56fcc5cb2ec4dd74d9ef1", image = "cd04b81c03e2cb7eeaa5758bbfd7e4ba17096e98" }
 
 [unused_85]
-uid = "uid://12l46ignzxpbr"
+uid = "uid://4cywzs0czafbq"
 template = "file"
 
 [[unused_85.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://9hgarq6cdjmo", path = "res://weapons/p229/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://19yne8g5qfftd", path = "res://weapons/unused_85/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://12mst28hcyt50", path = "res://weapons/p229/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://57x5qkz8bf2yh", path = "res://weapons/unused_85/texture.node", output = "palettes/default" } },
 ]
 
 [[unused_85.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://19yne8g5qfftd", path = "res://weapons/unused_85/texture.node" } },
+    { image = { uid = "uid://57x5qkz8bf2yh", path = "res://weapons/unused_85/texture.node" } },
 ]
 
 [[unused_85.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://1poovdux1izi1", path = "res://packages/weapons/unused_85.node" }
+package = { uid = "uid://71b9f9rzw4t9s", path = "res://packages/weapons/unused_85.node" }
 
 [unused_85.from.USA]
 at = [{ stage = 0, file = 10306 }]
@@ -273,27 +273,27 @@ at = [{ stage = 0, file = 10306 }]
 chunks = { palette = "b593fae5c2b9e34c67b56fcc5cb2ec4dd74d9ef1", image = "9722b11c74e6bb2a707b3afbd40144ec7b3100f1" }
 
 [unused_86]
-uid = "uid://rcmoo12y9bd8"
+uid = "uid://33xd40fjygpyc"
 template = "file"
 
 [[unused_86.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1j22069xl66hn", path = "res://weapons/unused_86/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://694bw0qb25ktv", path = "res://weapons/unused_86/texture.node", output = "palettes/default" } },
 ]
 
 [[unused_86.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1j22069xl66hn", path = "res://weapons/unused_86/texture.node" } },
+    { image = { uid = "uid://694bw0qb25ktv", path = "res://weapons/unused_86/texture.node" } },
 ]
 
 [[unused_86.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://phvzyg4kb7sa", path = "res://packages/weapons/unused_86.node" }
+package = { uid = "uid://2x4nr30wqf81a", path = "res://packages/weapons/unused_86.node" }
 
 [unused_86.from.USA]
 at = [{ stage = 0, file = 10307 }]
@@ -304,27 +304,27 @@ at = [{ stage = 0, file = 10307 }]
 chunks = { palette = "da2d8baa91983a79dac70ca357f83df96839a4a4", image = "c56adfa9e01e9fe8ae95d726f7b4f05c3ead6846" }
 
 [unused_87]
-uid = "uid://1rzs9jypp1l3r"
+uid = "uid://79s452cxa7fgq"
 template = "file"
 
 [[unused_87.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://v5qhplmk88gu", path = "res://weapons/unused_86/unused_87_texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://3htmbsz4vm66y", path = "res://weapons/unused_86/unused_87_texture.node", output = "palettes/default" } },
 ]
 
 [[unused_87.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://v5qhplmk88gu", path = "res://weapons/unused_86/unused_87_texture.node" } },
+    { image = { uid = "uid://3htmbsz4vm66y", path = "res://weapons/unused_86/unused_87_texture.node" } },
 ]
 
 [[unused_87.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://phvzyg4kb7sa", path = "res://packages/weapons/unused_86.node", output = "unused_87" }
+package = { uid = "uid://2x4nr30wqf81a", path = "res://packages/weapons/unused_86.node", output = "unused_87" }
 
 [unused_87.from.USA]
 at = [{ stage = 0, file = 10308 }]
@@ -335,21 +335,21 @@ at = [{ stage = 0, file = 10308 }]
 chunks = { palette = "b66536429b67b7481f2427b7d0714eac904fc384", image = "a475f85da7ce020e04b3ea5b93f5a52ba96bc692" }
 
 [mongoose]
-uid = "uid://as1hls566fqr"
+uid = "uid://17c314sw7k3sk"
 template = "file"
 
 [[mongoose.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://pgm5vz11u2z2", path = "res://weapons/mongoose/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://2x0hebyr6z7we", path = "res://weapons/mongoose/texture.node", output = "palettes/default" } },
 ]
 
 [[mongoose.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://pgm5vz11u2z2", path = "res://weapons/mongoose/texture.node" } },
+    { image = { uid = "uid://2x0hebyr6z7we", path = "res://weapons/mongoose/texture.node" } },
 ]
 
 [[mongoose.slots]]
@@ -359,7 +359,7 @@ type = "sound_bank"
 [[mongoose.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://b7rdtd73le15", path = "res://packages/weapons/p08.node", output = "mongoose" }
+package = { uid = "uid://18z4fv9ec1aa9", path = "res://packages/weapons/p08.node", output = "mongoose" }
 
 [mongoose.from.USA]
 at = [{ stage = 0, file = 10309 }]
@@ -370,27 +370,27 @@ at = [{ stage = 0, file = 10309 }]
 chunks = { palette = "349ba8d02d31996f3cb94ad56586f7a65acb742b", image = "b27b2b70e25672659629ee739e34866eb1d2f985" }
 
 [unused_89]
-uid = "uid://1eq2c32g2p215"
+uid = "uid://5s9t6h2fqre49"
 template = "file"
 
 [[unused_89.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://i0gfx2or0dox", path = "res://weapons/unused_86/unused_89_texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://21sqx33bee02h", path = "res://weapons/unused_86/unused_89_texture.node", output = "palettes/default" } },
 ]
 
 [[unused_89.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://i0gfx2or0dox", path = "res://weapons/unused_86/unused_89_texture.node" } },
+    { image = { uid = "uid://21sqx33bee02h", path = "res://weapons/unused_86/unused_89_texture.node" } },
 ]
 
 [[unused_89.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://phvzyg4kb7sa", path = "res://packages/weapons/unused_86.node", output = "unused_89" }
+package = { uid = "uid://2x4nr30wqf81a", path = "res://packages/weapons/unused_86.node", output = "unused_89" }
 
 [unused_89.from.USA]
 at = [{ stage = 0, file = 10310 }]
@@ -401,27 +401,27 @@ at = [{ stage = 0, file = 10310 }]
 chunks = { palette = "94542d61f068d9992653f5736789bbb59f565cda", image = "d715dcdb2a9198357caa919f8137104318248642" }
 
 [grenade_pistol]
-uid = "uid://1t7hxpup8zmjn"
+uid = "uid://7e72ja6qrv273"
 template = "file"
 
 [[grenade_pistol.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://hfgl2pkqzuth", path = "res://weapons/grenade_pistol/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://1znj3xyrf5g65", path = "res://weapons/grenade_pistol/texture.node", output = "palettes/default" } },
 ]
 
 [[grenade_pistol.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://hfgl2pkqzuth", path = "res://weapons/grenade_pistol/texture.node" } },
+    { image = { uid = "uid://1znj3xyrf5g65", path = "res://weapons/grenade_pistol/texture.node" } },
 ]
 
 [[grenade_pistol.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://1km7xtgr2u4cz", path = "res://packages/weapons/grenade_pistol.node" }
+package = { uid = "uid://6etr6j22q6fwk", path = "res://packages/weapons/grenade_pistol.node" }
 
 [grenade_pistol.from.USA]
 at = [{ stage = 0, file = 10311 }]
@@ -432,27 +432,27 @@ at = [{ stage = 0, file = 10311 }]
 chunks = { palette = "436620fc4e182be25cd7249f0674e4b7ea0469ec", image = "ac6c6dbf227c68a2576431832567b886ffc449d8" }
 
 [mm1]
-uid = "uid://ke88m76kgukg"
+uid = "uid://2ag8vft50epp0"
 template = "file"
 
 [[mm1.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://7gmlhblwc2a7", path = "res://weapons/mm1/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://0v8a80njh26mf", path = "res://weapons/mm1/texture.node", output = "palettes/default" } },
 ]
 
 [[mm1.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://7gmlhblwc2a7", path = "res://weapons/mm1/texture.node" } },
+    { image = { uid = "uid://0v8a80njh26mf", path = "res://weapons/mm1/texture.node" } },
 ]
 
 [[mm1.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://1km7xtgr2u4cz", path = "res://packages/weapons/grenade_pistol.node", output = "mm1" }
+package = { uid = "uid://6etr6j22q6fwk", path = "res://packages/weapons/grenade_pistol.node", output = "mm1" }
 
 [mm1.from.USA]
 at = [{ stage = 0, file = 10312 }]
@@ -463,27 +463,27 @@ at = [{ stage = 0, file = 10312 }]
 chunks = { palette = "88f4446b3d3c6e68056d4ca07bedd163c168626f", image = "e1c242525f4ca2c0eb4d5e7bd901dce7924dfabb" }
 
 [pa3]
-uid = "uid://xytnvrd0rcp0"
+uid = "uid://3w2wvnr4mjf84"
 template = "file"
 
 [[pa3.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://3wocbnkcxwgv", path = "res://weapons/pa3/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://0e8t8csp47bmz", path = "res://weapons/pa3/texture.node", output = "palettes/default" } },
 ]
 
 [[pa3.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://3wocbnkcxwgv", path = "res://weapons/pa3/texture.node" } },
+    { image = { uid = "uid://0e8t8csp47bmz", path = "res://weapons/pa3/texture.node" } },
 ]
 
 [[pa3.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://184vbqt1w2qd", path = "res://packages/weapons/pa3.node" }
+package = { uid = "uid://04fa94myxgtpn", path = "res://packages/weapons/pa3.node" }
 
 [pa3.from.USA]
 at = [{ stage = 0, file = 10313 }]
@@ -494,27 +494,27 @@ at = [{ stage = 0, file = 10313 }]
 chunks = { palette = "4472c8b45388ed0feb13847e91c1d00702f644f4", image = "877cd824c3988c6ac19016388f6c766f0772c854" }
 
 [sp12]
-uid = "uid://dlyukd5ee45h"
+uid = "uid://1hq2nfhxqsqm5"
 template = "file"
 
 [[sp12.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://m4x6qkrzrxqq", path = "res://weapons/sp12/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://2gvvhsh6mvwmj", path = "res://weapons/sp12/texture.node", output = "palettes/default" } },
 ]
 
 [[sp12.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://m4x6qkrzrxqq", path = "res://weapons/sp12/texture.node" } },
+    { image = { uid = "uid://2gvvhsh6mvwmj", path = "res://weapons/sp12/texture.node" } },
 ]
 
 [[sp12.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://184vbqt1w2qd", path = "res://packages/weapons/pa3.node", output = "sp12" }
+package = { uid = "uid://04fa94myxgtpn", path = "res://packages/weapons/pa3.node", output = "sp12" }
 
 [sp12.from.USA]
 at = [{ stage = 0, file = 10314 }]
@@ -525,27 +525,27 @@ at = [{ stage = 0, file = 10314 }]
 chunks = { palette = "8a22dd0b6e15cd2f6dd89444da42860347f0157e", image = "f07fc4a875b1f08e2be894d4619ad7f4609a1498" }
 
 [as12]
-uid = "uid://j13fyfjn1x9m"
+uid = "uid://25gq6wzb8mwda"
 template = "file"
 
 [[as12.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://12pbg2pydikyo", path = "res://weapons/as12/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://4dchkxg8zafx0", path = "res://weapons/as12/texture.node", output = "palettes/default" } },
 ]
 
 [[as12.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://12pbg2pydikyo", path = "res://weapons/as12/texture.node" } },
+    { image = { uid = "uid://4dchkxg8zafx0", path = "res://weapons/as12/texture.node" } },
 ]
 
 [[as12.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://1w1z9f1u7tvln", path = "res://packages/weapons/as12.node" }
+package = { uid = "uid://7rkvts42f3d1v", path = "res://packages/weapons/as12.node" }
 
 [as12.from.USA]
 at = [{ stage = 0, file = 10315 }]
@@ -556,22 +556,22 @@ at = [{ stage = 0, file = 10315 }]
 chunks = { palette = "86d70a4d4b75b8d9e5093fb849e1ca54b960f380", image = "c225e1581436768fdb835c4c2d64e9f766f9a3f2" }
 
 [m4a1]
-uid = "uid://b18yotfjvjxh"
+uid = "uid://189ztvy6hknd5"
 template = "file"
 
 [[m4a1.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1y2k6zwojc7fd", path = "res://weapons/m4a1/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://r83olx2s5cxz", path = "res://weapons/m4a1_bayonet/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://7zzj2sb1akgws", path = "res://weapons/m4a1/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://33epktxdae167", path = "res://weapons/m4a1_bayonet/texture.node", output = "palettes/default" } },
 ]
 
 [[m4a1.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1y2k6zwojc7fd", path = "res://weapons/m4a1/texture.node" } },
+    { image = { uid = "uid://7zzj2sb1akgws", path = "res://weapons/m4a1/texture.node" } },
 ]
 
 [[m4a1.slots]]
@@ -581,7 +581,7 @@ type = "sound_bank"
 [[m4a1.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://axipoco933bx", path = "res://packages/weapons/m4a1.node" }
+package = { uid = "uid://17xwacx6a7z4x", path = "res://packages/weapons/m4a1.node" }
 
 [m4a1.from.USA]
 at = [{ stage = 0, file = 10316 }]
@@ -592,21 +592,21 @@ at = [{ stage = 0, file = 10316 }]
 chunks = { palette = "1c635e134b09b6c48fe5c078fe694d65c4311a07", image = "3ab0ad2585d3ff209ede0d2a27ee9ab140aa6b8a" }
 
 [m249]
-uid = "uid://5xpkwrn34ymk"
+uid = "uid://0nnzjh9n0qntc"
 template = "file"
 
 [[m249.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1s7jnk65j60j9", path = "res://weapons/m249/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://7ajakr0fvnksn", path = "res://weapons/m249/texture.node", output = "palettes/default" } },
 ]
 
 [[m249.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1s7jnk65j60j9", path = "res://weapons/m249/texture.node" } },
+    { image = { uid = "uid://7ajakr0fvnksn", path = "res://weapons/m249/texture.node" } },
 ]
 
 [[m249.slots]]
@@ -616,7 +616,7 @@ type = "sound_bank"
 [[m249.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://169wpdhe61mvw", path = "res://packages/weapons/m249.node" }
+package = { uid = "uid://4te40c0sz4e0w", path = "res://packages/weapons/m249.node" }
 
 [m249.from.USA]
 at = [{ stage = 0, file = 10317 }]
@@ -627,27 +627,27 @@ at = [{ stage = 0, file = 10317 }]
 chunks = { palette = "cc3e3d112d0a653fea5af28c7fac85fa0c13f9a4", image = "34049fe39e246ac356a6dfcad3a38224cd40166f" }
 
 [unused_91]
-uid = "uid://naxnuo2ox9x9"
+uid = "uid://2n49afpe8843x"
 template = "file"
 
 [[unused_91.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1uj6fezx064bq", path = "res://weapons/p08/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://7k1x7m8w92bv6", path = "res://weapons/p08/texture.node", output = "palettes/default" } },
 ]
 
 [[unused_91.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1uj6fezx064bq", path = "res://weapons/p08/texture.node" } },
+    { image = { uid = "uid://7k1x7m8w92bv6", path = "res://weapons/p08/texture.node" } },
 ]
 
 [[unused_91.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://phvzyg4kb7sa", path = "res://packages/weapons/unused_86.node", output = "unused_91" }
+package = { uid = "uid://2x4nr30wqf81a", path = "res://packages/weapons/unused_86.node", output = "unused_91" }
 
 [unused_91.from.USA]
 at = [{ stage = 0, file = 10318 }]
@@ -658,21 +658,21 @@ at = [{ stage = 0, file = 10318 }]
 chunks = { palette = "49f18b6558a40ae37e91182e8a66626de05a613f", image = "595a735a08dd854894c95a6269def6533b52d08b" }
 
 [tonfa_baton]
-uid = "uid://4ixhow4emghz"
+uid = "uid://0gh2s49ytwpr7"
 template = "file"
 
 [[tonfa_baton.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1nyrxddjckc44", path = "res://weapons/tonfa_baton/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://6v27kjweccgjm", path = "res://weapons/tonfa_baton/texture.node", output = "palettes/default" } },
 ]
 
 [[tonfa_baton.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1nyrxddjckc44", path = "res://weapons/tonfa_baton/texture.node" } },
+    { image = { uid = "uid://6v27kjweccgjm", path = "res://weapons/tonfa_baton/texture.node" } },
 ]
 
 [[tonfa_baton.slots]]
@@ -682,7 +682,7 @@ type = "sound_bank"
 [[tonfa_baton.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://1608hpzc40zcl", path = "res://packages/weapons/tonfa_baton.node" }
+package = { uid = "uid://4sepwjy3ppnqn", path = "res://packages/weapons/tonfa_baton.node" }
 
 [tonfa_baton.from.USA]
 at = [{ stage = 0, file = 10319 }]
@@ -693,22 +693,22 @@ at = [{ stage = 0, file = 10319 }]
 chunks = { palette = "87358b9d4309237fd64ae8a52f475f2f0f3463ba", image = "4f133d590448bfe752593b8385b3accab668228a" }
 
 [m4a1_p1]
-uid = "uid://1e8awrbkiilro"
+uid = "uid://5qg4fwwdhvm5m"
 template = "file"
 
 [[m4a1_p1.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1y2k6zwojc7fd", path = "res://weapons/m4a1/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://r83olx2s5cxz", path = "res://weapons/m4a1_bayonet/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://7zzj2sb1akgws", path = "res://weapons/m4a1/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://33epktxdae167", path = "res://weapons/m4a1_bayonet/texture.node", output = "palettes/default" } },
 ]
 
 [[m4a1_p1.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1y2k6zwojc7fd", path = "res://weapons/m4a1/texture.node" } },
+    { image = { uid = "uid://7zzj2sb1akgws", path = "res://weapons/m4a1/texture.node" } },
 ]
 
 [[m4a1_p1.slots]]
@@ -718,7 +718,7 @@ type = "sound_bank"
 [[m4a1_p1.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://axipoco933bx", path = "res://packages/weapons/m4a1.node", output = "m4a1_p1" }
+package = { uid = "uid://17xwacx6a7z4x", path = "res://packages/weapons/m4a1.node", output = "m4a1_p1" }
 
 [m4a1_p1.from.USA]
 at = [{ stage = 0, file = 10320 }]
@@ -729,22 +729,22 @@ at = [{ stage = 0, file = 10320 }]
 chunks = { palette = "1c635e134b09b6c48fe5c078fe694d65c4311a07", image = "3ab0ad2585d3ff209ede0d2a27ee9ab140aa6b8a" }
 
 [m4a1_p2]
-uid = "uid://m6qtarjsz5a8"
+uid = "uid://2h1rzktshnzc0"
 template = "file"
 
 [[m4a1_p2.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1y2k6zwojc7fd", path = "res://weapons/m4a1/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://r83olx2s5cxz", path = "res://weapons/m4a1_bayonet/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://7zzj2sb1akgws", path = "res://weapons/m4a1/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://33epktxdae167", path = "res://weapons/m4a1_bayonet/texture.node", output = "palettes/default" } },
 ]
 
 [[m4a1_p2.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1y2k6zwojc7fd", path = "res://weapons/m4a1/texture.node" } },
+    { image = { uid = "uid://7zzj2sb1akgws", path = "res://weapons/m4a1/texture.node" } },
 ]
 
 [[m4a1_p2.slots]]
@@ -754,7 +754,7 @@ type = "sound_bank"
 [[m4a1_p2.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://axipoco933bx", path = "res://packages/weapons/m4a1.node", output = "m4a1_p2" }
+package = { uid = "uid://17xwacx6a7z4x", path = "res://packages/weapons/m4a1.node", output = "m4a1_p2" }
 
 [m4a1_p2.from.USA]
 at = [{ stage = 0, file = 10321 }]
@@ -765,21 +765,21 @@ at = [{ stage = 0, file = 10321 }]
 chunks = { palette = "1c635e134b09b6c48fe5c078fe694d65c4311a07", image = "3ab0ad2585d3ff209ede0d2a27ee9ab140aa6b8a" }
 
 [hypervelocity]
-uid = "uid://1jxu0k8181mvb"
+uid = "uid://6cbj2954ccng7"
 template = "file"
 
 [[hypervelocity.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1o3hjqi9hokyq", path = "res://weapons/hypervelocity/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://6vhh76kbsv592", path = "res://weapons/hypervelocity/texture.node", output = "palettes/default" } },
 ]
 
 [[hypervelocity.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1o3hjqi9hokyq", path = "res://weapons/hypervelocity/texture.node" } },
+    { image = { uid = "uid://6vhh76kbsv592", path = "res://weapons/hypervelocity/texture.node" } },
 ]
 
 [[hypervelocity.slots]]
@@ -789,7 +789,7 @@ type = "sound_bank"
 [[hypervelocity.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://bahvmrty58", path = "res://packages/weapons/hypervelocity.node" }
+package = { uid = "uid://0010jzeb0x58w", path = "res://packages/weapons/hypervelocity.node" }
 
 [hypervelocity.from.USA]
 at = [{ stage = 0, file = 10322 }]
@@ -800,27 +800,27 @@ at = [{ stage = 0, file = 10322 }]
 chunks = { palette = "0dc2885eb39aca4f61c421c41c175e2a05fb3312", image = "76025d77dc8e1c651cd624b5797adcda9e3e8108" }
 
 [gunblade]
-uid = "uid://1dro29mkga3aw"
+uid = "uid://5nt3xep3c7bsr"
 template = "file"
 
 [[gunblade.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://shn32m7e3l3z", path = "res://weapons/gunblade/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://382jrg1sxndwz", path = "res://weapons/gunblade/texture.node", output = "palettes/default" } },
 ]
 
 [[gunblade.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://shn32m7e3l3z", path = "res://weapons/gunblade/texture.node" } },
+    { image = { uid = "uid://382jrg1sxndwz", path = "res://weapons/gunblade/texture.node" } },
 ]
 
 [[gunblade.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://1q5ho5i422dtk", path = "res://packages/weapons/gunblade.node" }
+package = { uid = "uid://731v7h57b3s3r", path = "res://packages/weapons/gunblade.node" }
 
 [gunblade.from.USA]
 at = [{ stage = 0, file = 10323 }]
@@ -831,27 +831,27 @@ at = [{ stage = 0, file = 10323 }]
 chunks = { palette = "3222ddbed8bd982d2a97697358c03aa7126149f9", image = "f788b0886719afb2a9883282496d01e421a63614" }
 
 [unused_97]
-uid = "uid://hioxi0kf7lvv"
+uid = "uid://2001yh1enracb"
 template = "file"
 
 [[unused_97.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1uj6fezx064bq", path = "res://weapons/p08/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://7k1x7m8w92bv6", path = "res://weapons/p08/texture.node", output = "palettes/default" } },
 ]
 
 [[unused_97.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1uj6fezx064bq", path = "res://weapons/p08/texture.node" } },
+    { image = { uid = "uid://7k1x7m8w92bv6", path = "res://weapons/p08/texture.node" } },
 ]
 
 [[unused_97.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://phvzyg4kb7sa", path = "res://packages/weapons/unused_86.node", output = "unused_97" }
+package = { uid = "uid://2x4nr30wqf81a", path = "res://packages/weapons/unused_86.node", output = "unused_97" }
 
 [unused_97.from.USA]
 at = [{ stage = 0, file = 10324 }]
@@ -862,21 +862,21 @@ at = [{ stage = 0, file = 10324 }]
 chunks = { palette = "49f18b6558a40ae37e91182e8a66626de05a613f", image = "595a735a08dd854894c95a6269def6533b52d08b" }
 
 [m4a1_hammer]
-uid = "uid://vsw4uqrx0ue8"
+uid = "uid://3m5tnxzrh9hq0"
 template = "file"
 
 [[m4a1_hammer.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1thc0xio15tpz", path = "res://weapons/m4a1_hammer/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://7f70mxeqb51nq", path = "res://weapons/m4a1_hammer/texture.node", output = "palettes/default" } },
 ]
 
 [[m4a1_hammer.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1thc0xio15tpz", path = "res://weapons/m4a1_hammer/texture.node" } },
+    { image = { uid = "uid://7f70mxeqb51nq", path = "res://weapons/m4a1_hammer/texture.node" } },
 ]
 
 [[m4a1_hammer.slots]]
@@ -886,7 +886,7 @@ type = "sound_bank"
 [[m4a1_hammer.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://wdiv0eu4mel9", path = "res://packages/weapons/m4a1_hammer.node" }
+package = { uid = "uid://3p8tj96g3z3tx", path = "res://packages/weapons/m4a1_hammer.node" }
 
 [m4a1_hammer.from.USA]
 at = [{ stage = 0, file = 10325 }]
@@ -897,22 +897,22 @@ at = [{ stage = 0, file = 10325 }]
 chunks = { palette = "038b8dccbe9b54b8854cbf4f9c77d06d6c5097ec", image = "6b3ae70448e7a13b7ce42cc2881f39fc09c0aa1d" }
 
 [m4a1_bayonet]
-uid = "uid://1j3a4wmkkw0a0"
+uid = "uid://698b8bqfvq3b8"
 template = "file"
 
 [[m4a1_bayonet.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1y2k6zwojc7fd", path = "res://weapons/m4a1/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://r83olx2s5cxz", path = "res://weapons/m4a1_bayonet/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://7zzj2sb1akgws", path = "res://weapons/m4a1/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://33epktxdae167", path = "res://weapons/m4a1_bayonet/texture.node", output = "palettes/default" } },
 ]
 
 [[m4a1_bayonet.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://r83olx2s5cxz", path = "res://weapons/m4a1_bayonet/texture.node" } },
+    { image = { uid = "uid://33epktxdae167", path = "res://weapons/m4a1_bayonet/texture.node" } },
 ]
 
 [[m4a1_bayonet.slots]]
@@ -922,7 +922,7 @@ type = "sound_bank"
 [[m4a1_bayonet.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://vuongu1qfeng", path = "res://packages/weapons/m4a1_bayonet.node" }
+package = { uid = "uid://3mbmx8dp5xnfc", path = "res://packages/weapons/m4a1_bayonet.node" }
 
 [m4a1_bayonet.from.USA]
 at = [{ stage = 0, file = 10326 }]
@@ -933,27 +933,27 @@ at = [{ stage = 0, file = 10326 }]
 chunks = { palette = "1c635e134b09b6c48fe5c078fe694d65c4311a07", image = "3c3484964979b56edb9d0dbaa84c87697d261f62" }
 
 [m4a1_grenade]
-uid = "uid://gvwrw649t787"
+uid = "uid://1xp2j60df6rpq"
 template = "file"
 
 [[m4a1_grenade.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://9hmyayz043l9", path = "res://weapons/m4a1_grenade/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://12nd0n8w3zxsd", path = "res://weapons/m4a1_grenade/texture.node", output = "palettes/default" } },
 ]
 
 [[m4a1_grenade.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://9hmyayz043l9", path = "res://weapons/m4a1_grenade/texture.node" } },
+    { image = { uid = "uid://12nd0n8w3zxsd", path = "res://weapons/m4a1_grenade/texture.node" } },
 ]
 
 [[m4a1_grenade.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://iavjcx8irddv", path = "res://packages/weapons/m4a1_grenade.node" }
+package = { uid = "uid://22vjm0f7h1zm3", path = "res://packages/weapons/m4a1_grenade.node" }
 
 [m4a1_grenade.from.USA]
 at = [{ stage = 0, file = 10327 }]
@@ -964,21 +964,21 @@ at = [{ stage = 0, file = 10327 }]
 chunks = { palette = "49482dc80bc9171707325c233e007cd9f0c8ca77", image = "c35c68593db14bf9bb522313c0c36761148af7f1" }
 
 [m4a1_pyke]
-uid = "uid://j89d499rqjfa"
+uid = "uid://267zpm553gcyp"
 template = "file"
 
 [[m4a1_pyke.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://11xizcvgfpstc", path = "res://weapons/m4a1_pyke/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://4aj9rs3r8bz90", path = "res://weapons/m4a1_pyke/texture.node", output = "palettes/default" } },
 ]
 
 [[m4a1_pyke.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://11xizcvgfpstc", path = "res://weapons/m4a1_pyke/texture.node" } },
+    { image = { uid = "uid://4aj9rs3r8bz90", path = "res://weapons/m4a1_pyke/texture.node" } },
 ]
 
 [[m4a1_pyke.slots]]
@@ -988,7 +988,7 @@ type = "sound_bank"
 [[m4a1_pyke.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://1e4cy7zo0eg6l", path = "res://packages/weapons/m4a1_pyke.node" }
+package = { uid = "uid://5q3aqbpycx6bd", path = "res://packages/weapons/m4a1_pyke.node" }
 
 [m4a1_pyke.from.USA]
 at = [{ stage = 0, file = 10328 }]
@@ -999,21 +999,21 @@ at = [{ stage = 0, file = 10328 }]
 chunks = { palette = "acf6a4054ccde8e3966ac16536b8f5601bfb627d", image = "d0ba123ce7f142ec1874d8ee52533ef13b2161f3" }
 
 [m4a1_javelin]
-uid = "uid://1iyw2dtyf2o2z"
+uid = "uid://68t2zptc9rbbb"
 template = "file"
 
 [[m4a1_javelin.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://hrsm4u7pwwtu", path = "res://weapons/m4a1_javelin/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://20xkt4x52b0sj", path = "res://weapons/m4a1_javelin/texture.node", output = "palettes/default" } },
 ]
 
 [[m4a1_javelin.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://hrsm4u7pwwtu", path = "res://weapons/m4a1_javelin/texture.node" } },
+    { image = { uid = "uid://20xkt4x52b0sj", path = "res://weapons/m4a1_javelin/texture.node" } },
 ]
 
 [[m4a1_javelin.slots]]
@@ -1023,7 +1023,7 @@ type = "sound_bank"
 [[m4a1_javelin.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://98xzi8q9kjhy", path = "res://packages/weapons/m4a1_javelin.node" }
+package = { uid = "uid://11s5mfmr8kw5p", path = "res://packages/weapons/m4a1_javelin.node" }
 
 [m4a1_javelin.from.USA]
 at = [{ stage = 0, file = 10329 }]
@@ -1034,21 +1034,21 @@ at = [{ stage = 0, file = 10329 }]
 chunks = { palette = "0e2a3313836605cd6d047f6fb89dfeb61f946e8a", image = "fd15cf39294b4adbed239aa4e3b1062ac8100c0a" }
 
 [mp5a5]
-uid = "uid://kogi2su73kev"
+uid = "uid://2bhfv91kcjt8q"
 template = "file"
 
 [[mp5a5.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://lhr14kac55jo", path = "res://weapons/mp5a5/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://2egkr94sg9qtm", path = "res://weapons/mp5a5/texture.node", output = "palettes/default" } },
 ]
 
 [[mp5a5.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://lhr14kac55jo", path = "res://weapons/mp5a5/texture.node" } },
+    { image = { uid = "uid://2egkr94sg9qtm", path = "res://weapons/mp5a5/texture.node" } },
 ]
 
 [[mp5a5.slots]]
@@ -1058,7 +1058,7 @@ type = "sound_bank"
 [[mp5a5.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://1bh3tnigifo9w", path = "res://packages/weapons/mp5a5.node" }
+package = { uid = "uid://5de0gy2h856n4", path = "res://packages/weapons/mp5a5.node" }
 
 [mp5a5.from.USA]
 at = [{ stage = 0, file = 10330 }]
@@ -1069,21 +1069,21 @@ at = [{ stage = 0, file = 10330 }]
 chunks = { palette = "979260d0f5e74379e46951abae016f4550b12753", image = "703522e81db4e575af786bf5065a161bd60bf4bc" }
 
 [mp5a5_p1]
-uid = "uid://1cjjwyrgwd85z"
+uid = "uid://5havq2rvrxymq"
 template = "file"
 
 [[mp5a5_p1.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://lhr14kac55jo", path = "res://weapons/mp5a5/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://2egkr94sg9qtm", path = "res://weapons/mp5a5/texture.node", output = "palettes/default" } },
 ]
 
 [[mp5a5_p1.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://lhr14kac55jo", path = "res://weapons/mp5a5/texture.node" } },
+    { image = { uid = "uid://2egkr94sg9qtm", path = "res://weapons/mp5a5/texture.node" } },
 ]
 
 [[mp5a5_p1.slots]]
@@ -1093,7 +1093,7 @@ type = "sound_bank"
 [[mp5a5_p1.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://1bh3tnigifo9w", path = "res://packages/weapons/mp5a5.node", output = "mp5a5_p1" }
+package = { uid = "uid://5de0gy2h856n4", path = "res://packages/weapons/mp5a5.node", output = "mp5a5_p1" }
 
 [mp5a5_p1.from.USA]
 at = [{ stage = 0, file = 10331 }]
@@ -1104,21 +1104,21 @@ at = [{ stage = 0, file = 10331 }]
 chunks = { palette = "979260d0f5e74379e46951abae016f4550b12753", image = "703522e81db4e575af786bf5065a161bd60bf4bc" }
 
 [mp5a5_p2]
-uid = "uid://xsvhp1z0ustu"
+uid = "uid://3vfjn03d5nabj"
 template = "file"
 
 [[mp5a5_p2.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://lhr14kac55jo", path = "res://weapons/mp5a5/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://2egkr94sg9qtm", path = "res://weapons/mp5a5/texture.node", output = "palettes/default" } },
 ]
 
 [[mp5a5_p2.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://lhr14kac55jo", path = "res://weapons/mp5a5/texture.node" } },
+    { image = { uid = "uid://2egkr94sg9qtm", path = "res://weapons/mp5a5/texture.node" } },
 ]
 
 [[mp5a5_p2.slots]]
@@ -1128,7 +1128,7 @@ type = "sound_bank"
 [[mp5a5_p2.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://1bh3tnigifo9w", path = "res://packages/weapons/mp5a5.node", output = "mp5a5_p2" }
+package = { uid = "uid://5de0gy2h856n4", path = "res://packages/weapons/mp5a5.node", output = "mp5a5_p2" }
 
 [mp5a5_p2.from.USA]
 at = [{ stage = 0, file = 10332 }]
@@ -1139,22 +1139,22 @@ at = [{ stage = 0, file = 10332 }]
 chunks = { palette = "979260d0f5e74379e46951abae016f4550b12753", image = "703522e81db4e575af786bf5065a161bd60bf4bc" }
 
 [aya_akropolis]
-uid = "uid://1teumqyjo551d"
+uid = "uid://7eyykr8swb361"
 template = "file"
 
 [[aya_akropolis.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1nx6qteo80dg8", path = "res://characters/aya/akropolis/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1nx6qteo80dg8", path = "res://characters/aya/akropolis/texture.node", output = "palettes/default_2" } },
+    { palette = { uid = "uid://6tx2hs1b2xk0r", path = "res://characters/aya/akropolis/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://6tx2hs1b2xk0r", path = "res://characters/aya/akropolis/texture.node", output = "palettes/default_2" } },
 ]
 
 [[aya_akropolis.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1nx6qteo80dg8", path = "res://characters/aya/akropolis/texture.node" } },
+    { image = { uid = "uid://6tx2hs1b2xk0r", path = "res://characters/aya/akropolis/texture.node" } },
 ]
 
 [[aya_akropolis.slots]]
@@ -1170,22 +1170,22 @@ at = [{ stage = 0, file = 10400 }]
 chunks = { image = "61f4b513814507d49d32932f2f46ae4f6bb2ba88", palette = "060e8dea2a0231536204a8a83956a8f90f7a145f" }
 
 [aya_range]
-uid = "uid://12p2cb5hbm5yz"
+uid = "uid://4dbqay8e1n9nv"
 template = "file"
 
 [[aya_range.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://cpbbcp5we1s4", path = "res://characters/aya/mist/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://cpbbcp5we1s4", path = "res://characters/aya/mist/texture.node", output = "palettes/default_2" } },
+    { palette = { uid = "uid://1ed1fg54kvs44", path = "res://characters/aya/mist/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://1ed1fg54kvs44", path = "res://characters/aya/mist/texture.node", output = "palettes/default_2" } },
 ]
 
 [[aya_range.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://cpbbcp5we1s4", path = "res://characters/aya/mist/texture.node" } },
+    { image = { uid = "uid://1ed1fg54kvs44", path = "res://characters/aya/mist/texture.node" } },
 ]
 page_slots = 6
 
@@ -1202,7 +1202,7 @@ at = [{ stage = 0, file = 10500 }, { stage = 0, file = 10600 }]
 chunks = { palette = "e60cbd12a3db18d303d7e78e762536fa3339bee0", image = "195bbc6bf54e1ad43f58aa097499486b1935ec2c" }
 
 [grenade_pistol_fragmentation_sounds]
-uid = "uid://2evjom07asuv"
+uid = "uid://08t3nzy88pxwq"
 template = "file"
 slots = [
     { name = "sound_bank", type = "sound_bank" },
@@ -1215,7 +1215,7 @@ at = [{ stage = 0, file = 11000 }, { stage = 0, file = 11001 }]
 at = [{ stage = 0, file = 11000 }, { stage = 0, file = 11001 }]
 
 [grenade_pistol_airburst_sounds]
-uid = "uid://16tzst50vkfrw"
+uid = "uid://4wfb7dpkpk6yw"
 template = "file"
 slots = [
     { name = "sound_bank", type = "sound_bank" },
@@ -1228,7 +1228,7 @@ at = [{ stage = 0, file = 11002 }]
 at = [{ stage = 0, file = 11002 }]
 
 [grenade_pistol_riot_sounds]
-uid = "uid://625hl4kgofp4"
+uid = "uid://0p4d4xttsshbr"
 template = "file"
 slots = [
     { name = "sound_bank", type = "sound_bank" },
@@ -1241,7 +1241,7 @@ at = [{ stage = 0, file = 11003 }]
 at = [{ stage = 0, file = 11003 }]
 
 [mm1_fragmentation_sounds]
-uid = "uid://d75ewu21mi29"
+uid = "uid://1g6yx1jbqskfh"
 template = "file"
 slots = [
     { name = "sound_bank", type = "sound_bank" },
@@ -1254,7 +1254,7 @@ at = [{ stage = 0, file = 11004 }]
 at = [{ stage = 0, file = 11004 }]
 
 [mm1_airburst_sounds]
-uid = "uid://cms69puu8hhe"
+uid = "uid://1e4tcygf79w42"
 template = "file"
 slots = [
     { name = "sound_bank", type = "sound_bank" },
@@ -1267,7 +1267,7 @@ at = [{ stage = 0, file = 11005 }]
 at = [{ stage = 0, file = 11005 }]
 
 [mm1_riot_sounds]
-uid = "uid://1xjo8tahw9fd4"
+uid = "uid://7y27d1g8zq6g8"
 template = "file"
 slots = [
     { name = "sound_bank", type = "sound_bank" },
@@ -1280,7 +1280,7 @@ at = [{ stage = 0, file = 11006 }]
 at = [{ stage = 0, file = 11006 }]
 
 [pa3_buckshot_sounds]
-uid = "uid://9i6ue7hev2pn"
+uid = "uid://12q6dzx7fhgbv"
 template = "file"
 slots = [
     { name = "sound_bank", type = "sound_bank" },
@@ -1293,7 +1293,7 @@ at = [{ stage = 0, file = 11007 }]
 at = [{ stage = 0, file = 11007 }]
 
 [pa3_firefly_sounds]
-uid = "uid://13nyvidc44qk6"
+uid = "uid://4gx2aq40x9rvp"
 template = "file"
 slots = [
     { name = "sound_bank", type = "sound_bank" },
@@ -1306,7 +1306,7 @@ at = [{ stage = 0, file = 11008 }]
 at = [{ stage = 0, file = 11008 }]
 
 [pa3_rifled_slug_sounds]
-uid = "uid://w0r9o749nvio"
+uid = "uid://3mzbygcj8da2g"
 template = "file"
 slots = [
     { name = "sound_bank", type = "sound_bank" },
@@ -1319,7 +1319,7 @@ at = [{ stage = 0, file = 11009 }]
 at = [{ stage = 0, file = 11009 }]
 
 [sp12_buckshot_sounds]
-uid = "uid://162cxniobwq68"
+uid = "uid://4snkhej9cgxw0"
 template = "file"
 slots = [
     { name = "sound_bank", type = "sound_bank" },
@@ -1332,7 +1332,7 @@ at = [{ stage = 0, file = 11010 }]
 at = [{ stage = 0, file = 11010 }]
 
 [sp12_firefly_sounds]
-uid = "uid://1pxtkso2dglln"
+uid = "uid://728y9988kxhjv"
 template = "file"
 slots = [
     { name = "sound_bank", type = "sound_bank" },
@@ -1345,7 +1345,7 @@ at = [{ stage = 0, file = 11011 }]
 at = [{ stage = 0, file = 11011 }]
 
 [sp12_rifled_slug_sounds]
-uid = "uid://2od11f8uc0lf"
+uid = "uid://09rxc36wg7f03"
 template = "file"
 slots = [
     { name = "sound_bank", type = "sound_bank" },
@@ -1358,7 +1358,7 @@ at = [{ stage = 0, file = 11012 }]
 at = [{ stage = 0, file = 11012 }]
 
 [as12_buckshot_sounds]
-uid = "uid://gm8f3y7ehujc"
+uid = "uid://1wpn17mhzfqpr"
 template = "file"
 slots = [
     { name = "sound_bank", type = "sound_bank" },
@@ -1371,7 +1371,7 @@ at = [{ stage = 0, file = 11013 }]
 at = [{ stage = 0, file = 11013 }]
 
 [as12_firefly_sounds]
-uid = "uid://3xsj2dffkcxb"
+uid = "uid://0ece8dq1t3pbf"
 template = "file"
 slots = [
     { name = "sound_bank", type = "sound_bank" },
@@ -1384,7 +1384,7 @@ at = [{ stage = 0, file = 11014 }]
 at = [{ stage = 0, file = 11014 }]
 
 [as12_rifled_slug_sounds]
-uid = "uid://1xx5kk13ydeim"
+uid = "uid://7ze09rrq79t5y"
 template = "file"
 slots = [
     { name = "sound_bank", type = "sound_bank" },
@@ -1397,7 +1397,7 @@ at = [{ stage = 0, file = 11015 }]
 at = [{ stage = 0, file = 11015 }]
 
 [m4a1_grenade_fragmentation_sounds]
-uid = "uid://14mmv5vs7973d"
+uid = "uid://4mdmncrwqa4s9"
 template = "file"
 slots = [
     { name = "sound_bank", type = "sound_bank" },
@@ -1410,7 +1410,7 @@ at = [{ stage = 0, file = 11016 }]
 at = [{ stage = 0, file = 11016 }]
 
 [m4a1_grenade_airburst_sounds]
-uid = "uid://111zv5uy091jo"
+uid = "uid://47bx82476cp0m"
 template = "file"
 slots = [
     { name = "sound_bank", type = "sound_bank" },
@@ -1423,7 +1423,7 @@ at = [{ stage = 0, file = 11017 }]
 at = [{ stage = 0, file = 11017 }]
 
 [m4a1_grenade_riot_sounds]
-uid = "uid://d27z4j5faptg"
+uid = "uid://1fpyqbq2q6x1m"
 template = "file"
 slots = [
     { name = "sound_bank", type = "sound_bank" },
@@ -1436,7 +1436,7 @@ at = [{ stage = 0, file = 11018 }]
 at = [{ stage = 0, file = 11018 }]
 
 [gunblade_buckshot_sounds]
-uid = "uid://1lrkjomv66i8e"
+uid = "uid://6k112kk2js8ye"
 template = "file"
 slots = [
     { name = "sound_bank", type = "sound_bank" },
@@ -1449,7 +1449,7 @@ at = [{ stage = 0, file = 11019 }]
 at = [{ stage = 0, file = 11019 }]
 
 [gunblade_firefly_sounds]
-uid = "uid://uj7j24zp5vv5"
+uid = "uid://3fhfgm1de25ch"
 template = "file"
 slots = [
     { name = "sound_bank", type = "sound_bank" },
@@ -1462,7 +1462,7 @@ at = [{ stage = 0, file = 11020 }]
 at = [{ stage = 0, file = 11020 }]
 
 [gunblade_rifled_slug_sounds]
-uid = "uid://y1ddrztci22u"
+uid = "uid://3wb5km73gbtr6"
 template = "file"
 slots = [
     { name = "sound_bank", type = "sound_bank" },

@@ -2,39 +2,39 @@
 
 # Capturing the frame drawn.
 [frame_capture]
-uid = "uid://y2lqfm1ad1b8"
+uid = "uid://3wf5m9tmm6nf4"
 template = "library"
 headers.public = "include"
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://1gge5rcau98eq", path = "res://packages/engine.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://5zm70meqv8p6j", path = "res://packages/engine.node" },
 ]
 
 # Full-screen fades.
 [fade]
-uid = "uid://1f799t0mreqbq"
+uid = "uid://5v1mrm2zf5ky6"
 template = "library"
 headers.public = "include"
 dependencies = [
-    { uid = "uid://6xwnsgn9562h", path = "res://packages/psyq.node" },
-    { uid = "uid://1gge5rcau98eq", path = "res://packages/engine.node" },
+    { uid = "uid://0sbgxr15zc4qs", path = "res://packages/psyq.node" },
+    { uid = "uid://5zm70meqv8p6j", path = "res://packages/engine.node" },
 ]
 
 # The negative filter over the captured frame.
 [negative]
-uid = "uid://rmic8qmu3d9w"
+uid = "uid://34xfq7bx5nyzm"
 template = "library"
 headers.public = "include"
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://6xwnsgn9562h", path = "res://packages/psyq.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://0sbgxr15zc4qs", path = "res://packages/psyq.node" },
 ]
 
 # Screen waves over the captured frame.
 [wave]
-uid = "uid://1h9jm019456qk"
+uid = "uid://62jw8k48ap2aw"
 template = "library"
 headers.public = "include"
 dependencies = [
-    { uid = "uid://1gge5rcau98eq", path = "res://packages/engine.node" },
+    { uid = "uid://5zm70meqv8p6j", path = "res://packages/engine.node" },
 ]

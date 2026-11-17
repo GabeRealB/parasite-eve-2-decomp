@@ -1,9 +1,9 @@
 # Declarations: the text of dryfield's dialogues, by key (tools/config/editor/dialogue.py).
 
 [dialogue]
-uid = "uid://5342mzo1oy32"
+uid = "uid://0jjm27646awwe"
 template = "string_table"
 layers = [
-    { op = "uid://19asravi1hpai" },
+    { op = "uid://55fq8tm1r4cta" },
     { op = "output", name = "strings" },
 ]

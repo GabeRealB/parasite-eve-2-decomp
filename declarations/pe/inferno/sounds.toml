@@ -2,17 +2,17 @@
 # under the first bank binding it (tools/config/editor/sounds.py).
 
 [level_1]
-uid = "uid://xwgu9v2nweoa"
+uid = "uid://3vv80rxrtp0aa"
 template = "sound_bank"
 instruments = [
-    { uid = "uid://ee0f3wy8itaz", path = "res://pe/inferno/sounds/level_1_instrument_0.node" },
+    { uid = "uid://1mj4sr21gzx6v", path = "res://pe/inferno/sounds/level_1_instrument_0.node" },
 ]
 scripts = [
-    { uid = "uid://6pinvpfjpwpx", path = "res://pe/inferno/sounds/level_1_script_0.node" },
+    { uid = "uid://0rg96rqp0mm75", path = "res://pe/inferno/sounds/level_1_script_0.node" },
 ]
 samples = [
-    { uid = "uid://rgidcyewv7a3", path = "res://pe/inferno/sounds/level_1_sample_0.node" },
-    { uid = "uid://z5z1dcwvtuld", path = "res://pe/inferno/sounds/level_1_sample_1.node" },
+    { uid = "uid://34a0ahsm1yvmv", path = "res://pe/inferno/sounds/level_1_sample_0.node" },
+    { uid = "uid://40f0p5dzzyfs1", path = "res://pe/inferno/sounds/level_1_sample_1.node" },
 ]
 
 [level_1.from.USA]
@@ -20,17 +20,17 @@ at = [{ stage = 0, file = 50107, slot = "sounds" }]
 sha1 = "7ec050201f4d1ce0ca6a9f65b2d4cff94878986d"
 
 [level_2]
-uid = "uid://1eez8lciz8zkn"
+uid = "uid://5r5t6mm3enw8q"
 template = "sound_bank"
 instruments = [
-    { uid = "uid://ee0f3wy8itaz", path = "res://pe/inferno/sounds/level_1_instrument_0.node" },
+    { uid = "uid://1mj4sr21gzx6v", path = "res://pe/inferno/sounds/level_1_instrument_0.node" },
 ]
 scripts = [
-    { uid = "uid://qolz20wu15a", path = "res://pe/inferno/sounds/level_2_script_0.node" },
+    { uid = "uid://02pmswj77yrae", path = "res://pe/inferno/sounds/level_2_script_0.node" },
 ]
 samples = [
-    { uid = "uid://rgidcyewv7a3", path = "res://pe/inferno/sounds/level_1_sample_0.node" },
-    { uid = "uid://z5z1dcwvtuld", path = "res://pe/inferno/sounds/level_1_sample_1.node" },
+    { uid = "uid://34a0ahsm1yvmv", path = "res://pe/inferno/sounds/level_1_sample_0.node" },
+    { uid = "uid://40f0p5dzzyfs1", path = "res://pe/inferno/sounds/level_1_sample_1.node" },
 ]
 
 [level_2.from.USA]
@@ -38,18 +38,18 @@ at = [{ stage = 0, file = 50108, slot = "sounds" }]
 sha1 = "632d88928aed182c7b821786a97a75c00315ae8a"
 
 [level_3]
-uid = "uid://1c3bsz1gkjkm9"
+uid = "uid://5fp5ns8rb54s1"
 template = "sound_bank"
 instruments = [
-    { uid = "uid://6yi4paeomrdv", path = "res://pe/inferno/sounds/level_3_instrument_0.node" },
-    { uid = "uid://i2p67r6b0qem", path = "res://pe/inferno/sounds/level_3_instrument_1.node" },
+    { uid = "uid://0sdeww1em6913", path = "res://pe/inferno/sounds/level_3_instrument_0.node" },
+    { uid = "uid://2210y0wp9xe5e", path = "res://pe/inferno/sounds/level_3_instrument_1.node" },
 ]
 scripts = [
-    { uid = "uid://l6up623nqrhq", path = "res://pe/inferno/sounds/level_3_script_0.node" },
+    { uid = "uid://2dd79821ha45e", path = "res://pe/inferno/sounds/level_3_script_0.node" },
 ]
 samples = [
-    { uid = "uid://g4pik9xczxez", path = "res://pe/inferno/sounds/level_3_sample_0.node" },
-    { uid = "uid://1b4162g4eehdi", path = "res://pe/inferno/sounds/level_3_sample_1.node" },
+    { uid = "uid://1txqxqmeadmzb", path = "res://pe/inferno/sounds/level_3_sample_0.node" },
+    { uid = "uid://5c3hzb8236bbp", path = "res://pe/inferno/sounds/level_3_sample_1.node" },
 ]
 
 [level_3.from.USA]
@@ -57,51 +57,51 @@ at = [{ stage = 0, file = 50109, slot = "sounds" }]
 sha1 = "00c8f130738b876a5901ed1a20c909f2a209fb88"
 
 [level_1_script_0]
-uid = "uid://6pinvpfjpwpx"
+uid = "uid://0rg96rqp0mm75"
 template = "sound_script"
 instruments = [
-    { uid = "uid://ee0f3wy8itaz", path = "res://pe/inferno/sounds/level_1_instrument_0.node" },
+    { uid = "uid://1mj4sr21gzx6v", path = "res://pe/inferno/sounds/level_1_instrument_0.node" },
 ]
 
 [level_2_script_0]
-uid = "uid://qolz20wu15a"
+uid = "uid://02pmswj77yrae"
 template = "sound_script"
 instruments = [
-    { uid = "uid://ee0f3wy8itaz", path = "res://pe/inferno/sounds/level_1_instrument_0.node" },
+    { uid = "uid://1mj4sr21gzx6v", path = "res://pe/inferno/sounds/level_1_instrument_0.node" },
 ]
 
 [level_3_script_0]
-uid = "uid://l6up623nqrhq"
+uid = "uid://2dd79821ha45e"
 template = "sound_script"
 instruments = [
-    { uid = "uid://6yi4paeomrdv", path = "res://pe/inferno/sounds/level_3_instrument_0.node" },
-    { uid = "uid://i2p67r6b0qem", path = "res://pe/inferno/sounds/level_3_instrument_1.node" },
+    { uid = "uid://0sdeww1em6913", path = "res://pe/inferno/sounds/level_3_instrument_0.node" },
+    { uid = "uid://2210y0wp9xe5e", path = "res://pe/inferno/sounds/level_3_instrument_1.node" },
 ]
 
 [level_1_instrument_0]
-uid = "uid://ee0f3wy8itaz"
+uid = "uid://1mj4sr21gzx6v"
 template = "instrument"
 samples = [
-    { uid = "uid://rgidcyewv7a3", path = "res://pe/inferno/sounds/level_1_sample_0.node" },
-    { uid = "uid://z5z1dcwvtuld", path = "res://pe/inferno/sounds/level_1_sample_1.node" },
+    { uid = "uid://34a0ahsm1yvmv", path = "res://pe/inferno/sounds/level_1_sample_0.node" },
+    { uid = "uid://40f0p5dzzyfs1", path = "res://pe/inferno/sounds/level_1_sample_1.node" },
 ]
 
 [level_3_instrument_0]
-uid = "uid://6yi4paeomrdv"
+uid = "uid://0sdeww1em6913"
 template = "instrument"
 samples = [
-    { uid = "uid://g4pik9xczxez", path = "res://pe/inferno/sounds/level_3_sample_0.node" },
+    { uid = "uid://1txqxqmeadmzb", path = "res://pe/inferno/sounds/level_3_sample_0.node" },
 ]
 
 [level_3_instrument_1]
-uid = "uid://i2p67r6b0qem"
+uid = "uid://2210y0wp9xe5e"
 template = "instrument"
 samples = [
-    { uid = "uid://1b4162g4eehdi", path = "res://pe/inferno/sounds/level_3_sample_1.node" },
+    { uid = "uid://5c3hzb8236bbp", path = "res://pe/inferno/sounds/level_3_sample_1.node" },
 ]
 
 [level_1_sample_0]
-uid = "uid://rgidcyewv7a3"
+uid = "uid://34a0ahsm1yvmv"
 template = "sound"
 rate = 22050
 mode = "low"
@@ -114,7 +114,7 @@ source = "sound.wav"
 sha1 = "d6688a553041ad5962aeda5f6e4264455e562f34"
 
 [level_1_sample_1]
-uid = "uid://z5z1dcwvtuld"
+uid = "uid://40f0p5dzzyfs1"
 template = "sound"
 rate = 5512
 
@@ -126,7 +126,7 @@ source = "sound.wav"
 sha1 = "8b1cb5e1eb6be0781f46f11f27b90a9203894994"
 
 [level_3_sample_0]
-uid = "uid://g4pik9xczxez"
+uid = "uid://1txqxqmeadmzb"
 template = "sound"
 rate = 11025
 mode = "high"
@@ -139,7 +139,7 @@ source = "sound.wav"
 sha1 = "d1087fd91fc993d55022efadbf8fdcb4c6cdf301"
 
 [level_3_sample_1]
-uid = "uid://1b4162g4eehdi"
+uid = "uid://5c3hzb8236bbp"
 template = "sound"
 rate = 11025
 mode = "high"

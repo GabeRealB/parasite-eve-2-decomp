@@ -1,7 +1,7 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [view1_background]
-uid = "uid://wtg94isqp3vg"
+uid = "uid://3qwhng4jdejew"
 template = "background"
 format = "bs"
 
@@ -17,7 +17,7 @@ at = [{ stage = 2, folder = 1401, file = 1, slot = "background" }, { stage = 3, 
 sha1 = "e990aea6c6c832ff1ef2fa5e340453c81d927de5"
 
 [view2_background]
-uid = "uid://9h5hd4bwn395"
+uid = "uid://12ktjy258871s"
 template = "background"
 format = "bs"
 
@@ -33,7 +33,7 @@ at = [{ stage = 2, folder = 1401, file = 2, slot = "background" }]
 sha1 = "5f6fe48053c6f4e3b019a4bf21cff61b4503c496"
 
 [view3_background]
-uid = "uid://sz2gh070wwiq"
+uid = "uid://39v5nrn09ra52"
 template = "background"
 format = "bs"
 
@@ -49,7 +49,7 @@ at = [{ stage = 2, folder = 1401, file = 3, slot = "background" }]
 sha1 = "1319ba73f1ab2a915bf4fa30be9d722f22ea4ba2"
 
 [view4_background]
-uid = "uid://14boodg33nedk"
+uid = "uid://4ka2twfqrzdw8"
 template = "background"
 format = "bs"
 
@@ -65,7 +65,7 @@ at = [{ stage = 2, folder = 1401, file = 4, slot = "background" }]
 sha1 = "6d617da6754011c49457b9928bbea6f6f89e4cde"
 
 [view5_background]
-uid = "uid://ldj7na94r4un"
+uid = "uid://2e2xh1b2xnyaf"
 template = "background"
 format = "bs"
 
@@ -81,7 +81,7 @@ at = [{ stage = 2, folder = 1401, file = 5, slot = "background" }]
 sha1 = "e62e86e3f24355a622b0761cd86716ae7cf34079"
 
 [view6_background]
-uid = "uid://gvi1kpdp4vyl"
+uid = "uid://1xmr1g53ht5yd"
 template = "background"
 format = "bs"
 

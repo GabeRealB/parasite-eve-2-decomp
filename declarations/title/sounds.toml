@@ -2,92 +2,92 @@
 # under the first bank binding it (tools/config/editor/sounds.py).
 
 [bank]
-uid = "uid://1qifeawyvgwf6"
+uid = "uid://74bvhvp1rnks2"
 template = "sound_bank"
 instruments = [
-    { uid = "uid://1odn05js88tg3", path = "res://title/sounds/instrument_0.node" },
-    { uid = "uid://1e0sgxmp7eb1o", path = "res://title/sounds/instrument_1.node" },
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
-    { uid = "uid://14cmqotnrl2vs", path = "res://title/sounds/instrument_3.node" },
-    { uid = "uid://1noqtvl5yuy99", path = "res://title/sounds/instrument_4.node" },
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
-    { uid = "uid://xr7pjxz94omx", path = "res://title/sounds/instrument_6.node" },
-    { uid = "uid://1ofr7y1367475", path = "res://title/sounds/instrument_7.node" },
-    { uid = "uid://1qaocmmvlvxjn", path = "res://title/sounds/instrument_8.node" },
-    { uid = "uid://1omosikt6kfpy", path = "res://title/sounds/instrument_9.node" },
-    { uid = "uid://b4w3gyy4njzt", path = "res://title/sounds/instrument_10.node" },
-    { uid = "uid://m7q348o5zigb", path = "res://title/sounds/instrument_11.node" },
+    { uid = "uid://6wjg3qna4xbrk", path = "res://title/sounds/instrument_0.node" },
+    { uid = "uid://5pqqvvzc6jekc", path = "res://title/sounds/instrument_1.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4kd55b9gs926r", path = "res://title/sounds/instrument_3.node" },
+    { uid = "uid://6t1n9p24nvbqd", path = "res://title/sounds/instrument_4.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://3va6328fq6ens", path = "res://title/sounds/instrument_6.node" },
+    { uid = "uid://6wsc3pxhkamr1", path = "res://title/sounds/instrument_7.node" },
+    { uid = "uid://73jp2th7zqb4k", path = "res://title/sounds/instrument_8.node" },
+    { uid = "uid://6xfwg61e9d9mp", path = "res://title/sounds/instrument_9.node" },
+    { uid = "uid://18ntbc7vrgc7s", path = "res://title/sounds/instrument_10.node" },
+    { uid = "uid://2h4yspe2eak9b", path = "res://title/sounds/instrument_11.node" },
 ]
 scripts = [
-    { uid = "uid://zoymhp86392y", path = "res://title/sounds/script_0.node" },
-    { uid = "uid://1mbp7gpclmsgy", path = "res://title/sounds/script_1.node" },
-    { uid = "uid://waoo3cedwk7s", path = "res://title/sounds/script_2.node" },
-    { uid = "uid://jo5idnyvv98v", path = "res://title/sounds/script_3.node" },
-    { uid = "uid://iklxpr16qz2a", path = "res://title/sounds/script_4.node" },
-    { uid = "uid://1gp9t6vhuhfjb", path = "res://title/sounds/script_5.node" },
-    { uid = "uid://1lz7ancvtx2i", path = "res://title/sounds/script_6.node" },
-    { uid = "uid://1agvf3ylqy7bp", path = "res://title/sounds/script_7.node" },
-    { uid = "uid://5j4vwfygrbzr", path = "res://title/sounds/script_8.node" },
-    { uid = "uid://18sa2hh9ivcm5", path = "res://title/sounds/script_9.node" },
-    { uid = "uid://1hsto06541x61", path = "res://title/sounds/script_10.node" },
-    { uid = "uid://17n0r4krvyvk4", path = "res://title/sounds/script_11.node" },
-    { uid = "uid://1kjevmfnw2e63", path = "res://title/sounds/script_12.node" },
-    { uid = "uid://t0cpqhwtxygy", path = "res://title/sounds/script_13.node" },
-    { uid = "uid://1h691spasswhm", path = "res://title/sounds/script_14.node" },
-    { uid = "uid://184q4l5kyu6i4", path = "res://title/sounds/script_15.node" },
-    { uid = "uid://y3tjgpe62aio", path = "res://title/sounds/script_16.node" },
-    { uid = "uid://1d981u4yovgpy", path = "res://title/sounds/script_17.node" },
-    { uid = "uid://13s8p510943sf", path = "res://title/sounds/script_18.node" },
-    { uid = "uid://12vge3l65l8rf", path = "res://title/sounds/script_19.node" },
-    { uid = "uid://5f5s66hdf50x", path = "res://title/sounds/script_20.node" },
-    { uid = "uid://fg9tct1zald6", path = "res://title/sounds/script_21.node" },
-    { uid = "uid://100heegaf67f3", path = "res://title/sounds/script_22.node" },
-    { uid = "uid://ataj5mg48062", path = "res://title/sounds/script_23.node" },
-    { uid = "uid://1owm67ok3vhn", path = "res://title/sounds/script_24.node" },
-    { uid = "uid://duswzqyritmt", path = "res://title/sounds/script_25.node" },
-    { uid = "uid://85vkx0yjhkxm", path = "res://title/sounds/script_26.node" },
-    { uid = "uid://9jklapam71ku", path = "res://title/sounds/script_27.node" },
-    { uid = "uid://nb71gmh61wo", path = "res://title/sounds/script_28.node" },
-    { uid = "uid://1nx5156nh2r50", path = "res://title/sounds/script_29.node" },
-    { uid = "uid://ldlobjvmxrk0", path = "res://title/sounds/script_30.node" },
-    { uid = "uid://17zz9dr6h6iau", path = "res://title/sounds/script_31.node" },
-    { uid = "uid://33ritb0kcos5", path = "res://title/sounds/script_32.node" },
-    { uid = "uid://lvx3oh0yn9cy", path = "res://title/sounds/script_33.node" },
-    { uid = "uid://12bf5skrvo65p", path = "res://title/sounds/script_34.node" },
-    { uid = "uid://17zz9dr6h6iau", path = "res://title/sounds/script_31.node" },
-    { uid = "uid://1pn66lxoaj1kt", path = "res://title/sounds/script_36.node" },
-    { uid = "uid://1cruiq794vteo", path = "res://title/sounds/script_37.node" },
-    { uid = "uid://44sm5je59sue", path = "res://title/sounds/script_38.node" },
-    { uid = "uid://13s8p510943sf", path = "res://title/sounds/script_18.node" },
-    { uid = "uid://13s8p510943sf", path = "res://title/sounds/script_18.node" },
-    { uid = "uid://4063hd3u2w42", path = "res://title/sounds/script_41.node" },
-    { uid = "uid://1lmpq38yvzar5", path = "res://title/sounds/script_42.node" },
-    { uid = "uid://1t06u6zss759b", path = "res://title/sounds/script_43.node" },
-    { uid = "uid://9726iejjvrnu", path = "res://title/sounds/script_44.node" },
-    { uid = "uid://1fx10splf484h", path = "res://title/sounds/script_45.node" },
-    { uid = "uid://ytxlp04t49kg", path = "res://title/sounds/script_46.node" },
-    { uid = "uid://iyi4ghr0ox6f", path = "res://title/sounds/script_47.node" },
-    { uid = "uid://y91r84egpkgz", path = "res://title/sounds/script_48.node" },
-    { uid = "uid://1q98szvsd0sh4", path = "res://title/sounds/script_49.node" },
-    { uid = "uid://ot657w26juwe", path = "res://title/sounds/script_50.node" },
-    { uid = "uid://1l32ovjiavkd1", path = "res://title/sounds/script_51.node" },
-    { uid = "uid://1t9jxoickfqm4", path = "res://title/sounds/script_52.node" },
-    { uid = "uid://1q14p7apd9ivf", path = "res://title/sounds/script_53.node" },
-    { uid = "uid://1hjvar4hw0n00", path = "res://title/sounds/script_54.node" },
+    { uid = "uid://42cnvvvc7m1nt", path = "res://title/sounds/script_0.node" },
+    { uid = "uid://6n2ct7f473bn2", path = "res://title/sounds/script_1.node" },
+    { uid = "uid://3nzkjz6rr1mtr", path = "res://title/sounds/script_2.node" },
+    { uid = "uid://27vk6rehv8dwf", path = "res://title/sounds/script_3.node" },
+    { uid = "uid://23v61qgm3f3g2", path = "res://title/sounds/script_4.node" },
+    { uid = "uid://60h1p7abxq6q7", path = "res://title/sounds/script_5.node" },
+    { uid = "uid://05w8q7qb8ptxa", path = "res://title/sounds/script_6.node" },
+    { uid = "uid://59rbbdzsgg1wn", path = "res://title/sounds/script_7.node" },
+    { uid = "uid://0m6n1d7sh0fbq", path = "res://title/sounds/script_8.node" },
+    { uid = "uid://53kjvx2fpzdwx", path = "res://title/sounds/script_9.node" },
+    { uid = "uid://64hfn9jmh6xh9", path = "res://title/sounds/script_10.node" },
+    { uid = "uid://4zdkfxkhz7qt4", path = "res://title/sounds/script_11.node" },
+    { uid = "uid://6ehmfqn56t01v", path = "res://title/sounds/script_12.node" },
+    { uid = "uid://39zb6f9qdyye2", path = "res://title/sounds/script_13.node" },
+    { uid = "uid://628619td0j9vt", path = "res://title/sounds/script_14.node" },
+    { uid = "uid://5173911b78fkc", path = "res://title/sounds/script_15.node" },
+    { uid = "uid://3wk42m2dk7vy0", path = "res://title/sounds/script_16.node" },
+    { uid = "uid://5ky77tyb401k6", path = "res://title/sounds/script_17.node" },
+    { uid = "uid://4hayb2refhs9f", path = "res://title/sounds/script_18.node" },
+    { uid = "uid://4e0fc7fjv8b4v", path = "res://title/sounds/script_19.node" },
+    { uid = "uid://0ksqz5yf4se1h", path = "res://title/sounds/script_20.node" },
+    { uid = "uid://1recnc1ns80da", path = "res://title/sounds/script_21.node" },
+    { uid = "uid://43j33xvqskggf", path = "res://title/sounds/script_22.node" },
+    { uid = "uid://17g51pdyp85pt", path = "res://title/sounds/script_23.node" },
+    { uid = "uid://065s02fgwf9hb", path = "res://title/sounds/script_24.node" },
+    { uid = "uid://1jkrrt2y4b2c5", path = "res://title/sounds/script_25.node" },
+    { uid = "uid://0xta19tbe6zst", path = "res://title/sounds/script_26.node" },
+    { uid = "uid://12vp12552ymdy", path = "res://title/sounds/script_27.node" },
+    { uid = "uid://02bpb0mks8p18", path = "res://title/sounds/script_28.node" },
+    { uid = "uid://6twxkhcb320q4", path = "res://title/sounds/script_29.node" },
+    { uid = "uid://2e34mhy4xsay0", path = "res://title/sounds/script_30.node" },
+    { uid = "uid://50qp2bnbet6s6", path = "res://title/sounds/script_31.node" },
+    { uid = "uid://0baxxpsfvn33n", path = "res://title/sounds/script_32.node" },
+    { uid = "uid://2fym2mfgsa092", path = "res://title/sounds/script_33.node" },
+    { uid = "uid://4bzdhde54gg1d", path = "res://title/sounds/script_34.node" },
+    { uid = "uid://50qp2bnbet6s6", path = "res://title/sounds/script_31.node" },
+    { uid = "uid://716bkv80qf25x", path = "res://title/sounds/script_36.node" },
+    { uid = "uid://5j5smn3yk5qn0", path = "res://title/sounds/script_37.node" },
+    { uid = "uid://0f35x4rdmf1t6", path = "res://title/sounds/script_38.node" },
+    { uid = "uid://4hayb2refhs9f", path = "res://title/sounds/script_18.node" },
+    { uid = "uid://4hayb2refhs9f", path = "res://title/sounds/script_18.node" },
+    { uid = "uid://0em583m7e7t8j", path = "res://title/sounds/script_41.node" },
+    { uid = "uid://6jh8ekcrgxa1h", path = "res://title/sounds/script_42.node" },
+    { uid = "uid://7dfb4dr6cemjz", path = "res://title/sounds/script_43.node" },
+    { uid = "uid://11k1xdem0j76a", path = "res://title/sounds/script_44.node" },
+    { uid = "uid://5xnaq7rw1wx91", path = "res://title/sounds/script_45.node" },
+    { uid = "uid://3z7xjfy9545kg", path = "res://title/sounds/script_46.node" },
+    { uid = "uid://2589v50nj26fq", path = "res://title/sounds/script_47.node" },
+    { uid = "uid://3x43brp0hwyz3", path = "res://title/sounds/script_48.node" },
+    { uid = "uid://73e19nnq0jq98", path = "res://title/sounds/script_49.node" },
+    { uid = "uid://2tmd5vhbvzw9e", path = "res://title/sounds/script_50.node" },
+    { uid = "uid://6ghfk4k3xwepn", path = "res://title/sounds/script_51.node" },
+    { uid = "uid://7edr5f4n6v63w", path = "res://title/sounds/script_52.node" },
+    { uid = "uid://72kp4d9xq2p6b", path = "res://title/sounds/script_53.node" },
+    { uid = "uid://63md4q6w3ry3g", path = "res://title/sounds/script_54.node" },
 ]
 samples = [
-    { uid = "uid://rlu6su4pbj1n", path = "res://title/sounds/sample_0.node" },
-    { uid = "uid://1k3z6jy5fej46", path = "res://title/sounds/sample_1.node" },
-    { uid = "uid://17nr2zdhg2n47", path = "res://title/sounds/sample_2.node" },
-    { uid = "uid://1mzuokw2a475i", path = "res://title/sounds/sample_3.node" },
-    { uid = "uid://cs3mj1b3ifac", path = "res://title/sounds/sample_4.node" },
-    { uid = "uid://18xwbe15n7ozc", path = "res://title/sounds/sample_5.node" },
-    { uid = "uid://hkhbfpdj0nbs", path = "res://title/sounds/sample_6.node" },
-    { uid = "uid://z9fc64nhuzqp", path = "res://title/sounds/sample_7.node" },
-    { uid = "uid://44sr9h7rnqee", path = "res://title/sounds/sample_8.node" },
-    { uid = "uid://1l0rm4k0ijyq3", path = "res://title/sounds/sample_9.node" },
-    { uid = "uid://lm5mw1npmdmp", path = "res://title/sounds/sample_10.node" },
-    { uid = "uid://1pjbqp9ec26ul", path = "res://title/sounds/sample_11.node" },
+    { uid = "uid://34va0drh78qhb", path = "res://title/sounds/sample_0.node" },
+    { uid = "uid://6czgf1c111pt6", path = "res://title/sounds/sample_1.node" },
+    { uid = "uid://4zfzfxca7asc7", path = "res://title/sounds/sample_2.node" },
+    { uid = "uid://6qgtj4wmqf3sp", path = "res://title/sounds/sample_3.node" },
+    { uid = "uid://1ep3104nzxq74", path = "res://title/sounds/sample_4.node" },
+    { uid = "uid://545tn4fc9kd9r", path = "res://title/sounds/sample_5.node" },
+    { uid = "uid://205vsvd11y38r", path = "res://title/sounds/sample_6.node" },
+    { uid = "uid://40t7fh9angfbh", path = "res://title/sounds/sample_7.node" },
+    { uid = "uid://0f36a88r8nb36", path = "res://title/sounds/sample_8.node" },
+    { uid = "uid://6g9zsgs7e7j4b", path = "res://title/sounds/sample_9.node" },
+    { uid = "uid://2eyxj9vvecww1", path = "res://title/sounds/sample_10.node" },
+    { uid = "uid://70sw06zttqrsd", path = "res://title/sounds/sample_11.node" },
 ]
 
 [bank.from.USA]
@@ -95,484 +95,484 @@ at = [{ stage = 0, file = 1, slot = "sounds" }]
 sha1 = "f98a41d2b03d70718b1644b14304527108a22e69"
 
 [script_0]
-uid = "uid://zoymhp86392y"
+uid = "uid://42cnvvvc7m1nt"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1qaocmmvlvxjn", path = "res://title/sounds/instrument_8.node" },
+    { uid = "uid://73jp2th7zqb4k", path = "res://title/sounds/instrument_8.node" },
 ]
 
 [script_1]
-uid = "uid://1mbp7gpclmsgy"
+uid = "uid://6n2ct7f473bn2"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
-    { uid = "uid://1e0sgxmp7eb1o", path = "res://title/sounds/instrument_1.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://5pqqvvzc6jekc", path = "res://title/sounds/instrument_1.node" },
 ]
 
 [script_2]
-uid = "uid://waoo3cedwk7s"
+uid = "uid://3nzkjz6rr1mtr"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
-    { uid = "uid://1e0sgxmp7eb1o", path = "res://title/sounds/instrument_1.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://5pqqvvzc6jekc", path = "res://title/sounds/instrument_1.node" },
 ]
 
 [script_3]
-uid = "uid://jo5idnyvv98v"
+uid = "uid://27vk6rehv8dwf"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
 ]
 
 [script_4]
-uid = "uid://iklxpr16qz2a"
+uid = "uid://23v61qgm3f3g2"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
 ]
 
 [script_5]
-uid = "uid://1gp9t6vhuhfjb"
+uid = "uid://60h1p7abxq6q7"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
 ]
 
 [script_6]
-uid = "uid://1lz7ancvtx2i"
+uid = "uid://05w8q7qb8ptxa"
 template = "sound_script"
 instruments = [
-    { uid = "uid://xr7pjxz94omx", path = "res://title/sounds/instrument_6.node" },
+    { uid = "uid://3va6328fq6ens", path = "res://title/sounds/instrument_6.node" },
 ]
 
 [script_7]
-uid = "uid://1agvf3ylqy7bp"
+uid = "uid://59rbbdzsgg1wn"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1ofr7y1367475", path = "res://title/sounds/instrument_7.node" },
+    { uid = "uid://6wsc3pxhkamr1", path = "res://title/sounds/instrument_7.node" },
 ]
 
 [script_8]
-uid = "uid://5j4vwfygrbzr"
+uid = "uid://0m6n1d7sh0fbq"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1noqtvl5yuy99", path = "res://title/sounds/instrument_4.node" },
+    { uid = "uid://6t1n9p24nvbqd", path = "res://title/sounds/instrument_4.node" },
 ]
 
 [script_9]
-uid = "uid://18sa2hh9ivcm5"
+uid = "uid://53kjvx2fpzdwx"
 template = "sound_script"
 instruments = [
-    { uid = "uid://14cmqotnrl2vs", path = "res://title/sounds/instrument_3.node" },
+    { uid = "uid://4kd55b9gs926r", path = "res://title/sounds/instrument_3.node" },
 ]
 
 [script_10]
-uid = "uid://1hsto06541x61"
+uid = "uid://64hfn9jmh6xh9"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1odn05js88tg3", path = "res://title/sounds/instrument_0.node" },
+    { uid = "uid://6wjg3qna4xbrk", path = "res://title/sounds/instrument_0.node" },
 ]
 
 [script_11]
-uid = "uid://17n0r4krvyvk4"
+uid = "uid://4zdkfxkhz7qt4"
 template = "sound_script"
 instruments = [
-    { uid = "uid://b4w3gyy4njzt", path = "res://title/sounds/instrument_10.node" },
+    { uid = "uid://18ntbc7vrgc7s", path = "res://title/sounds/instrument_10.node" },
 ]
 
 [script_12]
-uid = "uid://1kjevmfnw2e63"
+uid = "uid://6ehmfqn56t01v"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_13]
-uid = "uid://t0cpqhwtxygy"
+uid = "uid://39zb6f9qdyye2"
 template = "sound_script"
 instruments = [
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_14]
-uid = "uid://1h691spasswhm"
+uid = "uid://628619td0j9vt"
 template = "sound_script"
 instruments = [
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_15]
-uid = "uid://184q4l5kyu6i4"
+uid = "uid://5173911b78fkc"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_16]
-uid = "uid://y3tjgpe62aio"
+uid = "uid://3wk42m2dk7vy0"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_17]
-uid = "uid://1d981u4yovgpy"
+uid = "uid://5ky77tyb401k6"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1omosikt6kfpy", path = "res://title/sounds/instrument_9.node" },
+    { uid = "uid://6xfwg61e9d9mp", path = "res://title/sounds/instrument_9.node" },
 ]
 
 [script_18]
-uid = "uid://13s8p510943sf"
+uid = "uid://4hayb2refhs9f"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_19]
-uid = "uid://12vge3l65l8rf"
+uid = "uid://4e0fc7fjv8b4v"
 template = "sound_script"
 instruments = [
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_20]
-uid = "uid://5f5s66hdf50x"
+uid = "uid://0ksqz5yf4se1h"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_21]
-uid = "uid://fg9tct1zald6"
+uid = "uid://1recnc1ns80da"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_22]
-uid = "uid://100heegaf67f3"
+uid = "uid://43j33xvqskggf"
 template = "sound_script"
 instruments = [
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_23]
-uid = "uid://ataj5mg48062"
+uid = "uid://17g51pdyp85pt"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
 ]
 
 [script_24]
-uid = "uid://1owm67ok3vhn"
+uid = "uid://065s02fgwf9hb"
 template = "sound_script"
 instruments = [
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_25]
-uid = "uid://duswzqyritmt"
+uid = "uid://1jkrrt2y4b2c5"
 template = "sound_script"
 instruments = [
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_26]
-uid = "uid://85vkx0yjhkxm"
+uid = "uid://0xta19tbe6zst"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_27]
-uid = "uid://9jklapam71ku"
+uid = "uid://12vp12552ymdy"
 template = "sound_script"
 instruments = [
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_28]
-uid = "uid://nb71gmh61wo"
+uid = "uid://02bpb0mks8p18"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1e0sgxmp7eb1o", path = "res://title/sounds/instrument_1.node" },
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://5pqqvvzc6jekc", path = "res://title/sounds/instrument_1.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_29]
-uid = "uid://1nx5156nh2r50"
+uid = "uid://6twxkhcb320q4"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_30]
-uid = "uid://ldlobjvmxrk0"
+uid = "uid://2e34mhy4xsay0"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_31]
-uid = "uid://17zz9dr6h6iau"
+uid = "uid://50qp2bnbet6s6"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_32]
-uid = "uid://33ritb0kcos5"
+uid = "uid://0baxxpsfvn33n"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_33]
-uid = "uid://lvx3oh0yn9cy"
+uid = "uid://2fym2mfgsa092"
 template = "sound_script"
 instruments = [
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_34]
-uid = "uid://12bf5skrvo65p"
+uid = "uid://4bzdhde54gg1d"
 template = "sound_script"
 instruments = [
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_36]
-uid = "uid://1pn66lxoaj1kt"
+uid = "uid://716bkv80qf25x"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_37]
-uid = "uid://1cruiq794vteo"
+uid = "uid://5j5smn3yk5qn0"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
 ]
 
 [script_38]
-uid = "uid://44sm5je59sue"
+uid = "uid://0f35x4rdmf1t6"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
 ]
 
 [script_41]
-uid = "uid://4063hd3u2w42"
+uid = "uid://0em583m7e7t8j"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_42]
-uid = "uid://1lmpq38yvzar5"
+uid = "uid://6jh8ekcrgxa1h"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_43]
-uid = "uid://1t06u6zss759b"
+uid = "uid://7dfb4dr6cemjz"
 template = "sound_script"
 instruments = [
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_44]
-uid = "uid://9726iejjvrnu"
+uid = "uid://11k1xdem0j76a"
 template = "sound_script"
 instruments = [
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_45]
-uid = "uid://1fx10splf484h"
+uid = "uid://5xnaq7rw1wx91"
 template = "sound_script"
 instruments = [
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_46]
-uid = "uid://ytxlp04t49kg"
+uid = "uid://3z7xjfy9545kg"
 template = "sound_script"
 instruments = [
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_47]
-uid = "uid://iyi4ghr0ox6f"
+uid = "uid://2589v50nj26fq"
 template = "sound_script"
 instruments = [
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_48]
-uid = "uid://y91r84egpkgz"
+uid = "uid://3x43brp0hwyz3"
 template = "sound_script"
 instruments = [
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_49]
-uid = "uid://1q98szvsd0sh4"
+uid = "uid://73e19nnq0jq98"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_50]
-uid = "uid://ot657w26juwe"
+uid = "uid://2tmd5vhbvzw9e"
 template = "sound_script"
 instruments = [
-    { uid = "uid://m7q348o5zigb", path = "res://title/sounds/instrument_11.node" },
+    { uid = "uid://2h4yspe2eak9b", path = "res://title/sounds/instrument_11.node" },
 ]
 
 [script_51]
-uid = "uid://1l32ovjiavkd1"
+uid = "uid://6ghfk4k3xwepn"
 template = "sound_script"
 instruments = [
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_52]
-uid = "uid://1t9jxoickfqm4"
+uid = "uid://7edr5f4n6v63w"
 template = "sound_script"
 instruments = [
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_53]
-uid = "uid://1q14p7apd9ivf"
+uid = "uid://72kp4d9xq2p6b"
 template = "sound_script"
 instruments = [
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [script_54]
-uid = "uid://1hjvar4hw0n00"
+uid = "uid://63md4q6w3ry3g"
 template = "sound_script"
 instruments = [
-    { uid = "uid://14kerbm6yom8x", path = "res://title/sounds/instrument_5.node" },
-    { uid = "uid://1pcji2dmxulso", path = "res://title/sounds/instrument_2.node" },
+    { uid = "uid://4m6de2qf27r51", path = "res://title/sounds/instrument_5.node" },
+    { uid = "uid://703v06qanqwpr", path = "res://title/sounds/instrument_2.node" },
 ]
 
 [instrument_0]
-uid = "uid://1odn05js88tg3"
+uid = "uid://6wjg3qna4xbrk"
 template = "instrument"
 samples = [
-    { uid = "uid://rlu6su4pbj1n", path = "res://title/sounds/sample_0.node" },
+    { uid = "uid://34va0drh78qhb", path = "res://title/sounds/sample_0.node" },
 ]
 
 [instrument_1]
-uid = "uid://1e0sgxmp7eb1o"
+uid = "uid://5pqqvvzc6jekc"
 template = "instrument"
 samples = [
-    { uid = "uid://1k3z6jy5fej46", path = "res://title/sounds/sample_1.node" },
+    { uid = "uid://6czgf1c111pt6", path = "res://title/sounds/sample_1.node" },
 ]
 
 [instrument_2]
-uid = "uid://1pcji2dmxulso"
+uid = "uid://703v06qanqwpr"
 template = "instrument"
 samples = [
-    { uid = "uid://17nr2zdhg2n47", path = "res://title/sounds/sample_2.node" },
+    { uid = "uid://4zfzfxca7asc7", path = "res://title/sounds/sample_2.node" },
 ]
 
 [instrument_3]
-uid = "uid://14cmqotnrl2vs"
+uid = "uid://4kd55b9gs926r"
 template = "instrument"
 samples = [
-    { uid = "uid://hkhbfpdj0nbs", path = "res://title/sounds/sample_6.node" },
+    { uid = "uid://205vsvd11y38r", path = "res://title/sounds/sample_6.node" },
 ]
 
 [instrument_4]
-uid = "uid://1noqtvl5yuy99"
+uid = "uid://6t1n9p24nvbqd"
 template = "instrument"
 samples = [
-    { uid = "uid://1mzuokw2a475i", path = "res://title/sounds/sample_3.node" },
+    { uid = "uid://6qgtj4wmqf3sp", path = "res://title/sounds/sample_3.node" },
 ]
 
 [instrument_5]
-uid = "uid://14kerbm6yom8x"
+uid = "uid://4m6de2qf27r51"
 template = "instrument"
 samples = [
-    { uid = "uid://cs3mj1b3ifac", path = "res://title/sounds/sample_4.node" },
+    { uid = "uid://1ep3104nzxq74", path = "res://title/sounds/sample_4.node" },
 ]
 
 [instrument_6]
-uid = "uid://xr7pjxz94omx"
+uid = "uid://3va6328fq6ens"
 template = "instrument"
 samples = [
-    { uid = "uid://18xwbe15n7ozc", path = "res://title/sounds/sample_5.node" },
+    { uid = "uid://545tn4fc9kd9r", path = "res://title/sounds/sample_5.node" },
 ]
 
 [instrument_7]
-uid = "uid://1ofr7y1367475"
+uid = "uid://6wsc3pxhkamr1"
 template = "instrument"
 samples = [
-    { uid = "uid://z9fc64nhuzqp", path = "res://title/sounds/sample_7.node" },
+    { uid = "uid://40t7fh9angfbh", path = "res://title/sounds/sample_7.node" },
 ]
 
 [instrument_8]
-uid = "uid://1qaocmmvlvxjn"
+uid = "uid://73jp2th7zqb4k"
 template = "instrument"
 samples = [
-    { uid = "uid://44sr9h7rnqee", path = "res://title/sounds/sample_8.node" },
+    { uid = "uid://0f36a88r8nb36", path = "res://title/sounds/sample_8.node" },
 ]
 
 [instrument_9]
-uid = "uid://1omosikt6kfpy"
+uid = "uid://6xfwg61e9d9mp"
 template = "instrument"
 samples = [
-    { uid = "uid://1l0rm4k0ijyq3", path = "res://title/sounds/sample_9.node" },
+    { uid = "uid://6g9zsgs7e7j4b", path = "res://title/sounds/sample_9.node" },
 ]
 
 [instrument_10]
-uid = "uid://b4w3gyy4njzt"
+uid = "uid://18ntbc7vrgc7s"
 template = "instrument"
 samples = [
-    { uid = "uid://lm5mw1npmdmp", path = "res://title/sounds/sample_10.node" },
+    { uid = "uid://2eyxj9vvecww1", path = "res://title/sounds/sample_10.node" },
 ]
 
 [instrument_11]
-uid = "uid://m7q348o5zigb"
+uid = "uid://2h4yspe2eak9b"
 template = "instrument"
 samples = [
-    { uid = "uid://1pjbqp9ec26ul", path = "res://title/sounds/sample_11.node" },
+    { uid = "uid://70sw06zttqrsd", path = "res://title/sounds/sample_11.node" },
 ]
 
 [sample_0]
-uid = "uid://rlu6su4pbj1n"
+uid = "uid://34va0drh78qhb"
 template = "sound"
 rate = 22050
 
@@ -584,7 +584,7 @@ source = "sound.wav"
 sha1 = "0bc21bb76180a65c7816767c07e443dec7daaa14"
 
 [sample_1]
-uid = "uid://1k3z6jy5fej46"
+uid = "uid://6czgf1c111pt6"
 template = "sound"
 rate = 22050
 mode = "high"
@@ -597,7 +597,7 @@ source = "sound.wav"
 sha1 = "f6f4418e653124a99f5cfd6e7e05a45217c25ff0"
 
 [sample_2]
-uid = "uid://17nr2zdhg2n47"
+uid = "uid://4zfzfxca7asc7"
 template = "sound"
 rate = 11025
 mode = "high"
@@ -610,7 +610,7 @@ source = "sound.wav"
 sha1 = "ff584f81575a94537ea2f7419a1bfc59811ce545"
 
 [sample_3]
-uid = "uid://1mzuokw2a475i"
+uid = "uid://6qgtj4wmqf3sp"
 template = "sound"
 rate = 22050
 
@@ -622,7 +622,7 @@ source = "sound.wav"
 sha1 = "50c3d892090763185afbb7e3a90eb3f5ac50e11e"
 
 [sample_4]
-uid = "uid://cs3mj1b3ifac"
+uid = "uid://1ep3104nzxq74"
 template = "sound"
 rate = 88200
 
@@ -634,7 +634,7 @@ source = "sound.wav"
 sha1 = "62b6a4e17f736841fcc11ca9f81f1d6288943581"
 
 [sample_5]
-uid = "uid://18xwbe15n7ozc"
+uid = "uid://545tn4fc9kd9r"
 template = "sound"
 rate = 22050
 mode = "high"
@@ -647,7 +647,7 @@ source = "sound.wav"
 sha1 = "aa6269d1dfce6cca336e9ee9cc2213e87db3c81a"
 
 [sample_6]
-uid = "uid://hkhbfpdj0nbs"
+uid = "uid://205vsvd11y38r"
 template = "sound"
 rate = 44100
 
@@ -659,7 +659,7 @@ source = "sound.wav"
 sha1 = "141f18ad248e09c1c24f3f2bbe7b97c78e406efa"
 
 [sample_7]
-uid = "uid://z9fc64nhuzqp"
+uid = "uid://40t7fh9angfbh"
 template = "sound"
 rate = 22050
 
@@ -671,7 +671,7 @@ source = "sound.wav"
 sha1 = "b957300b2f0915af6bfd23a6ca9123ca85552375"
 
 [sample_8]
-uid = "uid://44sr9h7rnqee"
+uid = "uid://0f36a88r8nb36"
 template = "sound"
 rate = 2756
 
@@ -683,7 +683,7 @@ source = "sound.wav"
 sha1 = "3e21934fbdf41d6515a9c2bbe1affe5207423caf"
 
 [sample_9]
-uid = "uid://1l0rm4k0ijyq3"
+uid = "uid://6g9zsgs7e7j4b"
 template = "sound"
 rate = 22050
 
@@ -695,7 +695,7 @@ source = "sound.wav"
 sha1 = "c3b53e29c3e5d678462ec770cdc2873fbcef3dbc"
 
 [sample_10]
-uid = "uid://lm5mw1npmdmp"
+uid = "uid://2eyxj9vvecww1"
 template = "sound"
 rate = 11025
 
@@ -707,7 +707,7 @@ source = "sound.wav"
 sha1 = "d3ac6722d3312d80d344da4507da10221b93a8d2"
 
 [sample_11]
-uid = "uid://1pjbqp9ec26ul"
+uid = "uid://70sw06zttqrsd"
 template = "sound"
 rate = 22050
 

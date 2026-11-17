@@ -1,36 +1,36 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [folder]
-uid = "uid://1pk01qjh546e6"
+uid = "uid://70w25bw5mkcjy"
 template = "folder"
 files = [
-    { name = "base", id = 0, asset = { uid = "uid://12vj2x332pgkm", path = "res://stages/dryfield/rooms/underpass/night/files/base.node" } },
-    { name = "view1", id = 1, asset = { uid = "uid://znvgz661kfn8", path = "res://stages/dryfield/rooms/underpass/night/files/view1.node" } },
-    { name = "view2", id = 2, asset = { uid = "uid://1cswpatqc40qk", path = "res://stages/dryfield/rooms/underpass/night/files/view2.node" } },
-    { name = "view3", id = 3, asset = { uid = "uid://1gmm6tc3rnocz", path = "res://stages/dryfield/rooms/underpass/night/files/view3.node" } },
-    { name = "view4", id = 4, asset = { uid = "uid://3rb75o3d49cf", path = "res://stages/dryfield/rooms/underpass/night/files/view4.node" } },
-    { name = "view5", id = 5, asset = { uid = "uid://1opz7b8ns4p62", path = "res://stages/dryfield/rooms/underpass/night/files/view5.node" } },
-    { name = "view6", id = 6, asset = { uid = "uid://ttfxz70kw7u2", path = "res://stages/dryfield/rooms/underpass/night/files/view6.node" } },
-    { name = "view7", id = 7, asset = { uid = "uid://iz4sm02zrrg4", path = "res://stages/dryfield/rooms/underpass/night/files/view7.node" } },
-    { name = "view8", id = 8, asset = { uid = "uid://wzfif3dl0mcc", path = "res://stages/dryfield/rooms/underpass/night/files/view8.node" } },
-    { name = "view9", id = 9, asset = { uid = "uid://dn0jfcj5ufn", path = "res://stages/dryfield/rooms/underpass/night/files/view9.node" } },
-    { name = "view10", id = 10, asset = { uid = "uid://nk1f9o923q1x", path = "res://stages/dryfield/rooms/underpass/night/files/view10.node" } },
-    { name = "view11", id = 11, asset = { uid = "uid://11ageczinxoc9", path = "res://stages/dryfield/rooms/underpass/night/files/view11.node" } },
-    { name = "view12", id = 12, asset = { uid = "uid://10rj3ynp2ccsq", path = "res://stages/dryfield/rooms/underpass/night/files/view12.node" } },
-    { name = "view13", id = 13, asset = { uid = "uid://13i8ddqiz975h", path = "res://stages/dryfield/rooms/underpass/night/files/view13.node" } },
-    { name = "view14", id = 14, asset = { uid = "uid://10u4jexcydwgq", path = "res://stages/dryfield/rooms/underpass/night/files/view14.node" } },
-    { name = "view15", id = 15, asset = { uid = "uid://1ep7tvkljpzrp", path = "res://stages/dryfield/rooms/underpass/night/files/view15.node" } },
-    { name = "view16", id = 16, asset = { uid = "uid://10ckxoobmsh91", path = "res://stages/dryfield/rooms/underpass/night/files/view16.node" } },
-    { name = "view17", id = 17, asset = { uid = "uid://2701lrxrdh3f", path = "res://stages/dryfield/rooms/underpass/night/files/view17.node" } },
-    { name = "view18", id = 18, asset = { uid = "uid://1ax5zs1ad0sud", path = "res://stages/dryfield/rooms/underpass/night/files/view18.node" } },
-    { name = "view19", id = 19, asset = { uid = "uid://1k8s9grwh1qht", path = "res://stages/dryfield/rooms/underpass/night/files/view19.node" } },
-    { name = "view20", id = 20, asset = { uid = "uid://8h8j9yzp43d", path = "res://stages/dryfield/rooms/underpass/night/files/view20.node" } },
-    { name = "view21", id = 21, asset = { uid = "uid://1lnp0ivgcplhm", path = "res://stages/dryfield/rooms/underpass/night/files/view21.node" } },
-    { name = "view22", id = 22, asset = { uid = "uid://k5cdchgwyit4", path = "res://stages/dryfield/rooms/underpass/night/files/view22.node" } },
-    { name = "view23", id = 23, asset = { uid = "uid://1de1ulzgnrmdu", path = "res://stages/dryfield/rooms/underpass/night/files/view23.node" } },
-    { name = "view24", id = 24, asset = { uid = "uid://1ew1z1km5one5", path = "res://stages/dryfield/rooms/underpass/night/files/view24.node" } },
-    { name = "view25", id = 25, asset = { uid = "uid://15wljyidufuwr", path = "res://stages/dryfield/rooms/underpass/night/files/view25.node" } },
-    { name = "view26", id = 26, asset = { uid = "uid://1wa6k41a2s6xp", path = "res://stages/dryfield/rooms/underpass/night/files/view26.node" } },
+    { name = "base", id = 0, asset = { uid = "uid://4e0q4mv8sdfh6", path = "res://stages/dryfield/rooms/underpass/night/files/base.node" } },
+    { name = "view1", id = 1, asset = { uid = "uid://4294vbg3m299m", path = "res://stages/dryfield/rooms/underpass/night/files/view1.node" } },
+    { name = "view2", id = 2, asset = { uid = "uid://5j97vgjcxer5w", path = "res://stages/dryfield/rooms/underpass/night/files/view2.node" } },
+    { name = "view3", id = 3, asset = { uid = "uid://608dntnnb9ggk", path = "res://stages/dryfield/rooms/underpass/night/files/view3.node" } },
+    { name = "view4", id = 4, asset = { uid = "uid://0dqcr2bhj7raf", path = "res://stages/dryfield/rooms/underpass/night/files/view4.node" } },
+    { name = "view5", id = 5, asset = { uid = "uid://6xtj9kbvqvw3a", path = "res://stages/dryfield/rooms/underpass/night/files/view5.node" } },
+    { name = "view6", id = 6, asset = { uid = "uid://3cxt15jfm1cxa", path = "res://stages/dryfield/rooms/underpass/night/files/view6.node" } },
+    { name = "view7", id = 7, asset = { uid = "uid://25ab97b7kz3nm", path = "res://stages/dryfield/rooms/underpass/night/files/view7.node" } },
+    { name = "view8", id = 8, asset = { uid = "uid://3rfz0gpn1btgw", path = "res://stages/dryfield/rooms/underpass/night/files/view8.node" } },
+    { name = "view9", id = 9, asset = { uid = "uid://01c9a646yez2k", path = "res://stages/dryfield/rooms/underpass/night/files/view9.node" } },
+    { name = "view10", id = 10, asset = { uid = "uid://2p1vd81kn4v55", path = "res://stages/dryfield/rooms/underpass/night/files/view10.node" } },
+    { name = "view11", id = 11, asset = { uid = "uid://487c98mp7ta3s", path = "res://stages/dryfield/rooms/underpass/night/files/view11.node" } },
+    { name = "view12", id = 12, asset = { uid = "uid://469xqt5mj80ea", path = "res://stages/dryfield/rooms/underpass/night/files/view12.node" } },
+    { name = "view13", id = 13, asset = { uid = "uid://4gae8b6rp9xvn", path = "res://stages/dryfield/rooms/underpass/night/files/view13.node" } },
+    { name = "view14", id = 14, asset = { uid = "uid://46jbdpqvvs1wt", path = "res://stages/dryfield/rooms/underpass/night/files/view14.node" } },
+    { name = "view15", id = 15, asset = { uid = "uid://5s724rjfeht2n", path = "res://stages/dryfield/rooms/underpass/night/files/view15.node" } },
+    { name = "view16", id = 16, asset = { uid = "uid://44sc9k3p9va2n", path = "res://stages/dryfield/rooms/underpass/night/files/view16.node" } },
+    { name = "view17", id = 17, asset = { uid = "uid://080hbcs23z9pb", path = "res://stages/dryfield/rooms/underpass/night/files/view17.node" } },
+    { name = "view18", id = 18, asset = { uid = "uid://5bd8g894rtdr5", path = "res://stages/dryfield/rooms/underpass/night/files/view18.node" } },
+    { name = "view19", id = 19, asset = { uid = "uid://6df4271cwt7b1", path = "res://stages/dryfield/rooms/underpass/night/files/view19.node" } },
+    { name = "view20", id = 20, asset = { uid = "uid://00vh26v93xyzs", path = "res://stages/dryfield/rooms/underpass/night/files/view20.node" } },
+    { name = "view21", id = 21, asset = { uid = "uid://6jmea8ggyex8a", path = "res://stages/dryfield/rooms/underpass/night/files/view21.node" } },
+    { name = "view22", id = 22, asset = { uid = "uid://29kdhsc9ny0xr", path = "res://stages/dryfield/rooms/underpass/night/files/view22.node" } },
+    { name = "view23", id = 23, asset = { uid = "uid://5mdwxbzrmfm8j", path = "res://stages/dryfield/rooms/underpass/night/files/view23.node" } },
+    { name = "view24", id = 24, asset = { uid = "uid://5sx8mkjzjwjbd", path = "res://stages/dryfield/rooms/underpass/night/files/view24.node" } },
+    { name = "view25", id = 25, asset = { uid = "uid://4s2wy2xse271v", path = "res://stages/dryfield/rooms/underpass/night/files/view25.node" } },
+    { name = "view26", id = 26, asset = { uid = "uid://7seg6vbthbk0x", path = "res://stages/dryfield/rooms/underpass/night/files/view26.node" } },
 ]
 
 [folder.from.USA]
@@ -40,16 +40,16 @@ at = [{ stage = 3, folder = 3801 }]
 at = [{ stage = 3, folder = 3801 }]
 
 [dialogue_0_atlas]
-uid = "uid://chyfc5rhqcb1"
+uid = "uid://1dn4w4mze63ed"
 template = "texture"
-page = { slot = { uid = "uid://2t95olu7p2b1", path = "res://engine/vram/dialogue_glyph_page.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://0a8srtee3zhqd", path = "res://engine/vram/dialogue_glyph_page.node" }, at = [0, 0] }
 mode = "indexed_4bpp"
 size = [240, 16]
-palettes.text_0 = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [0, 2] }
-palettes.text_1 = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [16, 2] }
-palettes.text_2 = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [32, 2] }
-palettes.text_3 = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 2] }
-palettes.plate = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 3] }
+palettes.text_0 = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [0, 2] }
+palettes.text_1 = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [16, 2] }
+palettes.text_2 = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [32, 2] }
+palettes.text_3 = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 2] }
+palettes.plate = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 3] }
 
 [dialogue_0_atlas.import]
 importer = "pe2.images@ora"

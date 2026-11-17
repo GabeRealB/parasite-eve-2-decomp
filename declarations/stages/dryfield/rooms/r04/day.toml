@@ -1,12 +1,12 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [folder]
-uid = "uid://usabr6ie1shw"
+uid = "uid://3geyt9kdabf44"
 template = "folder"
 files = [
-    { name = "base", id = 0, asset = { uid = "uid://1tor1sowmi03b", path = "res://stages/dryfield/rooms/r04/day/files/base.node" } },
-    { name = "view1", id = 1, asset = { uid = "uid://1wswjof8gh4u5", path = "res://stages/dryfield/rooms/r04/day/files/view1.node" } },
-    { name = "view2", id = 2, asset = { uid = "uid://kfq6l6pbg8r9", path = "res://stages/dryfield/rooms/r04/day/files/view2.node" } },
+    { name = "base", id = 0, asset = { uid = "uid://7fz3det8sn9qq", path = "res://stages/dryfield/rooms/r04/day/files/base.node" } },
+    { name = "view1", id = 1, asset = { uid = "uid://7vb9ny0h9cmnx", path = "res://stages/dryfield/rooms/r04/day/files/view1.node" } },
+    { name = "view2", id = 2, asset = { uid = "uid://2an4j5kt167tn", path = "res://stages/dryfield/rooms/r04/day/files/view2.node" } },
 ]
 
 [folder.from.USA]
@@ -16,16 +16,16 @@ at = [{ stage = 2, folder = 401 }]
 at = [{ stage = 2, folder = 401 }]
 
 [glyph_page]
-uid = "uid://1iza0f4sg85ej"
+uid = "uid://68vb7thqa7kav"
 template = "texture"
-page = { slot = { uid = "uid://2t95olu7p2b1", path = "res://engine/vram/dialogue_glyph_page.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://0a8srtee3zhqd", path = "res://engine/vram/dialogue_glyph_page.node" }, at = [0, 0] }
 mode = "indexed_4bpp"
 size = [256, 256]
-palettes.text_0 = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [0, 2] }
-palettes.text_1 = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [16, 2] }
-palettes.text_2 = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [32, 2] }
-palettes.text_3 = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 2] }
-palettes.plate = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 3] }
+palettes.text_0 = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [0, 2] }
+palettes.text_1 = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [16, 2] }
+palettes.text_2 = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [32, 2] }
+palettes.text_3 = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 2] }
+palettes.plate = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 3] }
 
 [glyph_page.import]
 importer = "pe2.images@ora"
@@ -37,11 +37,11 @@ sha1 = "6d0ee3f29584791b420f32f2a85cd73336f0276c"
 palettes = { text_0 = "dbd4dcf01ff33347ebc32a83bbd7953069285542", text_1 = "fc121c270ab50bb257ba6f4862fef137d4dc12f0", text_2 = "09ee30a03395d3536ea22e29963d037013bc4a4c", text_3 = "2ddc7dd5303267f299f690e1bb33c864b8784991", plate = "727ccaa5a44539f05ddba5b26616471d0b79a624" }
 
 [dialogue_0]
-uid = "uid://11kgbtjaw3171"
+uid = "uid://497v7a7b2e86d"
 template = "dialogue"
-strings = { uid = "uid://5342mzo1oy32", path = "res://stages/dryfield/strings/dialogue.node", output = "strings" }
-cast = { uid = "uid://1ve4zwgpp23r0", path = "res://ui/dialogue/cast.node" }
-faces = { glyphs = { uid = "uid://cpcg4huffesp", path = "res://ui/dialogue/glyphs.node" }, bold = { uid = "uid://1imh4rn61k4x8", path = "res://ui/dialogue/bold.node" }, speakers = { uid = "uid://kcc9fyku3u66", path = "res://ui/dialogue/speakers.node" } }
+strings = { uid = "uid://0jjm27646awwe", path = "res://stages/dryfield/strings/dialogue.node", output = "strings" }
+cast = { uid = "uid://7p6eedac6gf3w", path = "res://ui/dialogue/cast.node" }
+faces = { glyphs = { uid = "uid://1ed4r3rb27bx9", path = "res://ui/dialogue/glyphs.node" }, bold = { uid = "uid://67hrx766anzqc", path = "res://ui/dialogue/bold.node" }, speakers = { uid = "uid://2aa4mjcq3ejby", path = "res://ui/dialogue/speakers.node" } }
 
 [dialogue_0.from.USA]
 at = [{ stage = 2, folder = 401, file = 0, slot = "bundle", resource = 2 }]

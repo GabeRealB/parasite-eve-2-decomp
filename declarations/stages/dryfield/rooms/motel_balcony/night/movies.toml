@@ -3,7 +3,7 @@
 # same bytes.
 
 [movie_100]
-uid = "uid://1wcpccbctpxbx"
+uid = "uid://7spp8dqgjm4fx"
 template = "movie"
 format = "str"
 
@@ -16,7 +16,7 @@ at = [{ disc = "disk1", slot = "INTER0.STR", clip = 19 }, { disc = "disk2", slot
 sha1 = "491d70209aee7791d692bb93a0ace76e1b0e2eb9"
 
 [movie_101]
-uid = "uid://wl7hy1jd4plr"
+uid = "uid://3q1s2rh3apgwz"
 template = "movie"
 format = "str"
 
@@ -29,7 +29,7 @@ at = [{ disc = "disk1", slot = "INTER0.STR", clip = 20 }]
 sha1 = "ec533f8ed87a98aeebac0ac0ff43c8cfa3b35b78"
 
 [movie_103]
-uid = "uid://s557ou9v8enq"
+uid = "uid://36t06mf2sa7sp"
 template = "movie"
 format = "str"
 

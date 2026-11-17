@@ -1,14 +1,14 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [base]
-uid = "uid://15sk6xeudco6a"
+uid = "uid://4rnsb8d8e92k2"
 template = "file"
 
 [[base.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://16pwpntlwkm77", path = "res://stages/mine_shelter/rooms/r37/image.node" } },
+    { image = { uid = "uid://4w22n71n7fmb3", path = "res://stages/mine_shelter/rooms/r37/image.node" } },
 ]
 
 [[base.slots]]
@@ -18,7 +18,7 @@ type = "package"
 [[base.slots]]
 name = "bundle"
 type = "bundle"
-bundle = { uid = "uid://vvy1c6vmk4w3", path = "res://stages/mine_shelter/rooms/r37/files/bundle.node" }
+bundle = { uid = "uid://3mfqxdjfsmsy3", path = "res://stages/mine_shelter/rooms/r37/files/bundle.node" }
 
 [base.from.USA]
 at = [{ stage = 4, folder = 3701, file = 0 }]
@@ -29,10 +29,10 @@ at = [{ stage = 4, folder = 3701, file = 0 }]
 chunks = { image = "e552bc467aaa7ce828beda01c11e91d28da69a37" }
 
 [view1]
-uid = "uid://1dmiercikrtre"
+uid = "uid://5n9c10jtgytva"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://m8xbd72hrei9", path = "res://stages/shelter_neo_ark/rooms/1f_bulwark/views/view1_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://2h8vjpd0ywash", path = "res://stages/shelter_neo_ark/rooms/1f_bulwark/views/view1_background.node" } },
 ]
 
 [view1.from.USA]
@@ -42,10 +42,10 @@ at = [{ stage = 4, folder = 3701, file = 1 }]
 at = [{ stage = 4, folder = 3701, file = 1 }]
 
 [view2]
-uid = "uid://1cgf7gccouoat"
+uid = "uid://5h0pccbeqgqm5"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://1xxtgifffep69", path = "res://stages/mine_shelter/rooms/r37/views/view2_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://7zg587g8e1wfh", path = "res://stages/mine_shelter/rooms/r37/views/view2_background.node" } },
 ]
 
 [view2.from.USA]
@@ -55,10 +55,10 @@ at = [{ stage = 4, folder = 3701, file = 2 }]
 at = [{ stage = 4, folder = 3701, file = 2 }]
 
 [view3]
-uid = "uid://1nbucfmhdzzf1"
+uid = "uid://6rqrj26mx1krd"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://1b0oz0h87sy6m", path = "res://stages/mine_shelter/rooms/r37/views/view3_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://5brq11z550cre", path = "res://stages/mine_shelter/rooms/r37/views/view3_background.node" } },
 ]
 
 [view3.from.USA]
@@ -68,10 +68,10 @@ at = [{ stage = 4, folder = 3701, file = 3 }]
 at = [{ stage = 4, folder = 3701, file = 3 }]
 
 [bundle]
-uid = "uid://vvy1c6vmk4w3"
+uid = "uid://3mfqxdjfsmsy3"
 template = "bundle"
 resources = [
-    { index = 0, type = "dialogue", dialogue = { uid = "uid://cbjcmmzjhdva", path = "res://stages/mine_shelter/1f_heliport_dialogue_0.node" } },
+    { index = 0, type = "dialogue", dialogue = { uid = "uid://1d09w462g97vp", path = "res://stages/mine_shelter/1f_heliport_dialogue_0.node" } },
 ]
 
 [bundle.from.USA]

@@ -1,9 +1,9 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [aim_enter]
-uid = "uid://fm6mg7vgqvjx"
+uid = "uid://1s1jy317h4zhx"
 template = "clip"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [aim_enter.from.USA]
 at = [{ stage = 0, file = 10303, slot = "package" }]
@@ -20,9 +20,9 @@ address = 2148712716
 sha1 = "1c3bdc9282ced14dfe1c2f3c50227614249e13c0"
 
 [aim_exit]
-uid = "uid://6hctobdxvqh0"
+uid = "uid://0qns1c2wyeq64"
 template = "clip"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [aim_exit.from.USA]
 at = [{ stage = 0, file = 10303, slot = "package" }]
@@ -39,9 +39,9 @@ address = 2148713980
 sha1 = "48e42be5616a2f903d8f2562ae3c7c4aba3ae364"
 
 [aim_idle]
-uid = "uid://1advamzw1m3ja"
+uid = "uid://59ek867jes336"
 template = "clip"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [aim_idle.from.USA]
 at = [{ stage = 0, file = 10303, slot = "package" }]
@@ -58,9 +58,9 @@ address = 2148702100
 sha1 = "a91a8cbad3bd1c23764f895cfff03a7140a23e09"
 
 [aim_backward]
-uid = "uid://1jkx15v77jd7t"
+uid = "uid://6b1kwk2c5nq59"
 template = "clip"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [aim_backward.from.USA]
 at = [{ stage = 0, file = 10303, slot = "package" }]
@@ -77,9 +77,9 @@ address = 2148702572
 sha1 = "1f991081154ff1e8ca1de262d6b616a83dd0c8b7"
 
 [fire]
-uid = "uid://1q4w2kzef3sbr"
+uid = "uid://72zwwepakcj97"
 template = "clip"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [fire.from.USA]
 at = [{ stage = 0, file = 10303, slot = "package" }]
@@ -96,13 +96,13 @@ address = 2148711436
 sha1 = "a79c6045ece08c5af369752f81ff3787585feb58"
 
 [bank]
-uid = "uid://uittbqgrio3r"
+uid = "uid://3fg7xt09q1sc7"
 template = "animation_bank"
-base = { uid = "uid://146uebys7wyb3", path = "res://characters/aya/handgun/bank.node" }
-clips.aim_enter = { uid = "uid://fm6mg7vgqvjx", path = "res://characters/aya/hip_fire/aim_enter.node" }
-clips.aim_exit = { uid = "uid://6hctobdxvqh0", path = "res://characters/aya/hip_fire/aim_exit.node" }
-clips.aim_idle = { uid = "uid://1advamzw1m3ja", path = "res://characters/aya/hip_fire/aim_idle.node" }
-clips.aim_backward = { uid = "uid://1jkx15v77jd7t", path = "res://characters/aya/hip_fire/aim_backward.node" }
-clips.fire = { uid = "uid://1q4w2kzef3sbr", path = "res://characters/aya/hip_fire/fire.node" }
-clips.secondary_fire = { uid = "uid://1q4w2kzef3sbr", path = "res://characters/aya/hip_fire/fire.node" }
-clips.aim_forward = { uid = "uid://1olweyx96r8n0", path = "res://characters/aya/rifle/aim_forward.node" }
+base = { uid = "uid://4jtbs1p2cfb5f", path = "res://characters/aya/handgun/bank.node" }
+clips.aim_enter = { uid = "uid://1s1jy317h4zhx", path = "res://characters/aya/hip_fire/aim_enter.node" }
+clips.aim_exit = { uid = "uid://0qns1c2wyeq64", path = "res://characters/aya/hip_fire/aim_exit.node" }
+clips.aim_idle = { uid = "uid://59ek867jes336", path = "res://characters/aya/hip_fire/aim_idle.node" }
+clips.aim_backward = { uid = "uid://6b1kwk2c5nq59", path = "res://characters/aya/hip_fire/aim_backward.node" }
+clips.fire = { uid = "uid://72zwwepakcj97", path = "res://characters/aya/hip_fire/fire.node" }
+clips.secondary_fire = { uid = "uid://72zwwepakcj97", path = "res://characters/aya/hip_fire/fire.node" }
+clips.aim_forward = { uid = "uid://6xdak3x1t0zkw", path = "res://characters/aya/rifle/aim_forward.node" }

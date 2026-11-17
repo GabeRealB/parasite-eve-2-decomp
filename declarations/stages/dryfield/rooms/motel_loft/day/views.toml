@@ -1,7 +1,7 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [view1_background]
-uid = "uid://f06x6317qg3b"
+uid = "uid://1pt5nyazcs3qq"
 template = "background"
 format = "bs"
 
@@ -17,7 +17,7 @@ at = [{ stage = 2, folder = 3101, file = 1, slot = "background" }]
 sha1 = "4f70d47341731674b6369cbcbb676b9efd91969b"
 
 [view2_background]
-uid = "uid://1bolk09jvishx"
+uid = "uid://5e6b3kq9t36y5"
 template = "background"
 format = "bs"
 
@@ -33,7 +33,7 @@ at = [{ stage = 2, folder = 3101, file = 2, slot = "background" }]
 sha1 = "8456479940757317375f20b32404fd08e62e8ecc"
 
 [view3_background]
-uid = "uid://1d5ws4n9zpd82"
+uid = "uid://5kkez3k3d4hhj"
 template = "background"
 format = "bs"
 
@@ -49,7 +49,7 @@ at = [{ stage = 2, folder = 3101, file = 3, slot = "background" }]
 sha1 = "8f2a8c5c70098a83c064af55c197a6b099cb1a65"
 
 [view4_background]
-uid = "uid://1jfgt2y55fzud"
+uid = "uid://6afxfnyqzmq1n"
 template = "background"
 format = "bs"
 
@@ -65,7 +65,7 @@ at = [{ stage = 2, folder = 3101, file = 4, slot = "background" }]
 sha1 = "56529e6819a597bc47ad22fa346acd48b0e8d250"
 
 [view5_background]
-uid = "uid://iusrgccpelvb"
+uid = "uid://24w8wt2acx3sq"
 template = "background"
 format = "bs"
 
@@ -81,7 +81,7 @@ at = [{ stage = 2, folder = 3101, file = 5, slot = "background" }]
 sha1 = "4c67c99076771bb0c6c277ffde44acc05663c762"
 
 [view6_background]
-uid = "uid://18ah4ba8zsvm0"
+uid = "uid://51srrhrkqc4g8"
 template = "background"
 format = "bs"
 
@@ -97,7 +97,7 @@ at = [{ stage = 2, folder = 3101, file = 6, slot = "background" }]
 sha1 = "aadcc9e8715a17fd4b0b4908336e6f900b506dd6"
 
 [view7_background]
-uid = "uid://1lkkg6xuf7oit"
+uid = "uid://6ja9cvdadqbq5"
 template = "background"
 format = "bs"
 
@@ -113,12 +113,12 @@ at = [{ stage = 2, folder = 3101, file = 7, slot = "background" }]
 sha1 = "04f50fc59cb2261ae90cc9c9499dc47ee543665e"
 
 [view4]
-uid = "uid://1ombjjh65kvaq"
+uid = "uid://6xep8byqhsa3j"
 template = "texture"
-page = { slot = { uid = "uid://xi3z21iyfb30", path = "res://engine/vram/room_sprite_sheet.node" }, at = [192, 0] }
+page = { slot = { uid = "uid://3tcm2nd97rqyw", path = "res://engine/vram/room_sprite_sheet.node" }, at = [192, 0] }
 mode = "indexed_8bpp"
 size = [128, 256]
-palettes.row_0 = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
+palettes.row_0 = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
 cells.view4_sprite_0 = { rect = [80, 0, 16, 96], palette = "row_0" }
 cells.view4_sprite_1 = { rect = [88, 112, 16, 96], palette = "row_0" }
 cells.view4_sprite_2 = { rect = [104, 120, 24, 120], palette = "row_0" }
@@ -144,12 +144,12 @@ sha1 = "2e2c3001782f77ee171f05d8bcb104cf445ee349"
 palettes = { row_0 = "3f0aef76488950902931cbcf73c26612f72a1a82" }
 
 [view5]
-uid = "uid://t294hrrvytiq"
+uid = "uid://3a5gnc8sh717j"
 template = "texture"
-page = { slot = { uid = "uid://xi3z21iyfb30", path = "res://engine/vram/room_sprite_sheet.node" }, at = [192, 0] }
+page = { slot = { uid = "uid://3tcm2nd97rqyw", path = "res://engine/vram/room_sprite_sheet.node" }, at = [192, 0] }
 mode = "indexed_8bpp"
 size = [128, 224]
-palettes.row_0 = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
+palettes.row_0 = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
 cells.view5_sprite_0 = { rect = [0, 0, 32, 96], palette = "row_0" }
 cells.view5_sprite_1 = { rect = [96, 112, 32, 112], palette = "row_0" }
 cells.view5_sprite_2 = { rect = [32, 96, 32, 96], palette = "row_0" }
@@ -174,12 +174,12 @@ sha1 = "54b794b6f766e0a0d880cb30fe8b8b06004b09e4"
 palettes = { row_0 = "64176da8197e39c7fda2455a7f904e7d04eac893" }
 
 [view6]
-uid = "uid://mg5cgpnuz8fx"
+uid = "uid://2j0a589xcpfvx"
 template = "texture"
-page = { slot = { uid = "uid://xi3z21iyfb30", path = "res://engine/vram/room_sprite_sheet.node" }, at = [192, 0] }
+page = { slot = { uid = "uid://3tcm2nd97rqyw", path = "res://engine/vram/room_sprite_sheet.node" }, at = [192, 0] }
 mode = "indexed_8bpp"
 size = [128, 224]
-palettes.row_0 = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
+palettes.row_0 = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
 cells.view6_sprite_0 = { rect = [120, 104, 8, 96], palette = "row_0" }
 cells.view6_sprite_1 = { rect = [72, 80, 24, 80], palette = "row_0" }
 cells.view6_sprite_2 = { rect = [80, 0, 24, 80], palette = "row_0" }
@@ -203,12 +203,12 @@ sha1 = "2ac06d963442656674d1a8e7a2f6856e6566372f"
 palettes = { row_0 = "d3f64b8a776ae61e8fd7c67828b4bb5a2842dbf0" }
 
 [view7]
-uid = "uid://7ujxgprusimh"
+uid = "uid://0wnhb86x9w1t9"
 template = "texture"
-page = { slot = { uid = "uid://xi3z21iyfb30", path = "res://engine/vram/room_sprite_sheet.node" }, at = [192, 0] }
+page = { slot = { uid = "uid://3tcm2nd97rqyw", path = "res://engine/vram/room_sprite_sheet.node" }, at = [192, 0] }
 mode = "indexed_8bpp"
 size = [128, 232]
-palettes.row_0 = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
+palettes.row_0 = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
 cells.view7_sprite_0 = { rect = [120, 200, 8, 32], palette = "row_0" }
 cells.view7_sprite_1 = { rect = [40, 0, 32, 64], palette = "row_0" }
 cells.view7_sprite_2 = { rect = [72, 168, 32, 64], palette = "row_0" }

@@ -3,11 +3,11 @@
 # The stored models: a mesh with its slots filled.
 
 [body]
-uid = "uid://1fj3bthllccxa"
+uid = "uid://5w82jn8addhbe"
 template = "model"
-mesh = { slot = { uid = "uid://9xhqdc4zh495", path = "res://characters/aya/meshes/body_range.node" } }
-materials.page_1 = { slot = { uid = "uid://paeu9g49tri7", path = "res://characters/aya/mist/materials/page_1.node" } }
-materials.page_0 = { slot = { uid = "uid://1r5txtlx224c2", path = "res://characters/aya/mist/materials/page_0.node" } }
+mesh = { slot = { uid = "uid://148wjjbfr7gp9", path = "res://characters/aya/meshes/body_range.node" } }
+materials.page_1 = { slot = { uid = "uid://2wcctdmwsvabz", path = "res://characters/aya/mist/materials/page_1.node" } }
+materials.page_0 = { slot = { uid = "uid://76qvj07v84y3j", path = "res://characters/aya/mist/materials/page_0.node" } }
 
 [body.from.USA]
 at = [{ stage = 0, file = 10500, slot = "aya_range" }]
@@ -26,10 +26,10 @@ symbol = "gAyaRangeBodyModel"
 sha1 = "d4ebd40e4f23b8e7831627f88dcffab2f8cabf16"
 
 [hand_left_open]
-uid = "uid://1hl9viw34a84a"
+uid = "uid://63rz4dtkq6dwt"
 template = "model"
-mesh = { slot = { uid = "uid://157y6p12tuiv3", path = "res://characters/aya/meshes/hand_left_open_mist.node" } }
-materials.page_0 = { slot = { uid = "uid://1r5txtlx224c2", path = "res://characters/aya/mist/materials/page_0.node" } }
+mesh = { slot = { uid = "uid://4pjvhdqwt73zz", path = "res://characters/aya/meshes/hand_left_open_mist.node" } }
+materials.page_0 = { slot = { uid = "uid://76qvj07v84y3j", path = "res://characters/aya/mist/materials/page_0.node" } }
 
 [hand_left_open.from.USA]
 at = [{ stage = 0, file = 10500, slot = "aya_range" }]
@@ -48,10 +48,10 @@ symbol = "gAyaRangeFirstPairHand0Model"
 sha1 = "613e29b670d26468283d2e7d766ea3be63575873"
 
 [hand_right_open]
-uid = "uid://1t30ja55dz37z"
+uid = "uid://7drgnzq61gb0f"
 template = "model"
-mesh = { slot = { uid = "uid://1wqqv81bmkc2q", path = "res://characters/aya/meshes/hand_right_open_mist.node" } }
-materials.page_0 = { slot = { uid = "uid://1r5txtlx224c2", path = "res://characters/aya/mist/materials/page_0.node" } }
+mesh = { slot = { uid = "uid://7v49etrpvyv12", path = "res://characters/aya/meshes/hand_right_open_mist.node" } }
+materials.page_0 = { slot = { uid = "uid://76qvj07v84y3j", path = "res://characters/aya/mist/materials/page_0.node" } }
 
 [hand_right_open.from.USA]
 at = [{ stage = 0, file = 10500, slot = "aya_range" }]
@@ -70,10 +70,10 @@ symbol = "gAyaRangeFirstPairHand1Model"
 sha1 = "d8a72c1805fb2d90afadd00c4a67f73dcd280c85"
 
 [hand_left_closed]
-uid = "uid://1s9mvxjeuack9"
+uid = "uid://7as3rv42dh90s"
 template = "model"
-mesh = { slot = { uid = "uid://157y6p12tuiv3", path = "res://characters/aya/meshes/hand_left_open_mist.node" } }
-materials.page_0 = { slot = { uid = "uid://1r5txtlx224c2", path = "res://characters/aya/mist/materials/page_0.node" } }
+mesh = { slot = { uid = "uid://4pjvhdqwt73zz", path = "res://characters/aya/meshes/hand_left_open_mist.node" } }
+materials.page_0 = { slot = { uid = "uid://76qvj07v84y3j", path = "res://characters/aya/mist/materials/page_0.node" } }
 
 [hand_left_closed.from.USA]
 at = [{ stage = 0, file = 10500, slot = "aya_range" }]
@@ -92,10 +92,10 @@ symbol = "gAyaRangeSecondPairHand0Model"
 sha1 = "6b2996dcae3737aea01caa78f8c87afb3e9b3d00"
 
 [hand_right_closed]
-uid = "uid://4v4tnx26035c"
+uid = "uid://0hrpxgdg49vfg"
 template = "model"
-mesh = { slot = { uid = "uid://1ty6lldf785kc", path = "res://characters/aya/meshes/hand_right_closed_mist.node" } }
-materials.page_0 = { slot = { uid = "uid://1r5txtlx224c2", path = "res://characters/aya/mist/materials/page_0.node" } }
+mesh = { slot = { uid = "uid://7gxqh2xkm9r9c", path = "res://characters/aya/meshes/hand_right_closed_mist.node" } }
+materials.page_0 = { slot = { uid = "uid://76qvj07v84y3j", path = "res://characters/aya/mist/materials/page_0.node" } }
 
 [hand_right_closed.from.USA]
 at = [{ stage = 0, file = 10500, slot = "aya_range" }]

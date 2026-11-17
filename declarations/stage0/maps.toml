@@ -1,7 +1,7 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [akropolis_map_page_0]
-uid = "uid://of33rfid7m23"
+uid = "uid://2s6nkdh0f7m3b"
 template = "file"
 
 [[akropolis_map_page_0.slots]]
@@ -9,25 +9,25 @@ name = "image"
 type = "image"
 sector_len = 0x600
 pages = [
-    { image = { uid = "uid://13xlbgaggp5r1", path = "res://stages/akropolis/map/page_0.node" } },
+    { image = { uid = "uid://4hwab17tkzpax", path = "res://stages/akropolis/map/page_0.node" } },
 ]
 
 [[akropolis_map_page_0.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://13xlbgaggp5r1", path = "res://stages/akropolis/map/page_0.node", output = "palettes/pattern" } },
-    { palette = { uid = "uid://13xlbgaggp5r1", path = "res://stages/akropolis/map/page_0.node", output = "palettes/picture" } },
-    { palette = { uid = "uid://13xlbgaggp5r1", path = "res://stages/akropolis/map/page_0.node", output = "palettes/cursor" } },
-    { palette = { uid = "uid://13xlbgaggp5r1", path = "res://stages/akropolis/map/page_0.node", output = "palettes/telephone" } },
-    { palette = { uid = "uid://13xlbgaggp5r1", path = "res://stages/akropolis/map/page_0.node", output = "palettes/box" } },
-    { palette = { uid = "uid://13xlbgaggp5r1", path = "res://stages/akropolis/map/page_0.node", output = "palettes/marker_key" } },
-    { palette = { uid = "uid://13xlbgaggp5r1", path = "res://stages/akropolis/map/page_0.node", output = "palettes/objective" } },
-    { palette = { uid = "uid://13xlbgaggp5r1", path = "res://stages/akropolis/map/page_0.node", output = "palettes/arrow" } },
-    { palette = { uid = "uid://13xlbgaggp5r1", path = "res://stages/akropolis/map/page_0.node", output = "palettes/marker_cross" } },
-    { palette = { uid = "uid://13xlbgaggp5r1", path = "res://stages/akropolis/map/page_0.node", output = "palettes/help" } },
+    { palette = { uid = "uid://4hwab17tkzpax", path = "res://stages/akropolis/map/page_0.node", output = "palettes/pattern" } },
+    { palette = { uid = "uid://4hwab17tkzpax", path = "res://stages/akropolis/map/page_0.node", output = "palettes/picture" } },
+    { palette = { uid = "uid://4hwab17tkzpax", path = "res://stages/akropolis/map/page_0.node", output = "palettes/cursor" } },
+    { palette = { uid = "uid://4hwab17tkzpax", path = "res://stages/akropolis/map/page_0.node", output = "palettes/telephone" } },
+    { palette = { uid = "uid://4hwab17tkzpax", path = "res://stages/akropolis/map/page_0.node", output = "palettes/box" } },
+    { palette = { uid = "uid://4hwab17tkzpax", path = "res://stages/akropolis/map/page_0.node", output = "palettes/marker_key" } },
+    { palette = { uid = "uid://4hwab17tkzpax", path = "res://stages/akropolis/map/page_0.node", output = "palettes/objective" } },
+    { palette = { uid = "uid://4hwab17tkzpax", path = "res://stages/akropolis/map/page_0.node", output = "palettes/arrow" } },
+    { palette = { uid = "uid://4hwab17tkzpax", path = "res://stages/akropolis/map/page_0.node", output = "palettes/marker_cross" } },
+    { palette = { uid = "uid://4hwab17tkzpax", path = "res://stages/akropolis/map/page_0.node", output = "palettes/help" } },
 ]
-upload = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" } }
+upload = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" } }
 
 [[akropolis_map_page_0.slots]]
 name = "package"
@@ -43,7 +43,7 @@ at = [{ stage = 0, file = 30100 }, { stage = 0, file = 30101 }]
 chunks = { image = "c4f1bfdd7ce2d335ba350431c5debdf0877d7ee9", palette = "c1ebf06bea3f3dfce3f25b42f70ba3aef2b4af77" }
 
 [akropolis_map_page_2]
-uid = "uid://1hv8nikgw4m9n"
+uid = "uid://64sar2kzsctdv"
 template = "file"
 
 [[akropolis_map_page_2.slots]]
@@ -51,25 +51,25 @@ name = "image"
 type = "image"
 sector_len = 0x600
 pages = [
-    { image = { uid = "uid://6f4v6v7wznqx", path = "res://stages/akropolis/map/page_2.node" } },
+    { image = { uid = "uid://0qej7ssqbyvqs", path = "res://stages/akropolis/map/page_2.node" } },
 ]
 
 [[akropolis_map_page_2.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://6f4v6v7wznqx", path = "res://stages/akropolis/map/page_2.node", output = "palettes/pattern" } },
-    { palette = { uid = "uid://6f4v6v7wznqx", path = "res://stages/akropolis/map/page_2.node", output = "palettes/picture" } },
-    { palette = { uid = "uid://6f4v6v7wznqx", path = "res://stages/akropolis/map/page_2.node", output = "palettes/cursor" } },
-    { palette = { uid = "uid://6f4v6v7wznqx", path = "res://stages/akropolis/map/page_2.node", output = "palettes/telephone" } },
-    { palette = { uid = "uid://6f4v6v7wznqx", path = "res://stages/akropolis/map/page_2.node", output = "palettes/box" } },
-    { palette = { uid = "uid://6f4v6v7wznqx", path = "res://stages/akropolis/map/page_2.node", output = "palettes/marker_key" } },
-    { palette = { uid = "uid://6f4v6v7wznqx", path = "res://stages/akropolis/map/page_2.node", output = "palettes/objective" } },
-    { palette = { uid = "uid://6f4v6v7wznqx", path = "res://stages/akropolis/map/page_2.node", output = "palettes/arrow" } },
-    { palette = { uid = "uid://6f4v6v7wznqx", path = "res://stages/akropolis/map/page_2.node", output = "palettes/marker_cross" } },
-    { palette = { uid = "uid://6f4v6v7wznqx", path = "res://stages/akropolis/map/page_2.node", output = "palettes/help" } },
+    { palette = { uid = "uid://0qej7ssqbyvqs", path = "res://stages/akropolis/map/page_2.node", output = "palettes/pattern" } },
+    { palette = { uid = "uid://0qej7ssqbyvqs", path = "res://stages/akropolis/map/page_2.node", output = "palettes/picture" } },
+    { palette = { uid = "uid://0qej7ssqbyvqs", path = "res://stages/akropolis/map/page_2.node", output = "palettes/cursor" } },
+    { palette = { uid = "uid://0qej7ssqbyvqs", path = "res://stages/akropolis/map/page_2.node", output = "palettes/telephone" } },
+    { palette = { uid = "uid://0qej7ssqbyvqs", path = "res://stages/akropolis/map/page_2.node", output = "palettes/box" } },
+    { palette = { uid = "uid://0qej7ssqbyvqs", path = "res://stages/akropolis/map/page_2.node", output = "palettes/marker_key" } },
+    { palette = { uid = "uid://0qej7ssqbyvqs", path = "res://stages/akropolis/map/page_2.node", output = "palettes/objective" } },
+    { palette = { uid = "uid://0qej7ssqbyvqs", path = "res://stages/akropolis/map/page_2.node", output = "palettes/arrow" } },
+    { palette = { uid = "uid://0qej7ssqbyvqs", path = "res://stages/akropolis/map/page_2.node", output = "palettes/marker_cross" } },
+    { palette = { uid = "uid://0qej7ssqbyvqs", path = "res://stages/akropolis/map/page_2.node", output = "palettes/help" } },
 ]
-upload = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" } }
+upload = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" } }
 
 [[akropolis_map_page_2.slots]]
 name = "package"
@@ -85,7 +85,7 @@ at = [{ stage = 0, file = 30102 }]
 chunks = { image = "b084d2d5f2a6a88f4f1a00223bacfbc00f6876d2", palette = "c7e81700428b23b8b9355630c2588b1ea5328da6" }
 
 [akropolis_map_page_3]
-uid = "uid://1b2vgyj6q6720"
+uid = "uid://5bzskthz3tjsr"
 template = "file"
 
 [[akropolis_map_page_3.slots]]
@@ -93,25 +93,25 @@ name = "image"
 type = "image"
 sector_len = 0x600
 pages = [
-    { image = { uid = "uid://1kbyvylyql7n4", path = "res://stages/akropolis/map/page_3.node" } },
+    { image = { uid = "uid://6dsexxc6bp2zg", path = "res://stages/akropolis/map/page_3.node" } },
 ]
 
 [[akropolis_map_page_3.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1kbyvylyql7n4", path = "res://stages/akropolis/map/page_3.node", output = "palettes/pattern" } },
-    { palette = { uid = "uid://1kbyvylyql7n4", path = "res://stages/akropolis/map/page_3.node", output = "palettes/picture" } },
-    { palette = { uid = "uid://1kbyvylyql7n4", path = "res://stages/akropolis/map/page_3.node", output = "palettes/cursor" } },
-    { palette = { uid = "uid://1kbyvylyql7n4", path = "res://stages/akropolis/map/page_3.node", output = "palettes/telephone" } },
-    { palette = { uid = "uid://1kbyvylyql7n4", path = "res://stages/akropolis/map/page_3.node", output = "palettes/box" } },
-    { palette = { uid = "uid://1kbyvylyql7n4", path = "res://stages/akropolis/map/page_3.node", output = "palettes/marker_key" } },
-    { palette = { uid = "uid://1kbyvylyql7n4", path = "res://stages/akropolis/map/page_3.node", output = "palettes/objective" } },
-    { palette = { uid = "uid://1kbyvylyql7n4", path = "res://stages/akropolis/map/page_3.node", output = "palettes/arrow" } },
-    { palette = { uid = "uid://1kbyvylyql7n4", path = "res://stages/akropolis/map/page_3.node", output = "palettes/marker_cross" } },
-    { palette = { uid = "uid://1kbyvylyql7n4", path = "res://stages/akropolis/map/page_3.node", output = "palettes/help" } },
+    { palette = { uid = "uid://6dsexxc6bp2zg", path = "res://stages/akropolis/map/page_3.node", output = "palettes/pattern" } },
+    { palette = { uid = "uid://6dsexxc6bp2zg", path = "res://stages/akropolis/map/page_3.node", output = "palettes/picture" } },
+    { palette = { uid = "uid://6dsexxc6bp2zg", path = "res://stages/akropolis/map/page_3.node", output = "palettes/cursor" } },
+    { palette = { uid = "uid://6dsexxc6bp2zg", path = "res://stages/akropolis/map/page_3.node", output = "palettes/telephone" } },
+    { palette = { uid = "uid://6dsexxc6bp2zg", path = "res://stages/akropolis/map/page_3.node", output = "palettes/box" } },
+    { palette = { uid = "uid://6dsexxc6bp2zg", path = "res://stages/akropolis/map/page_3.node", output = "palettes/marker_key" } },
+    { palette = { uid = "uid://6dsexxc6bp2zg", path = "res://stages/akropolis/map/page_3.node", output = "palettes/objective" } },
+    { palette = { uid = "uid://6dsexxc6bp2zg", path = "res://stages/akropolis/map/page_3.node", output = "palettes/arrow" } },
+    { palette = { uid = "uid://6dsexxc6bp2zg", path = "res://stages/akropolis/map/page_3.node", output = "palettes/marker_cross" } },
+    { palette = { uid = "uid://6dsexxc6bp2zg", path = "res://stages/akropolis/map/page_3.node", output = "palettes/help" } },
 ]
-upload = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" } }
+upload = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" } }
 
 [akropolis_map_page_3.from.USA]
 at = [{ stage = 0, file = 30103 }]
@@ -122,32 +122,32 @@ at = [{ stage = 0, file = 30103 }]
 chunks = { image = "6bfd9ad154db234d53b19367f20f680ce917bf44", palette = "c546f2589e5eaafdf3e739a98dc00912f4b85893" }
 
 [mappic_s2_00]
-uid = "uid://1ec46dg9yp4xv"
+uid = "uid://5qwgq0nv7jjt3"
 template = "file"
 
 [[mappic_s2_00.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1k4tnsa3m158g", path = "res://stages/dryfield/map/day/page_0.node", output = "palettes/pattern" } },
-    { palette = { uid = "uid://1k4tnsa3m158g", path = "res://stages/dryfield/map/day/page_0.node", output = "palettes/picture" } },
-    { palette = { uid = "uid://1k4tnsa3m158g", path = "res://stages/dryfield/map/day/page_0.node", output = "palettes/cursor" } },
-    { palette = { uid = "uid://1k4tnsa3m158g", path = "res://stages/dryfield/map/day/page_0.node", output = "palettes/telephone" } },
-    { palette = { uid = "uid://1k4tnsa3m158g", path = "res://stages/dryfield/map/day/page_0.node", output = "palettes/box" } },
-    { palette = { uid = "uid://1k4tnsa3m158g", path = "res://stages/dryfield/map/day/page_0.node", output = "palettes/marker_key" } },
-    { palette = { uid = "uid://1k4tnsa3m158g", path = "res://stages/dryfield/map/day/page_0.node", output = "palettes/objective" } },
-    { palette = { uid = "uid://1k4tnsa3m158g", path = "res://stages/dryfield/map/day/page_0.node", output = "palettes/arrow" } },
-    { palette = { uid = "uid://1k4tnsa3m158g", path = "res://stages/dryfield/map/day/page_0.node", output = "palettes/marker_cross" } },
-    { palette = { uid = "uid://1k4tnsa3m158g", path = "res://stages/dryfield/map/day/page_0.node", output = "palettes/help" } },
+    { palette = { uid = "uid://6d28e9npfacp0", path = "res://stages/dryfield/map/day/page_0.node", output = "palettes/pattern" } },
+    { palette = { uid = "uid://6d28e9npfacp0", path = "res://stages/dryfield/map/day/page_0.node", output = "palettes/picture" } },
+    { palette = { uid = "uid://6d28e9npfacp0", path = "res://stages/dryfield/map/day/page_0.node", output = "palettes/cursor" } },
+    { palette = { uid = "uid://6d28e9npfacp0", path = "res://stages/dryfield/map/day/page_0.node", output = "palettes/telephone" } },
+    { palette = { uid = "uid://6d28e9npfacp0", path = "res://stages/dryfield/map/day/page_0.node", output = "palettes/box" } },
+    { palette = { uid = "uid://6d28e9npfacp0", path = "res://stages/dryfield/map/day/page_0.node", output = "palettes/marker_key" } },
+    { palette = { uid = "uid://6d28e9npfacp0", path = "res://stages/dryfield/map/day/page_0.node", output = "palettes/objective" } },
+    { palette = { uid = "uid://6d28e9npfacp0", path = "res://stages/dryfield/map/day/page_0.node", output = "palettes/arrow" } },
+    { palette = { uid = "uid://6d28e9npfacp0", path = "res://stages/dryfield/map/day/page_0.node", output = "palettes/marker_cross" } },
+    { palette = { uid = "uid://6d28e9npfacp0", path = "res://stages/dryfield/map/day/page_0.node", output = "palettes/help" } },
 ]
-upload = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" } }
+upload = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" } }
 
 [[mappic_s2_00.slots]]
 name = "image"
 type = "image"
 sector_len = 0x500
 pages = [
-    { image = { uid = "uid://1k4tnsa3m158g", path = "res://stages/dryfield/map/day/page_0.node" } },
+    { image = { uid = "uid://6d28e9npfacp0", path = "res://stages/dryfield/map/day/page_0.node" } },
 ]
 
 [[mappic_s2_00.slots]]
@@ -164,32 +164,32 @@ at = [{ stage = 0, file = 30200 }, { stage = 0, file = 30201 }]
 chunks = { image = "202a85f9d57b0c091f03471eea35fab33300d2dc", palette = "9a4e1a8d656ff07a89763fa02ad14ee4767015d0" }
 
 [mappic_s2_02]
-uid = "uid://1im982y3kv6pg"
+uid = "uid://67h22s0kjymxm"
 template = "file"
 
 [[mappic_s2_02.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://7we0pwfzp966", path = "res://stages/dryfield/map/day/page_2.node", output = "palettes/pattern" } },
-    { palette = { uid = "uid://7we0pwfzp966", path = "res://stages/dryfield/map/day/page_2.node", output = "palettes/picture" } },
-    { palette = { uid = "uid://7we0pwfzp966", path = "res://stages/dryfield/map/day/page_2.node", output = "palettes/cursor" } },
-    { palette = { uid = "uid://7we0pwfzp966", path = "res://stages/dryfield/map/day/page_2.node", output = "palettes/telephone" } },
-    { palette = { uid = "uid://7we0pwfzp966", path = "res://stages/dryfield/map/day/page_2.node", output = "palettes/box" } },
-    { palette = { uid = "uid://7we0pwfzp966", path = "res://stages/dryfield/map/day/page_2.node", output = "palettes/marker_key" } },
-    { palette = { uid = "uid://7we0pwfzp966", path = "res://stages/dryfield/map/day/page_2.node", output = "palettes/objective" } },
-    { palette = { uid = "uid://7we0pwfzp966", path = "res://stages/dryfield/map/day/page_2.node", output = "palettes/arrow" } },
-    { palette = { uid = "uid://7we0pwfzp966", path = "res://stages/dryfield/map/day/page_2.node", output = "palettes/marker_cross" } },
-    { palette = { uid = "uid://7we0pwfzp966", path = "res://stages/dryfield/map/day/page_2.node", output = "palettes/help" } },
+    { palette = { uid = "uid://0wvg3x6nf1pde", path = "res://stages/dryfield/map/day/page_2.node", output = "palettes/pattern" } },
+    { palette = { uid = "uid://0wvg3x6nf1pde", path = "res://stages/dryfield/map/day/page_2.node", output = "palettes/picture" } },
+    { palette = { uid = "uid://0wvg3x6nf1pde", path = "res://stages/dryfield/map/day/page_2.node", output = "palettes/cursor" } },
+    { palette = { uid = "uid://0wvg3x6nf1pde", path = "res://stages/dryfield/map/day/page_2.node", output = "palettes/telephone" } },
+    { palette = { uid = "uid://0wvg3x6nf1pde", path = "res://stages/dryfield/map/day/page_2.node", output = "palettes/box" } },
+    { palette = { uid = "uid://0wvg3x6nf1pde", path = "res://stages/dryfield/map/day/page_2.node", output = "palettes/marker_key" } },
+    { palette = { uid = "uid://0wvg3x6nf1pde", path = "res://stages/dryfield/map/day/page_2.node", output = "palettes/objective" } },
+    { palette = { uid = "uid://0wvg3x6nf1pde", path = "res://stages/dryfield/map/day/page_2.node", output = "palettes/arrow" } },
+    { palette = { uid = "uid://0wvg3x6nf1pde", path = "res://stages/dryfield/map/day/page_2.node", output = "palettes/marker_cross" } },
+    { palette = { uid = "uid://0wvg3x6nf1pde", path = "res://stages/dryfield/map/day/page_2.node", output = "palettes/help" } },
 ]
-upload = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" } }
+upload = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" } }
 
 [[mappic_s2_02.slots]]
 name = "image"
 type = "image"
 sector_len = 0x500
 pages = [
-    { image = { uid = "uid://7we0pwfzp966", path = "res://stages/dryfield/map/day/page_2.node" } },
+    { image = { uid = "uid://0wvg3x6nf1pde", path = "res://stages/dryfield/map/day/page_2.node" } },
 ]
 
 [[mappic_s2_02.slots]]
@@ -206,32 +206,32 @@ at = [{ stage = 0, file = 30202 }]
 chunks = { image = "907d6d08ec5f9cd7eabb1c1555779683a1fa236d", palette = "648d2807ca1e356ad6e32c24b8497aecc4740cda" }
 
 [mappic_s2_03]
-uid = "uid://154ft9wggs5pz"
+uid = "uid://4p7erk3yg76zq"
 template = "file"
 
 [[mappic_s2_03.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://195v473e0uisn", path = "res://stages/dryfield/map/day/page_3.node", output = "palettes/pattern" } },
-    { palette = { uid = "uid://195v473e0uisn", path = "res://stages/dryfield/map/day/page_3.node", output = "palettes/picture" } },
-    { palette = { uid = "uid://195v473e0uisn", path = "res://stages/dryfield/map/day/page_3.node", output = "palettes/cursor" } },
-    { palette = { uid = "uid://195v473e0uisn", path = "res://stages/dryfield/map/day/page_3.node", output = "palettes/telephone" } },
-    { palette = { uid = "uid://195v473e0uisn", path = "res://stages/dryfield/map/day/page_3.node", output = "palettes/box" } },
-    { palette = { uid = "uid://195v473e0uisn", path = "res://stages/dryfield/map/day/page_3.node", output = "palettes/marker_key" } },
-    { palette = { uid = "uid://195v473e0uisn", path = "res://stages/dryfield/map/day/page_3.node", output = "palettes/objective" } },
-    { palette = { uid = "uid://195v473e0uisn", path = "res://stages/dryfield/map/day/page_3.node", output = "palettes/arrow" } },
-    { palette = { uid = "uid://195v473e0uisn", path = "res://stages/dryfield/map/day/page_3.node", output = "palettes/marker_cross" } },
-    { palette = { uid = "uid://195v473e0uisn", path = "res://stages/dryfield/map/day/page_3.node", output = "palettes/help" } },
+    { palette = { uid = "uid://54zpgbvhcq8n7", path = "res://stages/dryfield/map/day/page_3.node", output = "palettes/pattern" } },
+    { palette = { uid = "uid://54zpgbvhcq8n7", path = "res://stages/dryfield/map/day/page_3.node", output = "palettes/picture" } },
+    { palette = { uid = "uid://54zpgbvhcq8n7", path = "res://stages/dryfield/map/day/page_3.node", output = "palettes/cursor" } },
+    { palette = { uid = "uid://54zpgbvhcq8n7", path = "res://stages/dryfield/map/day/page_3.node", output = "palettes/telephone" } },
+    { palette = { uid = "uid://54zpgbvhcq8n7", path = "res://stages/dryfield/map/day/page_3.node", output = "palettes/box" } },
+    { palette = { uid = "uid://54zpgbvhcq8n7", path = "res://stages/dryfield/map/day/page_3.node", output = "palettes/marker_key" } },
+    { palette = { uid = "uid://54zpgbvhcq8n7", path = "res://stages/dryfield/map/day/page_3.node", output = "palettes/objective" } },
+    { palette = { uid = "uid://54zpgbvhcq8n7", path = "res://stages/dryfield/map/day/page_3.node", output = "palettes/arrow" } },
+    { palette = { uid = "uid://54zpgbvhcq8n7", path = "res://stages/dryfield/map/day/page_3.node", output = "palettes/marker_cross" } },
+    { palette = { uid = "uid://54zpgbvhcq8n7", path = "res://stages/dryfield/map/day/page_3.node", output = "palettes/help" } },
 ]
-upload = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" } }
+upload = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" } }
 
 [[mappic_s2_03.slots]]
 name = "image"
 type = "image"
 sector_len = 0x500
 pages = [
-    { image = { uid = "uid://195v473e0uisn", path = "res://stages/dryfield/map/day/page_3.node" } },
+    { image = { uid = "uid://54zpgbvhcq8n7", path = "res://stages/dryfield/map/day/page_3.node" } },
 ]
 
 [[mappic_s2_03.slots]]
@@ -248,32 +248,32 @@ at = [{ stage = 0, file = 30203 }]
 chunks = { image = "f5a0b04f1f024568599cb796b0cf8d5307a86f4f", palette = "ac186a2fe8dff85b488a0c5ce91824745ce5e701" }
 
 [mappic_s3_00]
-uid = "uid://5fznfzrjn44f"
+uid = "uid://0kwe63a8nx8wz"
 template = "file"
 
 [[mappic_s3_00.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://19ec2rw03p6ph", path = "res://stages/dryfield/map/night/page_0.node", output = "palettes/pattern" } },
-    { palette = { uid = "uid://19ec2rw03p6ph", path = "res://stages/dryfield/map/night/page_0.node", output = "palettes/picture" } },
-    { palette = { uid = "uid://19ec2rw03p6ph", path = "res://stages/dryfield/map/night/page_0.node", output = "palettes/cursor" } },
-    { palette = { uid = "uid://19ec2rw03p6ph", path = "res://stages/dryfield/map/night/page_0.node", output = "palettes/telephone" } },
-    { palette = { uid = "uid://19ec2rw03p6ph", path = "res://stages/dryfield/map/night/page_0.node", output = "palettes/box" } },
-    { palette = { uid = "uid://19ec2rw03p6ph", path = "res://stages/dryfield/map/night/page_0.node", output = "palettes/marker_key" } },
-    { palette = { uid = "uid://19ec2rw03p6ph", path = "res://stages/dryfield/map/night/page_0.node", output = "palettes/objective" } },
-    { palette = { uid = "uid://19ec2rw03p6ph", path = "res://stages/dryfield/map/night/page_0.node", output = "palettes/arrow" } },
-    { palette = { uid = "uid://19ec2rw03p6ph", path = "res://stages/dryfield/map/night/page_0.node", output = "palettes/marker_cross" } },
-    { palette = { uid = "uid://19ec2rw03p6ph", path = "res://stages/dryfield/map/night/page_0.node", output = "palettes/help" } },
+    { palette = { uid = "uid://55v6s13z0749n", path = "res://stages/dryfield/map/night/page_0.node", output = "palettes/pattern" } },
+    { palette = { uid = "uid://55v6s13z0749n", path = "res://stages/dryfield/map/night/page_0.node", output = "palettes/picture" } },
+    { palette = { uid = "uid://55v6s13z0749n", path = "res://stages/dryfield/map/night/page_0.node", output = "palettes/cursor" } },
+    { palette = { uid = "uid://55v6s13z0749n", path = "res://stages/dryfield/map/night/page_0.node", output = "palettes/telephone" } },
+    { palette = { uid = "uid://55v6s13z0749n", path = "res://stages/dryfield/map/night/page_0.node", output = "palettes/box" } },
+    { palette = { uid = "uid://55v6s13z0749n", path = "res://stages/dryfield/map/night/page_0.node", output = "palettes/marker_key" } },
+    { palette = { uid = "uid://55v6s13z0749n", path = "res://stages/dryfield/map/night/page_0.node", output = "palettes/objective" } },
+    { palette = { uid = "uid://55v6s13z0749n", path = "res://stages/dryfield/map/night/page_0.node", output = "palettes/arrow" } },
+    { palette = { uid = "uid://55v6s13z0749n", path = "res://stages/dryfield/map/night/page_0.node", output = "palettes/marker_cross" } },
+    { palette = { uid = "uid://55v6s13z0749n", path = "res://stages/dryfield/map/night/page_0.node", output = "palettes/help" } },
 ]
-upload = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" } }
+upload = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" } }
 
 [[mappic_s3_00.slots]]
 name = "image"
 type = "image"
 sector_len = 0x500
 pages = [
-    { image = { uid = "uid://19ec2rw03p6ph", path = "res://stages/dryfield/map/night/page_0.node" } },
+    { image = { uid = "uid://55v6s13z0749n", path = "res://stages/dryfield/map/night/page_0.node" } },
 ]
 
 [[mappic_s3_00.slots]]
@@ -290,32 +290,32 @@ at = [{ stage = 0, file = 30300 }, { stage = 0, file = 30301 }]
 chunks = { image = "202a85f9d57b0c091f03471eea35fab33300d2dc", palette = "9a4e1a8d656ff07a89763fa02ad14ee4767015d0" }
 
 [mappic_s3_02]
-uid = "uid://8qnaemzmivvq"
+uid = "uid://0zxr9s2snx4z6"
 template = "file"
 
 [[mappic_s3_02.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ebj0aj7qso8a", path = "res://stages/dryfield/map/night/page_2.node", output = "palettes/pattern" } },
-    { palette = { uid = "uid://1ebj0aj7qso8a", path = "res://stages/dryfield/map/night/page_2.node", output = "palettes/picture" } },
-    { palette = { uid = "uid://1ebj0aj7qso8a", path = "res://stages/dryfield/map/night/page_2.node", output = "palettes/cursor" } },
-    { palette = { uid = "uid://1ebj0aj7qso8a", path = "res://stages/dryfield/map/night/page_2.node", output = "palettes/telephone" } },
-    { palette = { uid = "uid://1ebj0aj7qso8a", path = "res://stages/dryfield/map/night/page_2.node", output = "palettes/box" } },
-    { palette = { uid = "uid://1ebj0aj7qso8a", path = "res://stages/dryfield/map/night/page_2.node", output = "palettes/marker_key" } },
-    { palette = { uid = "uid://1ebj0aj7qso8a", path = "res://stages/dryfield/map/night/page_2.node", output = "palettes/objective" } },
-    { palette = { uid = "uid://1ebj0aj7qso8a", path = "res://stages/dryfield/map/night/page_2.node", output = "palettes/arrow" } },
-    { palette = { uid = "uid://1ebj0aj7qso8a", path = "res://stages/dryfield/map/night/page_2.node", output = "palettes/marker_cross" } },
-    { palette = { uid = "uid://1ebj0aj7qso8a", path = "res://stages/dryfield/map/night/page_2.node", output = "palettes/help" } },
+    { palette = { uid = "uid://5qtkknxzt3vxa", path = "res://stages/dryfield/map/night/page_2.node", output = "palettes/pattern" } },
+    { palette = { uid = "uid://5qtkknxzt3vxa", path = "res://stages/dryfield/map/night/page_2.node", output = "palettes/picture" } },
+    { palette = { uid = "uid://5qtkknxzt3vxa", path = "res://stages/dryfield/map/night/page_2.node", output = "palettes/cursor" } },
+    { palette = { uid = "uid://5qtkknxzt3vxa", path = "res://stages/dryfield/map/night/page_2.node", output = "palettes/telephone" } },
+    { palette = { uid = "uid://5qtkknxzt3vxa", path = "res://stages/dryfield/map/night/page_2.node", output = "palettes/box" } },
+    { palette = { uid = "uid://5qtkknxzt3vxa", path = "res://stages/dryfield/map/night/page_2.node", output = "palettes/marker_key" } },
+    { palette = { uid = "uid://5qtkknxzt3vxa", path = "res://stages/dryfield/map/night/page_2.node", output = "palettes/objective" } },
+    { palette = { uid = "uid://5qtkknxzt3vxa", path = "res://stages/dryfield/map/night/page_2.node", output = "palettes/arrow" } },
+    { palette = { uid = "uid://5qtkknxzt3vxa", path = "res://stages/dryfield/map/night/page_2.node", output = "palettes/marker_cross" } },
+    { palette = { uid = "uid://5qtkknxzt3vxa", path = "res://stages/dryfield/map/night/page_2.node", output = "palettes/help" } },
 ]
-upload = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" } }
+upload = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" } }
 
 [[mappic_s3_02.slots]]
 name = "image"
 type = "image"
 sector_len = 0x500
 pages = [
-    { image = { uid = "uid://1ebj0aj7qso8a", path = "res://stages/dryfield/map/night/page_2.node" } },
+    { image = { uid = "uid://5qtkknxzt3vxa", path = "res://stages/dryfield/map/night/page_2.node" } },
 ]
 
 [[mappic_s3_02.slots]]
@@ -332,32 +332,32 @@ at = [{ stage = 0, file = 30302 }]
 chunks = { image = "907d6d08ec5f9cd7eabb1c1555779683a1fa236d", palette = "648d2807ca1e356ad6e32c24b8497aecc4740cda" }
 
 [mappic_s3_03]
-uid = "uid://d6ioit378r66"
+uid = "uid://1g4x97ke0xqme"
 template = "file"
 
 [[mappic_s3_03.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1txeduii9ai77", path = "res://stages/dryfield/map/night/page_3.node", output = "palettes/pattern" } },
-    { palette = { uid = "uid://1txeduii9ai77", path = "res://stages/dryfield/map/night/page_3.node", output = "palettes/picture" } },
-    { palette = { uid = "uid://1txeduii9ai77", path = "res://stages/dryfield/map/night/page_3.node", output = "palettes/cursor" } },
-    { palette = { uid = "uid://1txeduii9ai77", path = "res://stages/dryfield/map/night/page_3.node", output = "palettes/telephone" } },
-    { palette = { uid = "uid://1txeduii9ai77", path = "res://stages/dryfield/map/night/page_3.node", output = "palettes/box" } },
-    { palette = { uid = "uid://1txeduii9ai77", path = "res://stages/dryfield/map/night/page_3.node", output = "palettes/marker_key" } },
-    { palette = { uid = "uid://1txeduii9ai77", path = "res://stages/dryfield/map/night/page_3.node", output = "palettes/objective" } },
-    { palette = { uid = "uid://1txeduii9ai77", path = "res://stages/dryfield/map/night/page_3.node", output = "palettes/arrow" } },
-    { palette = { uid = "uid://1txeduii9ai77", path = "res://stages/dryfield/map/night/page_3.node", output = "palettes/marker_cross" } },
-    { palette = { uid = "uid://1txeduii9ai77", path = "res://stages/dryfield/map/night/page_3.node", output = "palettes/help" } },
+    { palette = { uid = "uid://7gv62wzkdtjx3", path = "res://stages/dryfield/map/night/page_3.node", output = "palettes/pattern" } },
+    { palette = { uid = "uid://7gv62wzkdtjx3", path = "res://stages/dryfield/map/night/page_3.node", output = "palettes/picture" } },
+    { palette = { uid = "uid://7gv62wzkdtjx3", path = "res://stages/dryfield/map/night/page_3.node", output = "palettes/cursor" } },
+    { palette = { uid = "uid://7gv62wzkdtjx3", path = "res://stages/dryfield/map/night/page_3.node", output = "palettes/telephone" } },
+    { palette = { uid = "uid://7gv62wzkdtjx3", path = "res://stages/dryfield/map/night/page_3.node", output = "palettes/box" } },
+    { palette = { uid = "uid://7gv62wzkdtjx3", path = "res://stages/dryfield/map/night/page_3.node", output = "palettes/marker_key" } },
+    { palette = { uid = "uid://7gv62wzkdtjx3", path = "res://stages/dryfield/map/night/page_3.node", output = "palettes/objective" } },
+    { palette = { uid = "uid://7gv62wzkdtjx3", path = "res://stages/dryfield/map/night/page_3.node", output = "palettes/arrow" } },
+    { palette = { uid = "uid://7gv62wzkdtjx3", path = "res://stages/dryfield/map/night/page_3.node", output = "palettes/marker_cross" } },
+    { palette = { uid = "uid://7gv62wzkdtjx3", path = "res://stages/dryfield/map/night/page_3.node", output = "palettes/help" } },
 ]
-upload = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" } }
+upload = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" } }
 
 [[mappic_s3_03.slots]]
 name = "image"
 type = "image"
 sector_len = 0x500
 pages = [
-    { image = { uid = "uid://1txeduii9ai77", path = "res://stages/dryfield/map/night/page_3.node" } },
+    { image = { uid = "uid://7gv62wzkdtjx3", path = "res://stages/dryfield/map/night/page_3.node" } },
 ]
 
 [[mappic_s3_03.slots]]
@@ -374,32 +374,32 @@ at = [{ stage = 0, file = 30303 }]
 chunks = { image = "f5a0b04f1f024568599cb796b0cf8d5307a86f4f", palette = "ac186a2fe8dff85b488a0c5ce91824745ce5e701" }
 
 [mappic_s4_00]
-uid = "uid://w17mlbvgjv9q"
+uid = "uid://3n0v5hr8qa08e"
 template = "file"
 
 [[mappic_s4_00.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1uni7g97jnvun", path = "res://stages/mine_shelter/map/page_0.node", output = "palettes/pattern" } },
-    { palette = { uid = "uid://1uni7g97jnvun", path = "res://stages/mine_shelter/map/page_0.node", output = "palettes/picture" } },
-    { palette = { uid = "uid://1uni7g97jnvun", path = "res://stages/mine_shelter/map/page_0.node", output = "palettes/cursor" } },
-    { palette = { uid = "uid://1uni7g97jnvun", path = "res://stages/mine_shelter/map/page_0.node", output = "palettes/telephone" } },
-    { palette = { uid = "uid://1uni7g97jnvun", path = "res://stages/mine_shelter/map/page_0.node", output = "palettes/box" } },
-    { palette = { uid = "uid://1uni7g97jnvun", path = "res://stages/mine_shelter/map/page_0.node", output = "palettes/marker_key" } },
-    { palette = { uid = "uid://1uni7g97jnvun", path = "res://stages/mine_shelter/map/page_0.node", output = "palettes/objective" } },
-    { palette = { uid = "uid://1uni7g97jnvun", path = "res://stages/mine_shelter/map/page_0.node", output = "palettes/arrow" } },
-    { palette = { uid = "uid://1uni7g97jnvun", path = "res://stages/mine_shelter/map/page_0.node", output = "palettes/marker_cross" } },
-    { palette = { uid = "uid://1uni7g97jnvun", path = "res://stages/mine_shelter/map/page_0.node", output = "palettes/help" } },
+    { palette = { uid = "uid://7kfywmjagszzz", path = "res://stages/mine_shelter/map/page_0.node", output = "palettes/pattern" } },
+    { palette = { uid = "uid://7kfywmjagszzz", path = "res://stages/mine_shelter/map/page_0.node", output = "palettes/picture" } },
+    { palette = { uid = "uid://7kfywmjagszzz", path = "res://stages/mine_shelter/map/page_0.node", output = "palettes/cursor" } },
+    { palette = { uid = "uid://7kfywmjagszzz", path = "res://stages/mine_shelter/map/page_0.node", output = "palettes/telephone" } },
+    { palette = { uid = "uid://7kfywmjagszzz", path = "res://stages/mine_shelter/map/page_0.node", output = "palettes/box" } },
+    { palette = { uid = "uid://7kfywmjagszzz", path = "res://stages/mine_shelter/map/page_0.node", output = "palettes/marker_key" } },
+    { palette = { uid = "uid://7kfywmjagszzz", path = "res://stages/mine_shelter/map/page_0.node", output = "palettes/objective" } },
+    { palette = { uid = "uid://7kfywmjagszzz", path = "res://stages/mine_shelter/map/page_0.node", output = "palettes/arrow" } },
+    { palette = { uid = "uid://7kfywmjagszzz", path = "res://stages/mine_shelter/map/page_0.node", output = "palettes/marker_cross" } },
+    { palette = { uid = "uid://7kfywmjagszzz", path = "res://stages/mine_shelter/map/page_0.node", output = "palettes/help" } },
 ]
-upload = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" } }
+upload = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" } }
 
 [[mappic_s4_00.slots]]
 name = "image"
 type = "image"
 sector_len = 0x500
 pages = [
-    { image = { uid = "uid://1uni7g97jnvun", path = "res://stages/mine_shelter/map/page_0.node" } },
+    { image = { uid = "uid://7kfywmjagszzz", path = "res://stages/mine_shelter/map/page_0.node" } },
 ]
 
 [[mappic_s4_00.slots]]
@@ -416,32 +416,32 @@ at = [{ stage = 0, file = 30400 }, { stage = 0, file = 30401 }]
 chunks = { image = "b4e5f926d1e27bcbdaf91b85fc8c4ef96620afcc", palette = "07ab5b1eb26101ab81d85d0a37f7133abf39f8c1" }
 
 [mappic_s4_02]
-uid = "uid://1xbw2lt7lbct5"
+uid = "uid://7x8yp0bp2xnms"
 template = "file"
 
 [[mappic_s4_02.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1lsobi7c9yjlm", path = "res://stages/mine_shelter/map/page_2.node", output = "palettes/pattern" } },
-    { palette = { uid = "uid://1lsobi7c9yjlm", path = "res://stages/mine_shelter/map/page_2.node", output = "palettes/picture" } },
-    { palette = { uid = "uid://1lsobi7c9yjlm", path = "res://stages/mine_shelter/map/page_2.node", output = "palettes/cursor" } },
-    { palette = { uid = "uid://1lsobi7c9yjlm", path = "res://stages/mine_shelter/map/page_2.node", output = "palettes/telephone" } },
-    { palette = { uid = "uid://1lsobi7c9yjlm", path = "res://stages/mine_shelter/map/page_2.node", output = "palettes/box" } },
-    { palette = { uid = "uid://1lsobi7c9yjlm", path = "res://stages/mine_shelter/map/page_2.node", output = "palettes/marker_key" } },
-    { palette = { uid = "uid://1lsobi7c9yjlm", path = "res://stages/mine_shelter/map/page_2.node", output = "palettes/objective" } },
-    { palette = { uid = "uid://1lsobi7c9yjlm", path = "res://stages/mine_shelter/map/page_2.node", output = "palettes/arrow" } },
-    { palette = { uid = "uid://1lsobi7c9yjlm", path = "res://stages/mine_shelter/map/page_2.node", output = "palettes/marker_cross" } },
-    { palette = { uid = "uid://1lsobi7c9yjlm", path = "res://stages/mine_shelter/map/page_2.node", output = "palettes/help" } },
+    { palette = { uid = "uid://6k4kwbe0m7r5t", path = "res://stages/mine_shelter/map/page_2.node", output = "palettes/pattern" } },
+    { palette = { uid = "uid://6k4kwbe0m7r5t", path = "res://stages/mine_shelter/map/page_2.node", output = "palettes/picture" } },
+    { palette = { uid = "uid://6k4kwbe0m7r5t", path = "res://stages/mine_shelter/map/page_2.node", output = "palettes/cursor" } },
+    { palette = { uid = "uid://6k4kwbe0m7r5t", path = "res://stages/mine_shelter/map/page_2.node", output = "palettes/telephone" } },
+    { palette = { uid = "uid://6k4kwbe0m7r5t", path = "res://stages/mine_shelter/map/page_2.node", output = "palettes/box" } },
+    { palette = { uid = "uid://6k4kwbe0m7r5t", path = "res://stages/mine_shelter/map/page_2.node", output = "palettes/marker_key" } },
+    { palette = { uid = "uid://6k4kwbe0m7r5t", path = "res://stages/mine_shelter/map/page_2.node", output = "palettes/objective" } },
+    { palette = { uid = "uid://6k4kwbe0m7r5t", path = "res://stages/mine_shelter/map/page_2.node", output = "palettes/arrow" } },
+    { palette = { uid = "uid://6k4kwbe0m7r5t", path = "res://stages/mine_shelter/map/page_2.node", output = "palettes/marker_cross" } },
+    { palette = { uid = "uid://6k4kwbe0m7r5t", path = "res://stages/mine_shelter/map/page_2.node", output = "palettes/help" } },
 ]
-upload = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" } }
+upload = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" } }
 
 [[mappic_s4_02.slots]]
 name = "image"
 type = "image"
 sector_len = 0x500
 pages = [
-    { image = { uid = "uid://1lsobi7c9yjlm", path = "res://stages/mine_shelter/map/page_2.node" } },
+    { image = { uid = "uid://6k4kwbe0m7r5t", path = "res://stages/mine_shelter/map/page_2.node" } },
 ]
 
 [[mappic_s4_02.slots]]
@@ -458,32 +458,32 @@ at = [{ stage = 0, file = 30402 }]
 chunks = { image = "632ddaf5ad5e76c91061224f3ec08012232544fd", palette = "7d02b06f459a6c31f99994a07ce7da00c5535050" }
 
 [mappic_s4_03]
-uid = "uid://1i4xxvkygl5ma"
+uid = "uid://65rtz5wdcxsxj"
 template = "file"
 
 [[mappic_s4_03.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://2d2tse6xs0tc", path = "res://stages/mine_shelter/map/page_3.node", output = "palettes/pattern" } },
-    { palette = { uid = "uid://2d2tse6xs0tc", path = "res://stages/mine_shelter/map/page_3.node", output = "palettes/picture" } },
-    { palette = { uid = "uid://2d2tse6xs0tc", path = "res://stages/mine_shelter/map/page_3.node", output = "palettes/cursor" } },
-    { palette = { uid = "uid://2d2tse6xs0tc", path = "res://stages/mine_shelter/map/page_3.node", output = "palettes/telephone" } },
-    { palette = { uid = "uid://2d2tse6xs0tc", path = "res://stages/mine_shelter/map/page_3.node", output = "palettes/box" } },
-    { palette = { uid = "uid://2d2tse6xs0tc", path = "res://stages/mine_shelter/map/page_3.node", output = "palettes/marker_key" } },
-    { palette = { uid = "uid://2d2tse6xs0tc", path = "res://stages/mine_shelter/map/page_3.node", output = "palettes/objective" } },
-    { palette = { uid = "uid://2d2tse6xs0tc", path = "res://stages/mine_shelter/map/page_3.node", output = "palettes/arrow" } },
-    { palette = { uid = "uid://2d2tse6xs0tc", path = "res://stages/mine_shelter/map/page_3.node", output = "palettes/marker_cross" } },
-    { palette = { uid = "uid://2d2tse6xs0tc", path = "res://stages/mine_shelter/map/page_3.node", output = "palettes/help" } },
+    { palette = { uid = "uid://08m8vznrbgv10", path = "res://stages/mine_shelter/map/page_3.node", output = "palettes/pattern" } },
+    { palette = { uid = "uid://08m8vznrbgv10", path = "res://stages/mine_shelter/map/page_3.node", output = "palettes/picture" } },
+    { palette = { uid = "uid://08m8vznrbgv10", path = "res://stages/mine_shelter/map/page_3.node", output = "palettes/cursor" } },
+    { palette = { uid = "uid://08m8vznrbgv10", path = "res://stages/mine_shelter/map/page_3.node", output = "palettes/telephone" } },
+    { palette = { uid = "uid://08m8vznrbgv10", path = "res://stages/mine_shelter/map/page_3.node", output = "palettes/box" } },
+    { palette = { uid = "uid://08m8vznrbgv10", path = "res://stages/mine_shelter/map/page_3.node", output = "palettes/marker_key" } },
+    { palette = { uid = "uid://08m8vznrbgv10", path = "res://stages/mine_shelter/map/page_3.node", output = "palettes/objective" } },
+    { palette = { uid = "uid://08m8vznrbgv10", path = "res://stages/mine_shelter/map/page_3.node", output = "palettes/arrow" } },
+    { palette = { uid = "uid://08m8vznrbgv10", path = "res://stages/mine_shelter/map/page_3.node", output = "palettes/marker_cross" } },
+    { palette = { uid = "uid://08m8vznrbgv10", path = "res://stages/mine_shelter/map/page_3.node", output = "palettes/help" } },
 ]
-upload = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" } }
+upload = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" } }
 
 [[mappic_s4_03.slots]]
 name = "image"
 type = "image"
 sector_len = 0x500
 pages = [
-    { image = { uid = "uid://2d2tse6xs0tc", path = "res://stages/mine_shelter/map/page_3.node" } },
+    { image = { uid = "uid://08m8vznrbgv10", path = "res://stages/mine_shelter/map/page_3.node" } },
 ]
 
 [[mappic_s4_03.slots]]
@@ -500,32 +500,32 @@ at = [{ stage = 0, file = 30403 }]
 chunks = { image = "edc5d5c84f8b941558de28397a444090ad22796b", palette = "1f4f1c55e28ba52d03e1438d82ae135d0437d202" }
 
 [mappic_s4_04]
-uid = "uid://672b37ca0lt2"
+uid = "uid://0pmbhe1t1f636"
 template = "file"
 
 [[mappic_s4_04.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://hbouyepd8w09", path = "res://stages/mine_shelter/map/page_4.node", output = "palettes/pattern" } },
-    { palette = { uid = "uid://hbouyepd8w09", path = "res://stages/mine_shelter/map/page_4.node", output = "palettes/picture" } },
-    { palette = { uid = "uid://hbouyepd8w09", path = "res://stages/mine_shelter/map/page_4.node", output = "palettes/cursor" } },
-    { palette = { uid = "uid://hbouyepd8w09", path = "res://stages/mine_shelter/map/page_4.node", output = "palettes/telephone" } },
-    { palette = { uid = "uid://hbouyepd8w09", path = "res://stages/mine_shelter/map/page_4.node", output = "palettes/box" } },
-    { palette = { uid = "uid://hbouyepd8w09", path = "res://stages/mine_shelter/map/page_4.node", output = "palettes/marker_key" } },
-    { palette = { uid = "uid://hbouyepd8w09", path = "res://stages/mine_shelter/map/page_4.node", output = "palettes/objective" } },
-    { palette = { uid = "uid://hbouyepd8w09", path = "res://stages/mine_shelter/map/page_4.node", output = "palettes/arrow" } },
-    { palette = { uid = "uid://hbouyepd8w09", path = "res://stages/mine_shelter/map/page_4.node", output = "palettes/marker_cross" } },
-    { palette = { uid = "uid://hbouyepd8w09", path = "res://stages/mine_shelter/map/page_4.node", output = "palettes/help" } },
+    { palette = { uid = "uid://1z9ab6kg55s89", path = "res://stages/mine_shelter/map/page_4.node", output = "palettes/pattern" } },
+    { palette = { uid = "uid://1z9ab6kg55s89", path = "res://stages/mine_shelter/map/page_4.node", output = "palettes/picture" } },
+    { palette = { uid = "uid://1z9ab6kg55s89", path = "res://stages/mine_shelter/map/page_4.node", output = "palettes/cursor" } },
+    { palette = { uid = "uid://1z9ab6kg55s89", path = "res://stages/mine_shelter/map/page_4.node", output = "palettes/telephone" } },
+    { palette = { uid = "uid://1z9ab6kg55s89", path = "res://stages/mine_shelter/map/page_4.node", output = "palettes/box" } },
+    { palette = { uid = "uid://1z9ab6kg55s89", path = "res://stages/mine_shelter/map/page_4.node", output = "palettes/marker_key" } },
+    { palette = { uid = "uid://1z9ab6kg55s89", path = "res://stages/mine_shelter/map/page_4.node", output = "palettes/objective" } },
+    { palette = { uid = "uid://1z9ab6kg55s89", path = "res://stages/mine_shelter/map/page_4.node", output = "palettes/arrow" } },
+    { palette = { uid = "uid://1z9ab6kg55s89", path = "res://stages/mine_shelter/map/page_4.node", output = "palettes/marker_cross" } },
+    { palette = { uid = "uid://1z9ab6kg55s89", path = "res://stages/mine_shelter/map/page_4.node", output = "palettes/help" } },
 ]
-upload = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" } }
+upload = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" } }
 
 [[mappic_s4_04.slots]]
 name = "image"
 type = "image"
 sector_len = 0x500
 pages = [
-    { image = { uid = "uid://hbouyepd8w09", path = "res://stages/mine_shelter/map/page_4.node" } },
+    { image = { uid = "uid://1z9ab6kg55s89", path = "res://stages/mine_shelter/map/page_4.node" } },
 ]
 
 [[mappic_s4_04.slots]]
@@ -542,32 +542,32 @@ at = [{ stage = 0, file = 30404 }]
 chunks = { image = "b86967625acfdf6d8cc2230998210e52035487a4", palette = "ba4bd4b7300e92967779802f7f9c46c968cab0ec" }
 
 [mappic_s4_05]
-uid = "uid://19hav1m75sbd1"
+uid = "uid://564v0kakaytc5"
 template = "file"
 
 [[mappic_s4_05.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://12rc3q8gi9k4y", path = "res://stages/mine_shelter/map/page_5.node", output = "palettes/pattern" } },
-    { palette = { uid = "uid://12rc3q8gi9k4y", path = "res://stages/mine_shelter/map/page_5.node", output = "palettes/picture" } },
-    { palette = { uid = "uid://12rc3q8gi9k4y", path = "res://stages/mine_shelter/map/page_5.node", output = "palettes/cursor" } },
-    { palette = { uid = "uid://12rc3q8gi9k4y", path = "res://stages/mine_shelter/map/page_5.node", output = "palettes/telephone" } },
-    { palette = { uid = "uid://12rc3q8gi9k4y", path = "res://stages/mine_shelter/map/page_5.node", output = "palettes/box" } },
-    { palette = { uid = "uid://12rc3q8gi9k4y", path = "res://stages/mine_shelter/map/page_5.node", output = "palettes/marker_key" } },
-    { palette = { uid = "uid://12rc3q8gi9k4y", path = "res://stages/mine_shelter/map/page_5.node", output = "palettes/objective" } },
-    { palette = { uid = "uid://12rc3q8gi9k4y", path = "res://stages/mine_shelter/map/page_5.node", output = "palettes/arrow" } },
-    { palette = { uid = "uid://12rc3q8gi9k4y", path = "res://stages/mine_shelter/map/page_5.node", output = "palettes/marker_cross" } },
-    { palette = { uid = "uid://12rc3q8gi9k4y", path = "res://stages/mine_shelter/map/page_5.node", output = "palettes/help" } },
+    { palette = { uid = "uid://4dk3b3zgtrr1j", path = "res://stages/mine_shelter/map/page_5.node", output = "palettes/pattern" } },
+    { palette = { uid = "uid://4dk3b3zgtrr1j", path = "res://stages/mine_shelter/map/page_5.node", output = "palettes/picture" } },
+    { palette = { uid = "uid://4dk3b3zgtrr1j", path = "res://stages/mine_shelter/map/page_5.node", output = "palettes/cursor" } },
+    { palette = { uid = "uid://4dk3b3zgtrr1j", path = "res://stages/mine_shelter/map/page_5.node", output = "palettes/telephone" } },
+    { palette = { uid = "uid://4dk3b3zgtrr1j", path = "res://stages/mine_shelter/map/page_5.node", output = "palettes/box" } },
+    { palette = { uid = "uid://4dk3b3zgtrr1j", path = "res://stages/mine_shelter/map/page_5.node", output = "palettes/marker_key" } },
+    { palette = { uid = "uid://4dk3b3zgtrr1j", path = "res://stages/mine_shelter/map/page_5.node", output = "palettes/objective" } },
+    { palette = { uid = "uid://4dk3b3zgtrr1j", path = "res://stages/mine_shelter/map/page_5.node", output = "palettes/arrow" } },
+    { palette = { uid = "uid://4dk3b3zgtrr1j", path = "res://stages/mine_shelter/map/page_5.node", output = "palettes/marker_cross" } },
+    { palette = { uid = "uid://4dk3b3zgtrr1j", path = "res://stages/mine_shelter/map/page_5.node", output = "palettes/help" } },
 ]
-upload = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" } }
+upload = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" } }
 
 [[mappic_s4_05.slots]]
 name = "image"
 type = "image"
 sector_len = 0x500
 pages = [
-    { image = { uid = "uid://12rc3q8gi9k4y", path = "res://stages/mine_shelter/map/page_5.node" } },
+    { image = { uid = "uid://4dk3b3zgtrr1j", path = "res://stages/mine_shelter/map/page_5.node" } },
 ]
 
 [[mappic_s4_05.slots]]
@@ -584,32 +584,32 @@ at = [{ stage = 0, file = 30405 }]
 chunks = { image = "cc2a01ddd5b32e810e03f657703f80a64f38c596", palette = "1ba8ac0083b3e5f4c4fd5b50dd61d79ae61074de" }
 
 [mappic_s4_06]
-uid = "uid://1xxjmf0zvu8nx"
+uid = "uid://7zf8vphdyrcjx"
 template = "file"
 
 [[mappic_s4_06.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1rffdcz8c2662", path = "res://stages/mine_shelter/map/page_6.node", output = "palettes/pattern" } },
-    { palette = { uid = "uid://1rffdcz8c2662", path = "res://stages/mine_shelter/map/page_6.node", output = "palettes/picture" } },
-    { palette = { uid = "uid://1rffdcz8c2662", path = "res://stages/mine_shelter/map/page_6.node", output = "palettes/cursor" } },
-    { palette = { uid = "uid://1rffdcz8c2662", path = "res://stages/mine_shelter/map/page_6.node", output = "palettes/telephone" } },
-    { palette = { uid = "uid://1rffdcz8c2662", path = "res://stages/mine_shelter/map/page_6.node", output = "palettes/box" } },
-    { palette = { uid = "uid://1rffdcz8c2662", path = "res://stages/mine_shelter/map/page_6.node", output = "palettes/marker_key" } },
-    { palette = { uid = "uid://1rffdcz8c2662", path = "res://stages/mine_shelter/map/page_6.node", output = "palettes/objective" } },
-    { palette = { uid = "uid://1rffdcz8c2662", path = "res://stages/mine_shelter/map/page_6.node", output = "palettes/arrow" } },
-    { palette = { uid = "uid://1rffdcz8c2662", path = "res://stages/mine_shelter/map/page_6.node", output = "palettes/marker_cross" } },
-    { palette = { uid = "uid://1rffdcz8c2662", path = "res://stages/mine_shelter/map/page_6.node", output = "palettes/help" } },
+    { palette = { uid = "uid://77q0mxcnatsxt", path = "res://stages/mine_shelter/map/page_6.node", output = "palettes/pattern" } },
+    { palette = { uid = "uid://77q0mxcnatsxt", path = "res://stages/mine_shelter/map/page_6.node", output = "palettes/picture" } },
+    { palette = { uid = "uid://77q0mxcnatsxt", path = "res://stages/mine_shelter/map/page_6.node", output = "palettes/cursor" } },
+    { palette = { uid = "uid://77q0mxcnatsxt", path = "res://stages/mine_shelter/map/page_6.node", output = "palettes/telephone" } },
+    { palette = { uid = "uid://77q0mxcnatsxt", path = "res://stages/mine_shelter/map/page_6.node", output = "palettes/box" } },
+    { palette = { uid = "uid://77q0mxcnatsxt", path = "res://stages/mine_shelter/map/page_6.node", output = "palettes/marker_key" } },
+    { palette = { uid = "uid://77q0mxcnatsxt", path = "res://stages/mine_shelter/map/page_6.node", output = "palettes/objective" } },
+    { palette = { uid = "uid://77q0mxcnatsxt", path = "res://stages/mine_shelter/map/page_6.node", output = "palettes/arrow" } },
+    { palette = { uid = "uid://77q0mxcnatsxt", path = "res://stages/mine_shelter/map/page_6.node", output = "palettes/marker_cross" } },
+    { palette = { uid = "uid://77q0mxcnatsxt", path = "res://stages/mine_shelter/map/page_6.node", output = "palettes/help" } },
 ]
-upload = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" } }
+upload = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" } }
 
 [[mappic_s4_06.slots]]
 name = "image"
 type = "image"
 sector_len = 0x500
 pages = [
-    { image = { uid = "uid://1rffdcz8c2662", path = "res://stages/mine_shelter/map/page_6.node" } },
+    { image = { uid = "uid://77q0mxcnatsxt", path = "res://stages/mine_shelter/map/page_6.node" } },
 ]
 
 [[mappic_s4_06.slots]]
@@ -626,32 +626,32 @@ at = [{ stage = 0, file = 30406 }]
 chunks = { image = "f2bc5ab9145117956b2213df76097ab2b2aa379e", palette = "538f6f861d50fcbaf04eb3cdf0e2737d686c5fe1" }
 
 [mappic_s4_07]
-uid = "uid://1mgcgnllc6fgj"
+uid = "uid://6nhfka12cq8y3"
 template = "file"
 
 [[mappic_s4_07.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://9g2tlt3m09zu", path = "res://stages/mine_shelter/map/page_7.node", output = "palettes/pattern" } },
-    { palette = { uid = "uid://9g2tlt3m09zu", path = "res://stages/mine_shelter/map/page_7.node", output = "palettes/picture" } },
-    { palette = { uid = "uid://9g2tlt3m09zu", path = "res://stages/mine_shelter/map/page_7.node", output = "palettes/cursor" } },
-    { palette = { uid = "uid://9g2tlt3m09zu", path = "res://stages/mine_shelter/map/page_7.node", output = "palettes/telephone" } },
-    { palette = { uid = "uid://9g2tlt3m09zu", path = "res://stages/mine_shelter/map/page_7.node", output = "palettes/box" } },
-    { palette = { uid = "uid://9g2tlt3m09zu", path = "res://stages/mine_shelter/map/page_7.node", output = "palettes/marker_key" } },
-    { palette = { uid = "uid://9g2tlt3m09zu", path = "res://stages/mine_shelter/map/page_7.node", output = "palettes/objective" } },
-    { palette = { uid = "uid://9g2tlt3m09zu", path = "res://stages/mine_shelter/map/page_7.node", output = "palettes/arrow" } },
-    { palette = { uid = "uid://9g2tlt3m09zu", path = "res://stages/mine_shelter/map/page_7.node", output = "palettes/marker_cross" } },
-    { palette = { uid = "uid://9g2tlt3m09zu", path = "res://stages/mine_shelter/map/page_7.node", output = "palettes/help" } },
+    { palette = { uid = "uid://12gazzjewj14t", path = "res://stages/mine_shelter/map/page_7.node", output = "palettes/pattern" } },
+    { palette = { uid = "uid://12gazzjewj14t", path = "res://stages/mine_shelter/map/page_7.node", output = "palettes/picture" } },
+    { palette = { uid = "uid://12gazzjewj14t", path = "res://stages/mine_shelter/map/page_7.node", output = "palettes/cursor" } },
+    { palette = { uid = "uid://12gazzjewj14t", path = "res://stages/mine_shelter/map/page_7.node", output = "palettes/telephone" } },
+    { palette = { uid = "uid://12gazzjewj14t", path = "res://stages/mine_shelter/map/page_7.node", output = "palettes/box" } },
+    { palette = { uid = "uid://12gazzjewj14t", path = "res://stages/mine_shelter/map/page_7.node", output = "palettes/marker_key" } },
+    { palette = { uid = "uid://12gazzjewj14t", path = "res://stages/mine_shelter/map/page_7.node", output = "palettes/objective" } },
+    { palette = { uid = "uid://12gazzjewj14t", path = "res://stages/mine_shelter/map/page_7.node", output = "palettes/arrow" } },
+    { palette = { uid = "uid://12gazzjewj14t", path = "res://stages/mine_shelter/map/page_7.node", output = "palettes/marker_cross" } },
+    { palette = { uid = "uid://12gazzjewj14t", path = "res://stages/mine_shelter/map/page_7.node", output = "palettes/help" } },
 ]
-upload = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" } }
+upload = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" } }
 
 [[mappic_s4_07.slots]]
 name = "image"
 type = "image"
 sector_len = 0x500
 pages = [
-    { image = { uid = "uid://9g2tlt3m09zu", path = "res://stages/mine_shelter/map/page_7.node" } },
+    { image = { uid = "uid://12gazzjewj14t", path = "res://stages/mine_shelter/map/page_7.node" } },
 ]
 
 [[mappic_s4_07.slots]]
@@ -668,32 +668,32 @@ at = [{ stage = 0, file = 30407 }]
 chunks = { image = "c8350fc67d41d33a9dc244e0ea1e928106c93fdf", palette = "5c1a102b56daf817c7d9ce7dccc46f7cbc4cbed9" }
 
 [mappic_s5_00]
-uid = "uid://9ydiesnijbtx"
+uid = "uid://14br9xxks6455"
 template = "file"
 
 [[mappic_s5_00.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://19oh4emvb4oa4", path = "res://stages/shelter_neo_ark/map/page_0.node", output = "palettes/pattern" } },
-    { palette = { uid = "uid://19oh4emvb4oa4", path = "res://stages/shelter_neo_ark/map/page_0.node", output = "palettes/picture" } },
-    { palette = { uid = "uid://19oh4emvb4oa4", path = "res://stages/shelter_neo_ark/map/page_0.node", output = "palettes/cursor" } },
-    { palette = { uid = "uid://19oh4emvb4oa4", path = "res://stages/shelter_neo_ark/map/page_0.node", output = "palettes/telephone" } },
-    { palette = { uid = "uid://19oh4emvb4oa4", path = "res://stages/shelter_neo_ark/map/page_0.node", output = "palettes/box" } },
-    { palette = { uid = "uid://19oh4emvb4oa4", path = "res://stages/shelter_neo_ark/map/page_0.node", output = "palettes/marker_key" } },
-    { palette = { uid = "uid://19oh4emvb4oa4", path = "res://stages/shelter_neo_ark/map/page_0.node", output = "palettes/objective" } },
-    { palette = { uid = "uid://19oh4emvb4oa4", path = "res://stages/shelter_neo_ark/map/page_0.node", output = "palettes/arrow" } },
-    { palette = { uid = "uid://19oh4emvb4oa4", path = "res://stages/shelter_neo_ark/map/page_0.node", output = "palettes/marker_cross" } },
-    { palette = { uid = "uid://19oh4emvb4oa4", path = "res://stages/shelter_neo_ark/map/page_0.node", output = "palettes/help" } },
+    { palette = { uid = "uid://56w4fm5q93yqc", path = "res://stages/shelter_neo_ark/map/page_0.node", output = "palettes/pattern" } },
+    { palette = { uid = "uid://56w4fm5q93yqc", path = "res://stages/shelter_neo_ark/map/page_0.node", output = "palettes/picture" } },
+    { palette = { uid = "uid://56w4fm5q93yqc", path = "res://stages/shelter_neo_ark/map/page_0.node", output = "palettes/cursor" } },
+    { palette = { uid = "uid://56w4fm5q93yqc", path = "res://stages/shelter_neo_ark/map/page_0.node", output = "palettes/telephone" } },
+    { palette = { uid = "uid://56w4fm5q93yqc", path = "res://stages/shelter_neo_ark/map/page_0.node", output = "palettes/box" } },
+    { palette = { uid = "uid://56w4fm5q93yqc", path = "res://stages/shelter_neo_ark/map/page_0.node", output = "palettes/marker_key" } },
+    { palette = { uid = "uid://56w4fm5q93yqc", path = "res://stages/shelter_neo_ark/map/page_0.node", output = "palettes/objective" } },
+    { palette = { uid = "uid://56w4fm5q93yqc", path = "res://stages/shelter_neo_ark/map/page_0.node", output = "palettes/arrow" } },
+    { palette = { uid = "uid://56w4fm5q93yqc", path = "res://stages/shelter_neo_ark/map/page_0.node", output = "palettes/marker_cross" } },
+    { palette = { uid = "uid://56w4fm5q93yqc", path = "res://stages/shelter_neo_ark/map/page_0.node", output = "palettes/help" } },
 ]
-upload = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" } }
+upload = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" } }
 
 [[mappic_s5_00.slots]]
 name = "image"
 type = "image"
 sector_len = 0x500
 pages = [
-    { image = { uid = "uid://19oh4emvb4oa4", path = "res://stages/shelter_neo_ark/map/page_0.node" } },
+    { image = { uid = "uid://56w4fm5q93yqc", path = "res://stages/shelter_neo_ark/map/page_0.node" } },
 ]
 
 [[mappic_s5_00.slots]]
@@ -710,32 +710,32 @@ at = [{ stage = 0, file = 30500 }, { stage = 0, file = 30501 }]
 chunks = { image = "4c68808eebf2aac28305787bb346600bb1e466ec", palette = "ffc02d19900f9193c48565af16da036f05b30950" }
 
 [mappic_s5_02]
-uid = "uid://iqn0m91jf9tm"
+uid = "uid://24ern2xqbk1kt"
 template = "file"
 
 [[mappic_s5_02.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://jf2qnlio6z3e", path = "res://stages/shelter_neo_ark/map/page_2.node", output = "palettes/pattern" } },
-    { palette = { uid = "uid://jf2qnlio6z3e", path = "res://stages/shelter_neo_ark/map/page_2.node", output = "palettes/picture" } },
-    { palette = { uid = "uid://jf2qnlio6z3e", path = "res://stages/shelter_neo_ark/map/page_2.node", output = "palettes/cursor" } },
-    { palette = { uid = "uid://jf2qnlio6z3e", path = "res://stages/shelter_neo_ark/map/page_2.node", output = "palettes/telephone" } },
-    { palette = { uid = "uid://jf2qnlio6z3e", path = "res://stages/shelter_neo_ark/map/page_2.node", output = "palettes/box" } },
-    { palette = { uid = "uid://jf2qnlio6z3e", path = "res://stages/shelter_neo_ark/map/page_2.node", output = "palettes/marker_key" } },
-    { palette = { uid = "uid://jf2qnlio6z3e", path = "res://stages/shelter_neo_ark/map/page_2.node", output = "palettes/objective" } },
-    { palette = { uid = "uid://jf2qnlio6z3e", path = "res://stages/shelter_neo_ark/map/page_2.node", output = "palettes/arrow" } },
-    { palette = { uid = "uid://jf2qnlio6z3e", path = "res://stages/shelter_neo_ark/map/page_2.node", output = "palettes/marker_cross" } },
-    { palette = { uid = "uid://jf2qnlio6z3e", path = "res://stages/shelter_neo_ark/map/page_2.node", output = "palettes/help" } },
+    { palette = { uid = "uid://26y3zjn1r39sa", path = "res://stages/shelter_neo_ark/map/page_2.node", output = "palettes/pattern" } },
+    { palette = { uid = "uid://26y3zjn1r39sa", path = "res://stages/shelter_neo_ark/map/page_2.node", output = "palettes/picture" } },
+    { palette = { uid = "uid://26y3zjn1r39sa", path = "res://stages/shelter_neo_ark/map/page_2.node", output = "palettes/cursor" } },
+    { palette = { uid = "uid://26y3zjn1r39sa", path = "res://stages/shelter_neo_ark/map/page_2.node", output = "palettes/telephone" } },
+    { palette = { uid = "uid://26y3zjn1r39sa", path = "res://stages/shelter_neo_ark/map/page_2.node", output = "palettes/box" } },
+    { palette = { uid = "uid://26y3zjn1r39sa", path = "res://stages/shelter_neo_ark/map/page_2.node", output = "palettes/marker_key" } },
+    { palette = { uid = "uid://26y3zjn1r39sa", path = "res://stages/shelter_neo_ark/map/page_2.node", output = "palettes/objective" } },
+    { palette = { uid = "uid://26y3zjn1r39sa", path = "res://stages/shelter_neo_ark/map/page_2.node", output = "palettes/arrow" } },
+    { palette = { uid = "uid://26y3zjn1r39sa", path = "res://stages/shelter_neo_ark/map/page_2.node", output = "palettes/marker_cross" } },
+    { palette = { uid = "uid://26y3zjn1r39sa", path = "res://stages/shelter_neo_ark/map/page_2.node", output = "palettes/help" } },
 ]
-upload = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" } }
+upload = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" } }
 
 [[mappic_s5_02.slots]]
 name = "image"
 type = "image"
 sector_len = 0x500
 pages = [
-    { image = { uid = "uid://jf2qnlio6z3e", path = "res://stages/shelter_neo_ark/map/page_2.node" } },
+    { image = { uid = "uid://26y3zjn1r39sa", path = "res://stages/shelter_neo_ark/map/page_2.node" } },
 ]
 
 [[mappic_s5_02.slots]]
@@ -752,32 +752,32 @@ at = [{ stage = 0, file = 30502 }]
 chunks = { image = "15c776c9fc1351aba6a9329b3be5c5e3ab26b97b", palette = "f140cec4e1855dfae36eeb03632123145a6444aa" }
 
 [mappic_s5_03]
-uid = "uid://rv1ykrr98dli"
+uid = "uid://35s7njqm3b6yp"
 template = "file"
 
 [[mappic_s5_03.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://rr8vphjkxpa1", path = "res://stages/shelter_neo_ark/map/page_3.node", output = "palettes/pattern" } },
-    { palette = { uid = "uid://rr8vphjkxpa1", path = "res://stages/shelter_neo_ark/map/page_3.node", output = "palettes/picture" } },
-    { palette = { uid = "uid://rr8vphjkxpa1", path = "res://stages/shelter_neo_ark/map/page_3.node", output = "palettes/cursor" } },
-    { palette = { uid = "uid://rr8vphjkxpa1", path = "res://stages/shelter_neo_ark/map/page_3.node", output = "palettes/telephone" } },
-    { palette = { uid = "uid://rr8vphjkxpa1", path = "res://stages/shelter_neo_ark/map/page_3.node", output = "palettes/box" } },
-    { palette = { uid = "uid://rr8vphjkxpa1", path = "res://stages/shelter_neo_ark/map/page_3.node", output = "palettes/marker_key" } },
-    { palette = { uid = "uid://rr8vphjkxpa1", path = "res://stages/shelter_neo_ark/map/page_3.node", output = "palettes/objective" } },
-    { palette = { uid = "uid://rr8vphjkxpa1", path = "res://stages/shelter_neo_ark/map/page_3.node", output = "palettes/arrow" } },
-    { palette = { uid = "uid://rr8vphjkxpa1", path = "res://stages/shelter_neo_ark/map/page_3.node", output = "palettes/marker_cross" } },
-    { palette = { uid = "uid://rr8vphjkxpa1", path = "res://stages/shelter_neo_ark/map/page_3.node", output = "palettes/help" } },
+    { palette = { uid = "uid://35cvzrsqpc3hs", path = "res://stages/shelter_neo_ark/map/page_3.node", output = "palettes/pattern" } },
+    { palette = { uid = "uid://35cvzrsqpc3hs", path = "res://stages/shelter_neo_ark/map/page_3.node", output = "palettes/picture" } },
+    { palette = { uid = "uid://35cvzrsqpc3hs", path = "res://stages/shelter_neo_ark/map/page_3.node", output = "palettes/cursor" } },
+    { palette = { uid = "uid://35cvzrsqpc3hs", path = "res://stages/shelter_neo_ark/map/page_3.node", output = "palettes/telephone" } },
+    { palette = { uid = "uid://35cvzrsqpc3hs", path = "res://stages/shelter_neo_ark/map/page_3.node", output = "palettes/box" } },
+    { palette = { uid = "uid://35cvzrsqpc3hs", path = "res://stages/shelter_neo_ark/map/page_3.node", output = "palettes/marker_key" } },
+    { palette = { uid = "uid://35cvzrsqpc3hs", path = "res://stages/shelter_neo_ark/map/page_3.node", output = "palettes/objective" } },
+    { palette = { uid = "uid://35cvzrsqpc3hs", path = "res://stages/shelter_neo_ark/map/page_3.node", output = "palettes/arrow" } },
+    { palette = { uid = "uid://35cvzrsqpc3hs", path = "res://stages/shelter_neo_ark/map/page_3.node", output = "palettes/marker_cross" } },
+    { palette = { uid = "uid://35cvzrsqpc3hs", path = "res://stages/shelter_neo_ark/map/page_3.node", output = "palettes/help" } },
 ]
-upload = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" } }
+upload = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" } }
 
 [[mappic_s5_03.slots]]
 name = "image"
 type = "image"
 sector_len = 0x500
 pages = [
-    { image = { uid = "uid://rr8vphjkxpa1", path = "res://stages/shelter_neo_ark/map/page_3.node" } },
+    { image = { uid = "uid://35cvzrsqpc3hs", path = "res://stages/shelter_neo_ark/map/page_3.node" } },
 ]
 
 [[mappic_s5_03.slots]]
@@ -794,32 +794,32 @@ at = [{ stage = 0, file = 30503 }]
 chunks = { image = "05699b6d136d25d380aab91f8046f14600537405", palette = "287b43b03bc13b7363167228621e433201336c26" }
 
 [mappic_s5_04]
-uid = "uid://u58s3w3ug3zo"
+uid = "uid://3e44akr7pa0hm"
 template = "file"
 
 [[mappic_s5_04.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://51emsigkf6xl", path = "res://stages/shelter_neo_ark/map/page_4.node", output = "palettes/pattern" } },
-    { palette = { uid = "uid://51emsigkf6xl", path = "res://stages/shelter_neo_ark/map/page_4.node", output = "palettes/picture" } },
-    { palette = { uid = "uid://51emsigkf6xl", path = "res://stages/shelter_neo_ark/map/page_4.node", output = "palettes/cursor" } },
-    { palette = { uid = "uid://51emsigkf6xl", path = "res://stages/shelter_neo_ark/map/page_4.node", output = "palettes/telephone" } },
-    { palette = { uid = "uid://51emsigkf6xl", path = "res://stages/shelter_neo_ark/map/page_4.node", output = "palettes/box" } },
-    { palette = { uid = "uid://51emsigkf6xl", path = "res://stages/shelter_neo_ark/map/page_4.node", output = "palettes/marker_key" } },
-    { palette = { uid = "uid://51emsigkf6xl", path = "res://stages/shelter_neo_ark/map/page_4.node", output = "palettes/objective" } },
-    { palette = { uid = "uid://51emsigkf6xl", path = "res://stages/shelter_neo_ark/map/page_4.node", output = "palettes/arrow" } },
-    { palette = { uid = "uid://51emsigkf6xl", path = "res://stages/shelter_neo_ark/map/page_4.node", output = "palettes/marker_cross" } },
-    { palette = { uid = "uid://51emsigkf6xl", path = "res://stages/shelter_neo_ark/map/page_4.node", output = "palettes/help" } },
+    { palette = { uid = "uid://0jd2q39dn3h6s", path = "res://stages/shelter_neo_ark/map/page_4.node", output = "palettes/pattern" } },
+    { palette = { uid = "uid://0jd2q39dn3h6s", path = "res://stages/shelter_neo_ark/map/page_4.node", output = "palettes/picture" } },
+    { palette = { uid = "uid://0jd2q39dn3h6s", path = "res://stages/shelter_neo_ark/map/page_4.node", output = "palettes/cursor" } },
+    { palette = { uid = "uid://0jd2q39dn3h6s", path = "res://stages/shelter_neo_ark/map/page_4.node", output = "palettes/telephone" } },
+    { palette = { uid = "uid://0jd2q39dn3h6s", path = "res://stages/shelter_neo_ark/map/page_4.node", output = "palettes/box" } },
+    { palette = { uid = "uid://0jd2q39dn3h6s", path = "res://stages/shelter_neo_ark/map/page_4.node", output = "palettes/marker_key" } },
+    { palette = { uid = "uid://0jd2q39dn3h6s", path = "res://stages/shelter_neo_ark/map/page_4.node", output = "palettes/objective" } },
+    { palette = { uid = "uid://0jd2q39dn3h6s", path = "res://stages/shelter_neo_ark/map/page_4.node", output = "palettes/arrow" } },
+    { palette = { uid = "uid://0jd2q39dn3h6s", path = "res://stages/shelter_neo_ark/map/page_4.node", output = "palettes/marker_cross" } },
+    { palette = { uid = "uid://0jd2q39dn3h6s", path = "res://stages/shelter_neo_ark/map/page_4.node", output = "palettes/help" } },
 ]
-upload = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" } }
+upload = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" } }
 
 [[mappic_s5_04.slots]]
 name = "image"
 type = "image"
 sector_len = 0x500
 pages = [
-    { image = { uid = "uid://51emsigkf6xl", path = "res://stages/shelter_neo_ark/map/page_4.node" } },
+    { image = { uid = "uid://0jd2q39dn3h6s", path = "res://stages/shelter_neo_ark/map/page_4.node" } },
 ]
 
 [[mappic_s5_04.slots]]

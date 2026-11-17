@@ -1,12 +1,12 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [preview]
-uid = "uid://1b1948i62oxwu"
+uid = "uid://5bth5tfb5vyxe"
 template = "texture"
-page = { slot = { uid = "uid://1lrk6kmecvss", path = "res://engine/vram/preview_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://05vjnbgymsmfw", path = "res://engine/vram/preview_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [128, 97]
-palettes.default = { slot = { uid = "uid://1r4i1k0syt8ik", path = "res://engine/vram/preview_palette.node" }, at = [0, 0] }
+palettes.default = { slot = { uid = "uid://76kh9x5srr8jw", path = "res://engine/vram/preview_palette.node" }, at = [0, 0] }
 
 [preview.import]
 importer = "pe2.images@ora"
@@ -23,12 +23,12 @@ sha1 = "94eeff32908d9093c19e725c0f2e34c8a4566404"
 palettes = { default = "22f2c83df42d4fbb74e2b031d5772d7e69c83fe8" }
 
 [texture]
-uid = "uid://1k0ztf5figx6m"
+uid = "uid://6cnthy6hz62fy"
 template = "texture"
-page = { slot = { uid = "uid://w22e86j5tdow", path = "res://engine/vram/actor_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://3n3kzg78736wg", path = "res://engine/vram/actor_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [128, 128]
-palettes.default = { slot = { uid = "uid://m7hcmgasvw3o", path = "res://engine/vram/actor_palettes.node" }, at = [0, 0] }
+palettes.default = { slot = { uid = "uid://2h45jrvrnje24", path = "res://engine/vram/actor_palettes.node" }, at = [0, 0] }
 
 [texture.import]
 importer = "pe2.images@ora"

@@ -1,13 +1,13 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [texture_2]
-uid = "uid://1salza082n7bs"
+uid = "uid://7aw92a9v3wspr"
 template = "texture"
-page = { slot = { uid = "uid://w22e86j5tdow", path = "res://engine/vram/actor_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://3n3kzg78736wg", path = "res://engine/vram/actor_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [256, 256]
-palettes.default = { slot = { uid = "uid://m7hcmgasvw3o", path = "res://engine/vram/actor_palettes.node" }, at = [0, 0] }
-palettes.default_2 = { slot = { uid = "uid://m7hcmgasvw3o", path = "res://engine/vram/actor_palettes.node" }, at = [0, 1] }
+palettes.default = { slot = { uid = "uid://2h45jrvrnje24", path = "res://engine/vram/actor_palettes.node" }, at = [0, 0] }
+palettes.default_2 = { slot = { uid = "uid://2h45jrvrnje24", path = "res://engine/vram/actor_palettes.node" }, at = [0, 1] }
 cells.page_0 = { rect = [0, 0, 128, 256], palette = "default" }
 cells.page_1 = { rect = [128, 0, 128, 256], palette = "default_2" }
 
@@ -26,13 +26,13 @@ sha1 = "a282da9b05e80b85aa4ec04d823ea465f9c33b1d"
 palettes = { default = "a7ec287d23630776a9a5964c94fde595aacc140c", default_2 = "2eb6ac1fbb95ac7a95450b26e2a4472759d0a865" }
 
 [texture_4]
-uid = "uid://10ebzmerax310"
+uid = "uid://44z29rh4450wm"
 template = "texture"
-page = { slot = { uid = "uid://w22e86j5tdow", path = "res://engine/vram/actor_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://3n3kzg78736wg", path = "res://engine/vram/actor_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [256, 256]
-palettes.default = { slot = { uid = "uid://m7hcmgasvw3o", path = "res://engine/vram/actor_palettes.node" }, at = [0, 0] }
-palettes.default_2 = { slot = { uid = "uid://m7hcmgasvw3o", path = "res://engine/vram/actor_palettes.node" }, at = [0, 1] }
+palettes.default = { slot = { uid = "uid://2h45jrvrnje24", path = "res://engine/vram/actor_palettes.node" }, at = [0, 0] }
+palettes.default_2 = { slot = { uid = "uid://2h45jrvrnje24", path = "res://engine/vram/actor_palettes.node" }, at = [0, 1] }
 cells.page_0 = { rect = [0, 0, 128, 256], palette = "default" }
 cells.page_1 = { rect = [128, 0, 128, 256], palette = "default_2" }
 
@@ -51,13 +51,13 @@ sha1 = "937b08eb67946b01a50e4dd0577ff3d0167d2aee"
 palettes = { default = "925c86205dee86524839bab54783d6e6aa5ca312", default_2 = "5db4ac85e654744088efda9d2e8f79a2a3a1ccf6" }
 
 [texture_b_1]
-uid = "uid://1e5miujp9vl9j"
+uid = "uid://5q7e8vh1wnpk7"
 template = "texture"
-page = { slot = { uid = "uid://w22e86j5tdow", path = "res://engine/vram/actor_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://3n3kzg78736wg", path = "res://engine/vram/actor_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [256, 256]
-palettes.default = { slot = { uid = "uid://m7hcmgasvw3o", path = "res://engine/vram/actor_palettes.node" }, at = [0, 0] }
-palettes.row_1 = { slot = { uid = "uid://m7hcmgasvw3o", path = "res://engine/vram/actor_palettes.node" }, at = [0, 1] }
+palettes.default = { slot = { uid = "uid://2h45jrvrnje24", path = "res://engine/vram/actor_palettes.node" }, at = [0, 0] }
+palettes.row_1 = { slot = { uid = "uid://2h45jrvrnje24", path = "res://engine/vram/actor_palettes.node" }, at = [0, 1] }
 cells.page_0 = { rect = [0, 0, 128, 256], palette = "default" }
 cells.page_1 = { rect = [128, 0, 128, 256], palette = "default" }
 variants.row_1 = { palettes = { page_1 = "row_1" } }

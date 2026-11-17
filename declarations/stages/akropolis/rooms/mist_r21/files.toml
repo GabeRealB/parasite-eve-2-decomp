@@ -1,14 +1,14 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [base]
-uid = "uid://1bof8vopbxrnt"
+uid = "uid://5e5rwvdm86ea9"
 template = "file"
 
 [[base.slots]]
 name = "dialogue_0_atlas"
 type = "image"
 pages = [
-    { image = { uid = "uid://1wg6a2o7dzzii", path = "res://stages/akropolis/rooms/mist_r21/dialogue_0_atlas.node" } },
+    { image = { uid = "uid://7t1ywmg1tjhwa", path = "res://stages/akropolis/rooms/mist_r21/dialogue_0_atlas.node" } },
 ]
 
 [[base.slots]]
@@ -18,7 +18,7 @@ type = "package"
 [[base.slots]]
 name = "bundle"
 type = "bundle"
-bundle = { uid = "uid://1lfkj0o8q6gj0", path = "res://stages/akropolis/rooms/mist_r21/files/bundle.node" }
+bundle = { uid = "uid://6ht21tbk314sc", path = "res://stages/akropolis/rooms/mist_r21/files/bundle.node" }
 
 [base.from.USA]
 at = [{ stage = 1, folder = 2101, file = 0 }]
@@ -29,10 +29,10 @@ at = [{ stage = 1, folder = 2101, file = 0 }]
 chunks = { dialogue_0_atlas = "ea5c88b21e2aff916b0f955295687e5c2270110c" }
 
 [view1]
-uid = "uid://rdyehav8dk68"
+uid = "uid://341pvhprtytv0"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://1so2afymr9ioq", path = "res://stages/akropolis/rooms/mist_r21/views/view1_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://7c7z16ccbseet", path = "res://stages/akropolis/rooms/mist_r21/views/view1_background.node" } },
 ]
 
 [view1.from.USA]
@@ -42,10 +42,10 @@ at = [{ stage = 1, folder = 2101, file = 1 }]
 at = [{ stage = 1, folder = 2101, file = 1 }]
 
 [view2]
-uid = "uid://1lfefy37v18gb"
+uid = "uid://6hsgfqee0x30b"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://18rheyd49rjt0", path = "res://stages/akropolis/rooms/mist_r21/views/view2_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://53h0573t3y9g4", path = "res://stages/akropolis/rooms/mist_r21/views/view2_background.node" } },
 ]
 
 [view2.from.USA]
@@ -55,10 +55,10 @@ at = [{ stage = 1, folder = 2101, file = 2 }]
 at = [{ stage = 1, folder = 2101, file = 2 }]
 
 [bundle]
-uid = "uid://1lfkj0o8q6gj0"
+uid = "uid://6ht21tbk314sc"
 template = "bundle"
 resources = [
-    { index = 2, type = "dialogue", dialogue = { uid = "uid://ilelvpfnv90j", path = "res://stages/akropolis/rooms/mist_r21/dialogue_0.node" } },
+    { index = 2, type = "dialogue", dialogue = { uid = "uid://23xrt1j8258k3", path = "res://stages/akropolis/rooms/mist_r21/dialogue_0.node" } },
 ]
 
 [bundle.from.USA]

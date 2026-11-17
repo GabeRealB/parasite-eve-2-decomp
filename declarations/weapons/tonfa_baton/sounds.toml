@@ -2,25 +2,25 @@
 # under the first bank binding it (tools/config/editor/sounds.py).
 
 [bank]
-uid = "uid://4u3d28ei78ap"
+uid = "uid://0hnas9939avy1"
 template = "sound_bank"
 instruments = [
-    { uid = "uid://15m0eef7fayrq", path = "res://weapons/tonfa_baton/sounds/instrument_0.node" },
-    { uid = "uid://1gxyyynivbccl", path = "res://weapons/tonfa_baton/sounds/instrument_1.node" },
-    { uid = "uid://1oc0zlpoxiwt8", path = "res://weapons/tonfa_baton/sounds/instrument_2.node" },
-    { uid = "uid://120etetyw1dit", path = "res://weapons/tonfa_baton/sounds/instrument_3.node" },
+    { uid = "uid://4r0gqgz94mac6", path = "res://weapons/tonfa_baton/sounds/instrument_0.node" },
+    { uid = "uid://61d9m9gnjp2j5", path = "res://weapons/tonfa_baton/sounds/instrument_1.node" },
+    { uid = "uid://6wd8myyzp2sww", path = "res://weapons/tonfa_baton/sounds/instrument_2.node" },
+    { uid = "uid://4avnftew60cnn", path = "res://weapons/tonfa_baton/sounds/instrument_3.node" },
 ]
 scripts = [
-    { uid = "uid://ikfo3cxmqhhb", path = "res://weapons/tonfa_baton/sounds/script_0.node" },
-    { uid = "uid://9eats6fb3nsy", path = "res://weapons/tonfa_baton/sounds/script_1.node" },
-    { uid = "uid://4fkp9lwa6v0c", path = "res://weapons/tonfa_baton/sounds/script_2.node" },
-    { uid = "uid://wt4551foljo", path = "res://weapons/tonfa_baton/sounds/script_3.node" },
+    { uid = "uid://23tkytsnvjn7z", path = "res://weapons/tonfa_baton/sounds/script_0.node" },
+    { uid = "uid://12aj8vy7dn0j2", path = "res://weapons/tonfa_baton/sounds/script_1.node" },
+    { uid = "uid://0g6640enyyf3w", path = "res://weapons/tonfa_baton/sounds/script_2.node" },
+    { uid = "uid://03ah9gre5e9gm", path = "res://weapons/tonfa_baton/sounds/script_3.node" },
 ]
 samples = [
-    { uid = "uid://dson6rbcwm59", path = "res://weapons/tonfa_baton/sounds/sample_0.node" },
-    { uid = "uid://fk70eab16c4u", path = "res://weapons/tonfa_baton/sounds/sample_1.node" },
-    { uid = "uid://1299a7rmutmn3", path = "res://weapons/tonfa_baton/sounds/sample_2.node" },
-    { uid = "uid://13hxf8n1v7724", path = "res://weapons/tonfa_baton/sounds/sample_3.node" },
+    { uid = "uid://1jcwknes8600x", path = "res://weapons/tonfa_baton/sounds/sample_0.node" },
+    { uid = "uid://1rv47bng5tkze", path = "res://weapons/tonfa_baton/sounds/sample_1.node" },
+    { uid = "uid://4brcr1bzqgzez", path = "res://weapons/tonfa_baton/sounds/sample_2.node" },
+    { uid = "uid://4g9en25n1kckw", path = "res://weapons/tonfa_baton/sounds/sample_3.node" },
 ]
 
 [bank.from.USA]
@@ -28,63 +28,63 @@ at = [{ stage = 0, file = 10319, slot = "sounds" }]
 sha1 = "819dfbeed617480acda84a500f2d1af402e638f7"
 
 [script_0]
-uid = "uid://ikfo3cxmqhhb"
+uid = "uid://23tkytsnvjn7z"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1gxyyynivbccl", path = "res://weapons/tonfa_baton/sounds/instrument_1.node" },
+    { uid = "uid://61d9m9gnjp2j5", path = "res://weapons/tonfa_baton/sounds/instrument_1.node" },
 ]
 
 [script_1]
-uid = "uid://9eats6fb3nsy"
+uid = "uid://12aj8vy7dn0j2"
 template = "sound_script"
 instruments = [
-    { uid = "uid://15m0eef7fayrq", path = "res://weapons/tonfa_baton/sounds/instrument_0.node" },
+    { uid = "uid://4r0gqgz94mac6", path = "res://weapons/tonfa_baton/sounds/instrument_0.node" },
 ]
 
 [script_2]
-uid = "uid://4fkp9lwa6v0c"
+uid = "uid://0g6640enyyf3w"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1oc0zlpoxiwt8", path = "res://weapons/tonfa_baton/sounds/instrument_2.node" },
+    { uid = "uid://6wd8myyzp2sww", path = "res://weapons/tonfa_baton/sounds/instrument_2.node" },
 ]
 
 [script_3]
-uid = "uid://wt4551foljo"
+uid = "uid://03ah9gre5e9gm"
 template = "sound_script"
 instruments = [
-    { uid = "uid://120etetyw1dit", path = "res://weapons/tonfa_baton/sounds/instrument_3.node" },
+    { uid = "uid://4avnftew60cnn", path = "res://weapons/tonfa_baton/sounds/instrument_3.node" },
 ]
 
 [instrument_0]
-uid = "uid://15m0eef7fayrq"
+uid = "uid://4r0gqgz94mac6"
 template = "instrument"
 samples = [
-    { uid = "uid://dson6rbcwm59", path = "res://weapons/tonfa_baton/sounds/sample_0.node" },
+    { uid = "uid://1jcwknes8600x", path = "res://weapons/tonfa_baton/sounds/sample_0.node" },
 ]
 
 [instrument_1]
-uid = "uid://1gxyyynivbccl"
+uid = "uid://61d9m9gnjp2j5"
 template = "instrument"
 samples = [
-    { uid = "uid://fk70eab16c4u", path = "res://weapons/tonfa_baton/sounds/sample_1.node" },
+    { uid = "uid://1rv47bng5tkze", path = "res://weapons/tonfa_baton/sounds/sample_1.node" },
 ]
 
 [instrument_2]
-uid = "uid://1oc0zlpoxiwt8"
+uid = "uid://6wd8myyzp2sww"
 template = "instrument"
 samples = [
-    { uid = "uid://1299a7rmutmn3", path = "res://weapons/tonfa_baton/sounds/sample_2.node" },
+    { uid = "uid://4brcr1bzqgzez", path = "res://weapons/tonfa_baton/sounds/sample_2.node" },
 ]
 
 [instrument_3]
-uid = "uid://120etetyw1dit"
+uid = "uid://4avnftew60cnn"
 template = "instrument"
 samples = [
-    { uid = "uid://13hxf8n1v7724", path = "res://weapons/tonfa_baton/sounds/sample_3.node" },
+    { uid = "uid://4g9en25n1kckw", path = "res://weapons/tonfa_baton/sounds/sample_3.node" },
 ]
 
 [sample_0]
-uid = "uid://dson6rbcwm59"
+uid = "uid://1jcwknes8600x"
 template = "sound"
 rate = 11025
 mode = "high"
@@ -97,7 +97,7 @@ source = "sound.wav"
 sha1 = "2f230483a122a0ffc01a06d085665887c025c0c0"
 
 [sample_1]
-uid = "uid://fk70eab16c4u"
+uid = "uid://1rv47bng5tkze"
 template = "sound"
 rate = 22050
 mode = "high"
@@ -110,7 +110,7 @@ source = "sound.wav"
 sha1 = "2ff30303896f84e8ee04ab3be0e9ff13a334a077"
 
 [sample_2]
-uid = "uid://1299a7rmutmn3"
+uid = "uid://4brcr1bzqgzez"
 template = "sound"
 rate = 44100
 
@@ -122,7 +122,7 @@ source = "sound.wav"
 sha1 = "fb47e8fdd8b8dc5ff012facf18a0aa295daea32e"
 
 [sample_3]
-uid = "uid://13hxf8n1v7724"
+uid = "uid://4g9en25n1kckw"
 template = "sound"
 rate = 44100
 

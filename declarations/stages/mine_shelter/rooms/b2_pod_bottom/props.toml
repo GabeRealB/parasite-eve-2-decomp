@@ -1,12 +1,12 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [smoke]
-uid = "uid://sx0eusibn3z"
+uid = "uid://02xwwcrsaxtxz"
 template = "texture"
-page = { slot = { uid = "uid://17nhe5wbc0j3b", path = "res://engine/vram/effect_sheet.node" }, at = [192, 0] }
+page = { slot = { uid = "uid://4zf3gxjjk8e57", path = "res://engine/vram/effect_sheet.node" }, at = [192, 0] }
 mode = "indexed_4bpp"
 size = [496, 256]
-palettes.effect_row_10_16 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [256, 10] }
+palettes.effect_row_10_16 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [256, 10] }
 
 [smoke.import]
 importer = "pe2.images@ora"
@@ -23,15 +23,15 @@ sha1 = "85159da246f8966e735357ad653dc0e0df5a1cc4"
 palettes = { effect_row_10_16 = "3f22cf813f7e8c5618ddfefe7951fcb9a260420d" }
 
 [creature]
-uid = "uid://1eqlz9ijjzhzc"
+uid = "uid://5sbjx02wv1h68"
 template = "texture"
-page = { slot = { uid = "uid://1ndxe29dxqbxv", path = "res://engine/vram/shared_sheets.node" }, at = [64, 0] }
+page = { slot = { uid = "uid://6ryh5vq2q1rzk", path = "res://engine/vram/shared_sheets.node" }, at = [64, 0] }
 mode = "indexed_8bpp"
 size = [128, 128]
-palettes.shared_row_0 = { slot = { uid = "uid://wpn0tw2abf5i", path = "res://engine/vram/shared_palettes.node" }, at = [0, 0] }
-palettes.shared_row_1 = { slot = { uid = "uid://wpn0tw2abf5i", path = "res://engine/vram/shared_palettes.node" }, at = [0, 1] }
-palettes.effect_row_9 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 9] }
-palettes.effect_row_10 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 10] }
+palettes.shared_row_0 = { slot = { uid = "uid://3qg5hrnr1hwvp", path = "res://engine/vram/shared_palettes.node" }, at = [0, 0] }
+palettes.shared_row_1 = { slot = { uid = "uid://3qg5hrnr1hwvp", path = "res://engine/vram/shared_palettes.node" }, at = [0, 1] }
+palettes.effect_row_9 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 9] }
+palettes.effect_row_10 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 10] }
 
 [creature.import]
 importer = "pe2.images@ora"
@@ -48,13 +48,13 @@ sha1 = "8a29cf9da2f0ae6e7b6516c1b3a137023272c8ae"
 palettes = { effect_row_9 = "3827df5302cf771283d24c68f9926f29f4a75a1f", effect_row_10 = "23647cbd421854cf091cf02488b763338f5ae49a", shared_row_1 = "9831b19a06803075c7050ab94ba66d6580fc1ed8", shared_row_0 = "582e33eb1fca771878905482fb6228e73c215b56" }
 
 [creature_2]
-uid = "uid://1oc2vft7m15pr"
+uid = "uid://6wde30my01d9f"
 template = "texture"
-page = { slot = { uid = "uid://1ndxe29dxqbxv", path = "res://engine/vram/shared_sheets.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://6ryh5vq2q1rzk", path = "res://engine/vram/shared_sheets.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [128, 128]
-palettes.shared_row_0 = { slot = { uid = "uid://wpn0tw2abf5i", path = "res://engine/vram/shared_palettes.node" }, at = [0, 0] }
-palettes.shared_row_1 = { slot = { uid = "uid://wpn0tw2abf5i", path = "res://engine/vram/shared_palettes.node" }, at = [0, 1] }
+palettes.shared_row_0 = { slot = { uid = "uid://3qg5hrnr1hwvp", path = "res://engine/vram/shared_palettes.node" }, at = [0, 0] }
+palettes.shared_row_1 = { slot = { uid = "uid://3qg5hrnr1hwvp", path = "res://engine/vram/shared_palettes.node" }, at = [0, 1] }
 
 [creature_2.import]
 importer = "pe2.images@ora"

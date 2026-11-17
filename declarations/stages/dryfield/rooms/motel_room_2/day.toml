@@ -1,16 +1,16 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [folder]
-uid = "uid://u8jt85a0962p"
+uid = "uid://3eevx9tnwefr1"
 template = "folder"
 files = [
-    { name = "base", id = 0, asset = { uid = "uid://1pyxr3qrgcx4c", path = "res://stages/dryfield/rooms/motel_room_2/day/files/base.node" } },
-    { name = "view1", id = 1, asset = { uid = "uid://1spw42n2kycvw", path = "res://stages/dryfield/rooms/motel_room_2/day/files/view1.node" } },
-    { name = "view2", id = 2, asset = { uid = "uid://1l6craf1jpb8z", path = "res://stages/dryfield/rooms/motel_room_2/day/files/view2.node" } },
-    { name = "view3", id = 3, asset = { uid = "uid://6a16u13d0fgx", path = "res://stages/dryfield/rooms/motel_room_2/day/files/view3.node" } },
-    { name = "view4", id = 4, asset = { uid = "uid://1vql64fbnqtnx", path = "res://stages/dryfield/rooms/motel_room_2/day/files/view4.node" } },
-    { name = "view5", id = 5, asset = { uid = "uid://1w3oltvwrgyn", path = "res://stages/dryfield/rooms/motel_room_2/day/files/view5.node" } },
-    { name = "view6", id = 6, asset = { uid = "uid://yjqazl8k7gqd", path = "res://stages/dryfield/rooms/motel_room_2/day/files/view6.node" } },
+    { name = "base", id = 0, asset = { uid = "uid://72cj86fxx7vnc", path = "res://stages/dryfield/rooms/motel_room_2/day/files/base.node" } },
+    { name = "view1", id = 1, asset = { uid = "uid://7cdx1539mjgdw", path = "res://stages/dryfield/rooms/motel_room_2/day/files/view1.node" } },
+    { name = "view2", id = 2, asset = { uid = "uid://6gw4cs709y31k", path = "res://stages/dryfield/rooms/motel_room_2/day/files/view2.node" } },
+    { name = "view3", id = 3, asset = { uid = "uid://0py01xjeb3xth", path = "res://stages/dryfield/rooms/motel_room_2/day/files/view3.node" } },
+    { name = "view4", id = 4, asset = { uid = "uid://7qew3b7jrn2xd", path = "res://stages/dryfield/rooms/motel_room_2/day/files/view4.node" } },
+    { name = "view5", id = 5, asset = { uid = "uid://06x4sp9stb6mz", path = "res://stages/dryfield/rooms/motel_room_2/day/files/view5.node" } },
+    { name = "view6", id = 6, asset = { uid = "uid://3y6sbw9dcr53n", path = "res://stages/dryfield/rooms/motel_room_2/day/files/view6.node" } },
 ]
 
 [folder.from.USA]
@@ -20,16 +20,16 @@ at = [{ stage = 2, folder = 1201 }]
 at = [{ stage = 2, folder = 1201 }]
 
 [dialogue_0_atlas]
-uid = "uid://18ozkadidhs78"
+uid = "uid://538wsrfzhqbg4"
 template = "texture"
-page = { slot = { uid = "uid://2t95olu7p2b1", path = "res://engine/vram/dialogue_glyph_page.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://0a8srtee3zhqd", path = "res://engine/vram/dialogue_glyph_page.node" }, at = [0, 0] }
 mode = "indexed_4bpp"
 size = [256, 32]
-palettes.text_0 = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [0, 2] }
-palettes.text_1 = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [16, 2] }
-palettes.text_2 = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [32, 2] }
-palettes.text_3 = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 2] }
-palettes.plate = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 3] }
+palettes.text_0 = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [0, 2] }
+palettes.text_1 = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [16, 2] }
+palettes.text_2 = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [32, 2] }
+palettes.text_3 = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 2] }
+palettes.plate = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 3] }
 
 [dialogue_0_atlas.import]
 importer = "pe2.images@ora"

@@ -16,9 +16,11 @@ checksums, and kept in step by hand.
 """
 from __future__ import annotations
 
-import hashlib
+import sys
+from pathlib import Path
 
-DIGITS = "0123456789abcdefghijklmnopqrstuvwxyz"
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))   # tools/config: uids
+import uids  # noqa: E402
 
 # The preprocessor's options, the first pass's and the build's: no line markers, nothing predefined, nothing searched but
 # the package's folders.
@@ -40,13 +42,7 @@ ROOT = "build/ps1"
 
 def uid_of(path: str) -> str:
     """A build operation's uid, the same for the same path."""
-    n = int.from_bytes(hashlib.sha1(f"build:{path}".encode()).digest()[:8], "big") >> 1
-    out = ""
-    while True:
-        out = DIGITS[n % 36] + out
-        n //= 36
-        if n == 0:
-            return "uid://" + out
+    return uids.hashed(f"build:{path}")
 
 
 def step(program: str, args: list, outputs: list[str] | None = None, inputs: list[str] | None = None, **more) -> dict:

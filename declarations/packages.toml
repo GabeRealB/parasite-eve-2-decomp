@@ -6,35 +6,35 @@
 # appended and its other values replacing.
 
 [title]
-uid = "uid://pc4ree5f63i7"
+uid = "uid://2whzhx6pryphz"
 template = "package"
 headers.public = "include"
 headers.private = ["src"]
 sources.private = ["src/package.c"]
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://1gge5rcau98eq", path = "res://packages/engine.node" },
-    { uid = "uid://6xwnsgn9562h", path = "res://packages/psyq.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://5zm70meqv8p6j", path = "res://packages/engine.node" },
+    { uid = "uid://0sbgxr15zc4qs", path = "res://packages/psyq.node" },
 ]
-bind.chrome = { uid = "uid://ise7wq932mjc", path = "res://title/chrome.node" }
-bind.demos = { uid = "uid://6p4qnxbnkvf7", path = "res://attract_demos/demos.node" }
-bind.screen = { uid = "uid://1ri4tekdefv04", path = "res://stage0/system.node", output = "files/title_screen" }
-bind.menu = { uid = "uid://1cjow36nol6rd", path = "res://stage0/items.node", output = "files/options" }
-bind.file = { uid = "uid://swvvgzpql4fk", path = "res://stage0/system/title.node" }
+bind.chrome = { uid = "uid://24mf2zy1et9cr", path = "res://title/chrome.node" }
+bind.demos = { uid = "uid://0rf10rasd8brk", path = "res://attract_demos/demos.node" }
+bind.screen = { uid = "uid://77zsxsq3jwb5m", path = "res://stage0/system.node", output = "files/title_screen" }
+bind.menu = { uid = "uid://5hba2nnm202bs", path = "res://stage0/items.node", output = "files/options" }
+bind.file = { uid = "uid://39m2v594g35xg", path = "res://stage0/system/title.node" }
 
 [title.target.psx]
 link_script = "psx/link.ld"
 
 # The Option / Key Configuration menu, which the engine's UI runs once it has loaded (uiUpdateOptionsAfterLoadTask).
 [options]
-uid = "uid://ii1p2nhzy6k9"
+uid = "uid://23jvsnwje4b5s"
 template = "package"
 headers.public = "include"
 sources.private = ["src/package.c"]
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://6xwnsgn9562h", path = "res://packages/psyq.node" },
-    { uid = "uid://1gge5rcau98eq", path = "res://packages/engine.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://0sbgxr15zc4qs", path = "res://packages/psyq.node" },
+    { uid = "uid://5zm70meqv8p6j", path = "res://packages/engine.node" },
 ]
 
 [options.target.psx]
@@ -42,7 +42,7 @@ link_script = "psx/link.ld"
 
 # A package of nothing but its id, in the file after the options menu's; nothing loads it.
 [stub_20200]
-uid = "uid://1gpmnmo23072s"
+uid = "uid://60j6rqww08kpm"
 template = "package"
 sources.private = ["src/package.s"]
 
@@ -52,7 +52,7 @@ link_script = "psx/link.ld"
 # Packages with nothing of their own to build: what others include, and what they publish to link against.
 
 [core]
-uid = "uid://1hq6535kv7l92"
+uid = "uid://648vxrxx8fhjp"
 template = "library"
 headers.public = "include"
 
@@ -60,7 +60,7 @@ headers.public = "include"
 # the SDK's object - but libsn's start-up, which no ELF object can hold: its reconstruction is a source, compiled with the
 # package (lib/versions.txt).
 [psyq]
-uid = "uid://6xwnsgn9562h"
+uid = "uid://0sbgxr15zc4qs"
 template = "library"
 headers.public = "include"
 
@@ -71,82 +71,82 @@ objects.public = ["lib/*/*.o"]
 # The GTE's commands as real COP2 instructions: what Sony's DMPSX made of the SDK's placeholder words, which no tool of
 # this build runs. It keeps the SDK's macro names, so the SDK's compound macros reach it too.
 [math]
-uid = "uid://11pxyk2e9y3yt"
+uid = "uid://49snp6ed6a2cn"
 template = "library"
 headers.public = "include"
 dependencies = [
-    { uid = "uid://6xwnsgn9562h", path = "res://packages/psyq.node" },
+    { uid = "uid://0sbgxr15zc4qs", path = "res://packages/psyq.node" },
 ]
 
 [engine]
-uid = "uid://1gge5rcau98eq"
+uid = "uid://5zm70meqv8p6j"
 template = "library"
 headers.public = "include"
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://1xmru45vx7ejy", path = "res://packages/gameplay.node" },
-    { uid = "uid://11pxyk2e9y3yt", path = "res://packages/math.node" },
-    { uid = "uid://6xwnsgn9562h", path = "res://packages/psyq.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://7yc9gjg94pcke", path = "res://packages/gameplay.node" },
+    { uid = "uid://49snp6ed6a2cn", path = "res://packages/math.node" },
+    { uid = "uid://0sbgxr15zc4qs", path = "res://packages/psyq.node" },
 ]
 
 [engine.target.psx]
 symbols = "psx/symbols.ld"
 
 [gameplay]
-uid = "uid://1xmru45vx7ejy"
+uid = "uid://7yc9gjg94pcke"
 template = "library"
 headers.public = "include"
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://1gge5rcau98eq", path = "res://packages/engine.node" },
-    { uid = "uid://6xwnsgn9562h", path = "res://packages/psyq.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://5zm70meqv8p6j", path = "res://packages/engine.node" },
+    { uid = "uid://0sbgxr15zc4qs", path = "res://packages/psyq.node" },
 ]
 
 [gameplay.target.psx]
 symbols = "psx/symbols.ld"
 
 [aya]
-uid = "uid://upo6m0w1osm2"
+uid = "uid://3g6f2fmqryhyt"
 template = "library"
 headers.public = "include"
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://1gge5rcau98eq", path = "res://packages/engine.node" },
-    { uid = "uid://1xmru45vx7ejy", path = "res://packages/gameplay.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://5zm70meqv8p6j", path = "res://packages/engine.node" },
+    { uid = "uid://7yc9gjg94pcke", path = "res://packages/gameplay.node" },
 ]
 
 # The Parasite Energies: no files of its own, its packages under it (declarations/packages/pe.toml), and the code only they
 # share (pe/effects).
 [pe]
-uid = "uid://pcgx887q8684"
+uid = "uid://2wk2n95xpc9w4"
 template = "library"
 
 # The overlays' copies of full-screen code - fades, negative, frame capture, screen waves: no files of its own, the
 # modules under it (declarations/packages/screen.toml) one library each.
 [screen]
-uid = "uid://1kwwfpbkqh84r"
+uid = "uid://6fxe1vf1f8qbb"
 template = "library"
 
 # The overlays' copies of effect drawing - glows, sprite quads, flames, water, beams: no files of its own, the modules
 # under it (declarations/packages/effects.toml) one library each, as fragments a package includes where its copy sits.
 [effects]
-uid = "uid://1upb7tm54phai"
+uid = "uid://7knthgzh7jyya"
 template = "library"
 
 # The player's weapons: no files of their own, the packages under it, each owning its header, and what they share a
 # library per module (declarations/packages/weapons.toml).
 [weapons]
-uid = "uid://1022anu9m59a3"
+uid = "uid://43q7bah1f9y1v"
 template = "library"
 
 # Projectiles the player's weapons, Kyle and the enemies all fire: no files of its own, the modules under it
 # (declarations/packages/projectiles.toml) one library each, as fragments a package includes where its copy sits.
 [projectiles]
-uid = "uid://19z1ut8al84l4"
+uid = "uid://57yffa0w849hr"
 template = "library"
 
 # What a language server reads: every package that compiles, for the config in use.
 
 [compile_database]
-uid = "uid://1eip1jztc7zz0"
+uid = "uid://5rhwdxtjc1gew"
 template = "compile-database"

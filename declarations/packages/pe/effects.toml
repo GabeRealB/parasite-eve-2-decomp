@@ -2,29 +2,29 @@
 
 # Pyrokinetic flames: pyrokinesis and combustion draw them.
 [pyro_flame]
-uid = "uid://1k4y31vpnn0ne"
+uid = "uid://6d2n6y94483ga"
 template = "library"
 headers.public = "include"
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://1gge5rcau98eq", path = "res://packages/engine.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://5zm70meqv8p6j", path = "res://packages/engine.node" },
 ]
 
 # Rising sparks: healing and life drain draw them.
 [rising_spark]
-uid = "uid://ecqdneak01ny"
+uid = "uid://1mdzx27ean93e"
 template = "library"
 headers.public = "include"
 dependencies = [
-    { uid = "uid://1gge5rcau98eq", path = "res://packages/engine.node" },
+    { uid = "uid://5zm70meqv8p6j", path = "res://packages/engine.node" },
 ]
 
 # Strips between two points: antibody and apobiosis draw them.
 [strip]
-uid = "uid://1wgc1w2tsxlku"
+uid = "uid://7t2fhvact2evy"
 template = "library"
 headers.public = "include"
 dependencies = [
-    { uid = "uid://6xwnsgn9562h", path = "res://packages/psyq.node" },
-    { uid = "uid://1xmru45vx7ejy", path = "res://packages/gameplay.node" },
+    { uid = "uid://0sbgxr15zc4qs", path = "res://packages/psyq.node" },
+    { uid = "uid://7yc9gjg94pcke", path = "res://packages/gameplay.node" },
 ]

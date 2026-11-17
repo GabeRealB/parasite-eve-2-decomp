@@ -1,14 +1,14 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [target]
-uid = "uid://jr68leys0zcz"
+uid = "uid://285d1sg95cdr3"
 template = "texture"
-page = { slot = { uid = "uid://w22e86j5tdow", path = "res://engine/vram/actor_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://3n3kzg78736wg", path = "res://engine/vram/actor_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [384, 256]
-palettes.default = { slot = { uid = "uid://m7hcmgasvw3o", path = "res://engine/vram/actor_palettes.node" }, at = [0, 0] }
-palettes.default_2 = { slot = { uid = "uid://m7hcmgasvw3o", path = "res://engine/vram/actor_palettes.node" }, at = [0, 1] }
-palettes.default_3 = { slot = { uid = "uid://m7hcmgasvw3o", path = "res://engine/vram/actor_palettes.node" }, at = [0, 2] }
+palettes.default = { slot = { uid = "uid://2h45jrvrnje24", path = "res://engine/vram/actor_palettes.node" }, at = [0, 0] }
+palettes.default_2 = { slot = { uid = "uid://2h45jrvrnje24", path = "res://engine/vram/actor_palettes.node" }, at = [0, 1] }
+palettes.default_3 = { slot = { uid = "uid://2h45jrvrnje24", path = "res://engine/vram/actor_palettes.node" }, at = [0, 2] }
 cells.page_0 = { rect = [0, 0, 128, 256], palette = "default" }
 cells.page_1 = { rect = [128, 0, 128, 256], palette = "default_2" }
 cells.page_2 = { rect = [256, 0, 128, 256], palette = "default_3" }
@@ -28,12 +28,12 @@ sha1 = "34b06f0dbad75e6711385d555e59b87609eb41ec"
 palettes = { default = "9de06a4c470449ee9741b52de3e9101da43af2f9", default_2 = "1c13a76d8fc5898adcd437fd43a8aa132fd6d056", default_3 = "a1f7d7344b35ef812e4ee8fb57253434c249babf" }
 
 [target_page_4]
-uid = "uid://142s3oqa46sa7"
+uid = "uid://4jd5fz6w8cr5f"
 template = "texture"
-page = { slot = { uid = "uid://w22e86j5tdow", path = "res://engine/vram/actor_sheet.node" }, at = [192, 0] }
+page = { slot = { uid = "uid://3n3kzg78736wg", path = "res://engine/vram/actor_sheet.node" }, at = [192, 0] }
 mode = "indexed_8bpp"
 size = [128, 256]
-palettes.default = { slot = { uid = "uid://m7hcmgasvw3o", path = "res://engine/vram/actor_palettes.node" }, at = [0, 3] }
+palettes.default = { slot = { uid = "uid://2h45jrvrnje24", path = "res://engine/vram/actor_palettes.node" }, at = [0, 3] }
 cells.death_burst = { rect = [64, 0, 40, 40], palette = "default" }
 cells.hit_mark = { rect = [104, 0, 16, 16], palette = "default" }
 

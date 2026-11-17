@@ -1,9 +1,9 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the asset
 
 [body_mist]
-uid = "uid://gvro3fkpzood"
+uid = "uid://1xnktk7kmz85d"
 template = "mesh"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [body_mist.from.USA]
 at = [{ stage = 0, file = 10200, slot = "package" }]
@@ -24,7 +24,7 @@ material_slots = ["page_1", "page_0"]
 sha1 = "a95603b44bcd221a5d26a0391f8ee74cd4afce19"
 
 [hand_left_open_mist]
-uid = "uid://157y6p12tuiv3"
+uid = "uid://4pjvhdqwt73zz"
 template = "mesh"
 
 [hand_left_open_mist.from.USA]
@@ -46,7 +46,7 @@ material_slots = ["page_0"]
 sha1 = "613e29b670d26468283d2e7d766ea3be63575873"
 
 [hand_right_open_mist]
-uid = "uid://1wqqv81bmkc2q"
+uid = "uid://7v49etrpvyv12"
 template = "mesh"
 
 [hand_right_open_mist.from.USA]
@@ -68,7 +68,7 @@ material_slots = ["page_0"]
 sha1 = "d8a72c1805fb2d90afadd00c4a67f73dcd280c85"
 
 [hand_right_closed_mist]
-uid = "uid://1ty6lldf785kc"
+uid = "uid://7gxqh2xkm9r9c"
 template = "mesh"
 
 [hand_right_closed_mist.from.USA]
@@ -90,9 +90,9 @@ material_slots = ["page_0"]
 sha1 = "7177e5727c1b8ebea5795bcad719505102d587db"
 
 [body_dryfield]
-uid = "uid://1x23myeyxaqlq"
+uid = "uid://7w95c7hg3h3he"
 template = "mesh"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [body_dryfield.from.USA]
 at = [{ stage = 0, file = 10300, slot = "package" }]
@@ -113,7 +113,7 @@ material_slots = ["page_1", "page_0"]
 sha1 = "72c36c39a6b3417a796cd7cecb98f3a7362db521"
 
 [hand_left_open_dryfield]
-uid = "uid://10fwi70p8xjv4"
+uid = "uid://4545e1a9h9bpg"
 template = "mesh"
 
 [hand_left_open_dryfield.from.USA]
@@ -135,7 +135,7 @@ material_slots = ["page_0"]
 sha1 = "ba098eb688250bdab02cb70223812de1551fa1ca"
 
 [hand_right_open_dryfield]
-uid = "uid://14e46fpwxxoj3"
+uid = "uid://4khzd8r55x2vf"
 template = "mesh"
 
 [hand_right_open_dryfield.from.USA]
@@ -157,7 +157,7 @@ material_slots = ["page_0"]
 sha1 = "83000542d3be709099d65d30e17d6b46ab693377"
 
 [hand_right_closed_dryfield]
-uid = "uid://tu55n0w44lk4"
+uid = "uid://3d02t186cy2h4"
 template = "mesh"
 
 [hand_right_closed_dryfield.from.USA]
@@ -179,9 +179,9 @@ material_slots = ["page_0"]
 sha1 = "2ac211a85f1fa2016bc44ba0170c75058af28700"
 
 [body_akropolis]
-uid = "uid://1nev1wbgiepbs"
+uid = "uid://6s1jb5hrbsedr"
 template = "mesh"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [body_akropolis.from.USA]
 at = [{ stage = 0, file = 10400, slot = "package" }]
@@ -202,7 +202,7 @@ material_slots = ["page_1", "page_0"]
 sha1 = "8ffc792441a1b7f67b4363342083edb9fcb2957b"
 
 [hand_right_open_akropolis]
-uid = "uid://835rokayshhu"
+uid = "uid://0xhfpjed0gmcj"
 template = "mesh"
 
 [hand_right_open_akropolis.from.USA]
@@ -224,7 +224,7 @@ material_slots = ["page_0"]
 sha1 = "8c60f510845757d7b00e282c271c3936bca2c5d6"
 
 [hand_left_both_akropolis]
-uid = "uid://1k4l5qp7outm9"
+uid = "uid://6d1fx1x66q5bh"
 template = "mesh"
 
 [hand_left_both_akropolis.from.USA]
@@ -246,7 +246,7 @@ material_slots = ["page_0"]
 sha1 = "dda45927a82034d01167842741d4f8ba508d1865"
 
 [hand_right_closed_akropolis]
-uid = "uid://dxb6hla7f8u4"
+uid = "uid://1jvxaa8k9jebw"
 template = "mesh"
 
 [hand_right_closed_akropolis.from.USA]
@@ -268,9 +268,9 @@ material_slots = ["page_0"]
 sha1 = "2288007f5bf4d75f3781a57adeed428645935567"
 
 [body_range]
-uid = "uid://9xhqdc4zh495"
+uid = "uid://148wjjbfr7gp9"
 template = "mesh"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [body_range.from.USA]
 at = [{ stage = 0, file = 10500, slot = "aya_range" }]

@@ -1,7 +1,7 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [player_schema]
-uid = "uid://1kjv0lj81h3ut"
+uid = "uid://6ek32cnfz0qp5"
 template = "animation_schema"
 prefix = "PLAYER_ANIMATION_"
 capacity = 79

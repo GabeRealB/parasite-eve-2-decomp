@@ -1,7 +1,7 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [base]
-uid = "uid://1io3bp0wz7rb0"
+uid = "uid://67q0wbdaccj7w"
 template = "file"
 
 [[base.slots]]
@@ -16,104 +16,104 @@ type = "sound_bank"
 name = "dialogue_0_atlas"
 type = "image"
 pages = [
-    { image = { uid = "uid://1at7rxzl0tpxi", path = "res://stages/akropolis/rooms/west_elevator_hall/dialogue_0_atlas.node" } },
+    { image = { uid = "uid://5b0dzvq8v2346", path = "res://stages/akropolis/rooms/west_elevator_hall/dialogue_0_atlas.node" } },
 ]
 
 [[base.slots]]
 name = "image_0"
 type = "image"
 pages = [
-    { image = { uid = "uid://mv7qhlr3zw7z", path = "res://stages/akropolis/rooms/west_elevator_hall/sparks_page_1.node" } },
-    { image = { uid = "uid://1oslcacgzc265", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node" } },
-    { image = { uid = "uid://1qad21dtmpi7r", path = "res://stages/akropolis/rooms/west_elevator_hall/sparks_page_3.node" } },
+    { image = { uid = "uid://2kh7rtkk2mk6z", path = "res://stages/akropolis/rooms/west_elevator_hall/sparks_page_1.node" } },
+    { image = { uid = "uid://6y320zgz9e67x", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node" } },
+    { image = { uid = "uid://73hnfkcqx58kq", path = "res://stages/akropolis/rooms/west_elevator_hall/sparks_page_3.node" } },
 ]
 
 [[base.slots]]
 name = "palette_0"
 type = "palette"
 palettes = [
-    { name = "unread_265_0", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 4] },
-    { name = "unread_265_16", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [16, 4] },
-    { name = "unread_265_32", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [32, 4] },
-    { name = "unread_265_48", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [48, 4] },
-    { name = "unread_265_64", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [64, 4] },
-    { name = "unread_265_80", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [80, 4] },
-    { name = "unread_265_96", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [96, 4] },
-    { palette = { uid = "uid://1oslcacgzc265", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_0" } },
-    { palette = { uid = "uid://1oslcacgzc265", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_1" } },
-    { palette = { uid = "uid://1oslcacgzc265", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_2" } },
-    { palette = { uid = "uid://1oslcacgzc265", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_3" } },
-    { palette = { uid = "uid://1oslcacgzc265", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_4" } },
-    { palette = { uid = "uid://1oslcacgzc265", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_5" } },
-    { palette = { uid = "uid://1oslcacgzc265", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_6" } },
-    { palette = { uid = "uid://1oslcacgzc265", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_7" } },
-    { palette = { uid = "uid://1oslcacgzc265", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_8" } },
-    { palette = { uid = "uid://1oslcacgzc265", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_9" } },
-    { palette = { uid = "uid://1oslcacgzc265", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_10" } },
-    { palette = { uid = "uid://1oslcacgzc265", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_11" } },
-    { name = "spark_smoke", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [304, 4] },
-    { name = "unread_266_0", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 5] },
-    { name = "unread_266_16", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [16, 5] },
-    { name = "unread_266_32", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [32, 5] },
-    { name = "unread_266_48", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [48, 5] },
-    { name = "unread_266_64", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [64, 5] },
-    { name = "unread_266_80", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [80, 5] },
-    { name = "unread_266_96", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [96, 5] },
-    { name = "unread_266_112", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [112, 5] },
-    { name = "unread_266_128", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [128, 5] },
-    { name = "unread_266_144", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [144, 5] },
-    { palette = { uid = "uid://mv7qhlr3zw7z", path = "res://stages/akropolis/rooms/west_elevator_hall/sparks_page_1.node", output = "palettes/spark_1" } },
-    { palette = { uid = "uid://1oslcacgzc265", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/default" } },
-    { palette = { uid = "uid://mv7qhlr3zw7z", path = "res://stages/akropolis/rooms/west_elevator_hall/sparks_page_1.node", output = "palettes/spark_2" } },
-    { name = "unread_266_208", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [208, 5] },
-    { name = "unread_266_224", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [224, 5] },
-    { name = "unread_266_240", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [240, 5] },
-    { name = "unread_266_256", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [256, 5] },
-    { name = "unread_266_272", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [272, 5] },
-    { name = "unread_266_288", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [288, 5] },
-    { name = "unread_266_304", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [304, 5] },
-    { name = "unread_267_0", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 6] },
-    { name = "unread_267_16", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [16, 6] },
-    { name = "unread_267_32", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [32, 6] },
-    { name = "unread_267_48", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [48, 6] },
-    { name = "unread_267_64", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [64, 6] },
-    { name = "unread_267_80", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [80, 6] },
-    { name = "ring_wall_bands", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [96, 6] },
-    { name = "unread_267_112", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [112, 6] },
-    { name = "unread_267_128", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [128, 6] },
-    { name = "unread_267_144", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [144, 6] },
-    { name = "unread_267_160", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [160, 6] },
-    { name = "unread_267_176", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [176, 6] },
-    { name = "unread_267_192", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [192, 6] },
-    { name = "unread_267_208", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [208, 6] },
-    { name = "unread_267_224", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [224, 6] },
-    { name = "unread_267_240", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [240, 6] },
-    { name = "unread_267_256", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [256, 6] },
-    { name = "unread_267_272", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [272, 6] },
-    { name = "unread_267_288", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [288, 6] },
-    { name = "unread_267_304", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [304, 6] },
-    { name = "unread_row_268", entries = 256, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 7] },
-    { name = "unread_268_256", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [256, 7] },
-    { name = "unread_268_272", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [272, 7] },
-    { name = "unread_268_288", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [288, 7] },
-    { name = "unread_268_304", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [304, 7] },
-    { name = "unread_row_269", entries = 256, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 8] },
+    { name = "unread_265_0", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 4] },
+    { name = "unread_265_16", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [16, 4] },
+    { name = "unread_265_32", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [32, 4] },
+    { name = "unread_265_48", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [48, 4] },
+    { name = "unread_265_64", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [64, 4] },
+    { name = "unread_265_80", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [80, 4] },
+    { name = "unread_265_96", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [96, 4] },
+    { palette = { uid = "uid://6y320zgz9e67x", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_0" } },
+    { palette = { uid = "uid://6y320zgz9e67x", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_1" } },
+    { palette = { uid = "uid://6y320zgz9e67x", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_2" } },
+    { palette = { uid = "uid://6y320zgz9e67x", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_3" } },
+    { palette = { uid = "uid://6y320zgz9e67x", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_4" } },
+    { palette = { uid = "uid://6y320zgz9e67x", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_5" } },
+    { palette = { uid = "uid://6y320zgz9e67x", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_6" } },
+    { palette = { uid = "uid://6y320zgz9e67x", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_7" } },
+    { palette = { uid = "uid://6y320zgz9e67x", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_8" } },
+    { palette = { uid = "uid://6y320zgz9e67x", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_9" } },
+    { palette = { uid = "uid://6y320zgz9e67x", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_10" } },
+    { palette = { uid = "uid://6y320zgz9e67x", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/explosion_11" } },
+    { name = "spark_smoke", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [304, 4] },
+    { name = "unread_266_0", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 5] },
+    { name = "unread_266_16", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [16, 5] },
+    { name = "unread_266_32", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [32, 5] },
+    { name = "unread_266_48", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [48, 5] },
+    { name = "unread_266_64", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [64, 5] },
+    { name = "unread_266_80", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [80, 5] },
+    { name = "unread_266_96", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [96, 5] },
+    { name = "unread_266_112", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [112, 5] },
+    { name = "unread_266_128", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [128, 5] },
+    { name = "unread_266_144", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [144, 5] },
+    { palette = { uid = "uid://2kh7rtkk2mk6z", path = "res://stages/akropolis/rooms/west_elevator_hall/sparks_page_1.node", output = "palettes/spark_1" } },
+    { palette = { uid = "uid://6y320zgz9e67x", path = "res://stages/akropolis/rooms/west_elevator_hall/effect_atlas.node", output = "palettes/default" } },
+    { palette = { uid = "uid://2kh7rtkk2mk6z", path = "res://stages/akropolis/rooms/west_elevator_hall/sparks_page_1.node", output = "palettes/spark_2" } },
+    { name = "unread_266_208", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [208, 5] },
+    { name = "unread_266_224", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [224, 5] },
+    { name = "unread_266_240", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [240, 5] },
+    { name = "unread_266_256", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [256, 5] },
+    { name = "unread_266_272", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [272, 5] },
+    { name = "unread_266_288", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [288, 5] },
+    { name = "unread_266_304", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [304, 5] },
+    { name = "unread_267_0", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 6] },
+    { name = "unread_267_16", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [16, 6] },
+    { name = "unread_267_32", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [32, 6] },
+    { name = "unread_267_48", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [48, 6] },
+    { name = "unread_267_64", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [64, 6] },
+    { name = "unread_267_80", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [80, 6] },
+    { name = "ring_wall_bands", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [96, 6] },
+    { name = "unread_267_112", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [112, 6] },
+    { name = "unread_267_128", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [128, 6] },
+    { name = "unread_267_144", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [144, 6] },
+    { name = "unread_267_160", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [160, 6] },
+    { name = "unread_267_176", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [176, 6] },
+    { name = "unread_267_192", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [192, 6] },
+    { name = "unread_267_208", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [208, 6] },
+    { name = "unread_267_224", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [224, 6] },
+    { name = "unread_267_240", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [240, 6] },
+    { name = "unread_267_256", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [256, 6] },
+    { name = "unread_267_272", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [272, 6] },
+    { name = "unread_267_288", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [288, 6] },
+    { name = "unread_267_304", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [304, 6] },
+    { name = "unread_row_268", entries = 256, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 7] },
+    { name = "unread_268_256", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [256, 7] },
+    { name = "unread_268_272", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [272, 7] },
+    { name = "unread_268_288", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [288, 7] },
+    { name = "unread_268_304", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [304, 7] },
+    { name = "unread_row_269", entries = 256, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 8] },
 ]
 
 [[base.slots]]
 name = "palette_1"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1byytcfpxj4ce", path = "res://stages/akropolis/rooms/west_elevator_hall/props/doors.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5f80gxrthemdy", path = "res://stages/akropolis/rooms/west_elevator_hall/props/doors.node", output = "palettes/default" } },
 ]
-upload = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 2], size = [256, 2] }
+upload = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 2], size = [256, 2] }
 
 [[base.slots]]
 name = "image_1"
 type = "image"
 pages = [
-    { image = { uid = "uid://124ufzod5epf0", path = "res://stages/akropolis/rooms/west_elevator_hall/glow.node" } },
-    { image = { uid = "uid://1byytcfpxj4ce", path = "res://stages/akropolis/rooms/west_elevator_hall/props/doors.node" } },
+    { image = { uid = "uid://4ba289xx7gc9c", path = "res://stages/akropolis/rooms/west_elevator_hall/glow.node" } },
+    { image = { uid = "uid://5f80gxrthemdy", path = "res://stages/akropolis/rooms/west_elevator_hall/props/doors.node" } },
 ]
 
 [[base.slots]]
@@ -123,7 +123,7 @@ type = "package"
 [[base.slots]]
 name = "bundle"
 type = "bundle"
-bundle = { uid = "uid://ynwlvaqhzyon", path = "res://stages/akropolis/rooms/west_elevator_hall/files/bundle.node" }
+bundle = { uid = "uid://3ymb7177temtq", path = "res://stages/akropolis/rooms/west_elevator_hall/files/bundle.node" }
 
 [base.from.USA]
 at = [{ stage = 1, folder = 1701, file = 0 }]
@@ -134,10 +134,10 @@ at = [{ stage = 1, folder = 1701, file = 0 }]
 chunks = { image_0 = "3b124dc62c9c258391c09c756039fc0c08e0b47b", palette_0 = "0805cb08c64455f575c67eb7e4e63598094c46ef", palette_1 = "b72cd3e42a7f9c5aa5549506200ae306bf76d85b", image_1 = "55759f5e0a8e0c0adafde0b0ae9b68d71b91f6e1", dialogue_0_atlas = "15cab501fa30de78eac15f8b6a9bc81cfbf51575" }
 
 [view1]
-uid = "uid://avir2cjtjrk3"
+uid = "uid://17qckeg8z7et3"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://an7rtwcbqqxp", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view1_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://16wdk9zx45sex", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view1_background.node" } },
 ]
 
 [view1.from.USA]
@@ -147,21 +147,21 @@ at = [{ stage = 1, folder = 1701, file = 1 }]
 at = [{ stage = 1, folder = 1701, file = 1 }]
 
 [view2]
-uid = "uid://5y5mvf55ffjl"
+uid = "uid://0nqdxezb5c1bh"
 template = "file"
 
 [[view2.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://zb63mw1hlse4", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view2_page_1.node" } },
+    { image = { uid = "uid://40zwmtybp8nzw", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view2_page_1.node" } },
 ]
 page_slots = 3
 
 [[view2.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://1eamko7lokgdx", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view2_background.node" }
+asset = { uid = "uid://5qqnztbt812zn", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view2_background.node" }
 
 [view2.from.USA]
 at = [{ stage = 1, folder = 1701, file = 2 }]
@@ -172,21 +172,21 @@ at = [{ stage = 1, folder = 1701, file = 2 }]
 chunks = { image = "5e7a3f2bea3456de8cd18c3a66f8b56ee10514dd" }
 
 [view3]
-uid = "uid://1vkdxvagm6ov9"
+uid = "uid://7ptqr1s27geb5"
 template = "file"
 
 [[view3.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://18fpdoolg0ail", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view3_page_1.node" } },
+    { image = { uid = "uid://52ar5tktwme9x", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view3_page_1.node" } },
 ]
 page_slots = 3
 
 [[view3.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://qjh8hiyby2o4", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view3_background.node" }
+asset = { uid = "uid://30yqw6sw0jn84", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view3_background.node" }
 
 [view3.from.USA]
 at = [{ stage = 1, folder = 1701, file = 3 }]
@@ -197,21 +197,21 @@ at = [{ stage = 1, folder = 1701, file = 3 }]
 chunks = { image = "86e1d00544e30113c417861f8433bc32bdb04ae3" }
 
 [view4]
-uid = "uid://1w1hf7rsq1mlb"
+uid = "uid://7rj8b11jg5rmz"
 template = "file"
 
 [[view4.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1w0chblcali2t", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view4.node" } },
+    { image = { uid = "uid://7rej5atv8jp65", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view4.node" } },
 ]
 page_slots = 3
 
 [[view4.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://qfhyt4ex3qpi", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view4_background.node" }
+asset = { uid = "uid://30htaq4269rqp", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view4_background.node" }
 
 [view4.from.USA]
 at = [{ stage = 1, folder = 1701, file = 4 }]
@@ -222,20 +222,20 @@ at = [{ stage = 1, folder = 1701, file = 4 }]
 chunks = { image = "2e9d1a60ab2141b74fd5cf0a083590d92c390708" }
 
 [view5]
-uid = "uid://1spm7zlc6le5h"
+uid = "uid://7cd0fgqfpdg75"
 template = "file"
 
 [[view5.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://dw55hinx9svd", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view5.node" } },
+    { image = { uid = "uid://1jr4092ht7nv9", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view5.node" } },
 ]
 
 [[view5.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://uld9frlf3dd5", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view5_background.node" }
+asset = { uid = "uid://3frfwn6mmqeb9", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view5_background.node" }
 
 [view5.from.USA]
 at = [{ stage = 1, folder = 1701, file = 5 }]
@@ -246,24 +246,24 @@ at = [{ stage = 1, folder = 1701, file = 5 }]
 chunks = { image = "775e4423fe3f30a69ba58fb416db84706b710a54" }
 
 [bundle]
-uid = "uid://ynwlvaqhzyon"
+uid = "uid://3ymb7177temtq"
 template = "bundle"
 resources = [
     { index = 1, type = "palette", palettes = [
-        { palette = { uid = "uid://zb63mw1hlse4", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view2_page_1.node", output = "palettes/row_0" } },
-        { palette = { uid = "uid://zb63mw1hlse4", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view2_page_1.node", output = "palettes/row_1" } },
-    ], upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } } },
+        { palette = { uid = "uid://40zwmtybp8nzw", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view2_page_1.node", output = "palettes/row_0" } },
+        { palette = { uid = "uid://40zwmtybp8nzw", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view2_page_1.node", output = "palettes/row_1" } },
+    ], upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } } },
     { index = 2, type = "palette", palettes = [
-        { palette = { uid = "uid://18fpdoolg0ail", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view3_page_1.node", output = "palettes/row_0" } },
-        { palette = { uid = "uid://18fpdoolg0ail", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view3_page_1.node", output = "palettes/row_1" } },
-    ], upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } } },
+        { palette = { uid = "uid://52ar5tktwme9x", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view3_page_1.node", output = "palettes/row_0" } },
+        { palette = { uid = "uid://52ar5tktwme9x", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view3_page_1.node", output = "palettes/row_1" } },
+    ], upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } } },
     { index = 3, type = "palette", palettes = [
-        { palette = { uid = "uid://1w0chblcali2t", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view4.node", output = "palettes/default" } },
-    ], upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } } },
+        { palette = { uid = "uid://7rej5atv8jp65", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view4.node", output = "palettes/default" } },
+    ], upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } } },
     { index = 4, type = "palette", palettes = [
-        { palette = { uid = "uid://dw55hinx9svd", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view5.node", output = "palettes/default" } },
-    ], upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } } },
-    { index = 5, type = "dialogue", dialogue = { uid = "uid://gbxms7en20az", path = "res://stages/akropolis/rooms/west_elevator_hall/dialogue_0.node" } },
+        { palette = { uid = "uid://1jr4092ht7nv9", path = "res://stages/akropolis/rooms/west_elevator_hall/views/view5.node", output = "palettes/default" } },
+    ], upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } } },
+    { index = 5, type = "dialogue", dialogue = { uid = "uid://1vn6r9xh3ck8b", path = "res://stages/akropolis/rooms/west_elevator_hall/dialogue_0.node" } },
 ]
 
 [bundle.from.USA]

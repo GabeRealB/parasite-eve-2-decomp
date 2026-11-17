@@ -2,19 +2,19 @@
 # under the first bank binding it (tools/config/editor/sounds.py).
 
 [level_0]
-uid = "uid://cmle7pp4i8y3"
+uid = "uid://1e46tr9h2qneb"
 template = "sound_bank"
 instruments = [
-    { uid = "uid://tcoq4lj9qihs", path = "res://pe/pyrokinesis/sounds/level_0_instrument_0.node" },
-    { uid = "uid://164is3k9dxj8f", path = "res://pe/pyrokinesis/sounds/level_0_instrument_1.node" },
+    { uid = "uid://3b7ctzefs6190", path = "res://pe/pyrokinesis/sounds/level_0_instrument_0.node" },
+    { uid = "uid://4swm7xn9w1m4z", path = "res://pe/pyrokinesis/sounds/level_0_instrument_1.node" },
 ]
 scripts = [
-    { uid = "uid://fmwu9ar26noz", path = "res://pe/pyrokinesis/sounds/level_0_script_0.node" },
-    { uid = "uid://1hztxlbktrm3l", path = "res://pe/pyrokinesis/sounds/level_0_script_1.node" },
+    { uid = "uid://1s3ykpf60ravk", path = "res://pe/pyrokinesis/sounds/level_0_script_0.node" },
+    { uid = "uid://6587tp8spb9d1", path = "res://pe/pyrokinesis/sounds/level_0_script_1.node" },
 ]
 samples = [
-    { uid = "uid://1w0rp2njshn8b", path = "res://pe/pyrokinesis/sounds/level_0_sample_0.node" },
-    { uid = "uid://11djgxtufzf0u", path = "res://pe/pyrokinesis/sounds/level_0_sample_1.node" },
+    { uid = "uid://7rfy2r1k60hyv", path = "res://pe/pyrokinesis/sounds/level_0_sample_0.node" },
+    { uid = "uid://48hcwrcewzvee", path = "res://pe/pyrokinesis/sounds/level_0_sample_1.node" },
 ]
 
 [level_0.from.USA]
@@ -22,17 +22,17 @@ at = [{ stage = 0, file = 50100, slot = "sounds" }]
 sha1 = "0cc1b2ad53f75b798574a95e79c561682955b312"
 
 [level_2]
-uid = "uid://cvgvotbnid97"
+uid = "uid://1f11123c8jsmv"
 template = "sound_bank"
 instruments = [
-    { uid = "uid://1ghosh8q2jr7i", path = "res://pe/pyrokinesis/sounds/level_2_instrument_0.node" },
+    { uid = "uid://5zrdkvwq3seky", path = "res://pe/pyrokinesis/sounds/level_2_instrument_0.node" },
 ]
 scripts = [
-    { uid = "uid://llp4finhstp1", path = "res://pe/pyrokinesis/sounds/level_2_script_0.node" },
-    { uid = "uid://1dt3du3jjpobn", path = "res://pe/pyrokinesis/sounds/level_2_script_1.node" },
+    { uid = "uid://2exdx1qs3kmjn", path = "res://pe/pyrokinesis/sounds/level_2_script_0.node" },
+    { uid = "uid://5nyr1xg88a5k3", path = "res://pe/pyrokinesis/sounds/level_2_script_1.node" },
 ]
 samples = [
-    { uid = "uid://13dppja80c7ki", path = "res://pe/pyrokinesis/sounds/level_2_sample_0.node" },
+    { uid = "uid://4fvrqgbw40caj", path = "res://pe/pyrokinesis/sounds/level_2_sample_0.node" },
 ]
 
 [level_2.from.USA]
@@ -40,21 +40,21 @@ at = [{ stage = 0, file = 50102, slot = "sounds" }]
 sha1 = "b720dbfc84bf0d7b83cde7385eece372dd89b293"
 
 [level_3]
-uid = "uid://1mk2rojcsw81h"
+uid = "uid://6nxk8yb90pv5n"
 template = "sound_bank"
 instruments = [
-    { uid = "uid://1m01mz5z29pt1", path = "res://pe/pyrokinesis/sounds/level_3_instrument_0.node" },
-    { uid = "uid://1swi8cix9i8oh", path = "res://pe/pyrokinesis/sounds/level_3_instrument_1.node" },
+    { uid = "uid://6kwhqbz7bda75", path = "res://pe/pyrokinesis/sounds/level_3_instrument_0.node" },
+    { uid = "uid://7d3cbrk94stbh", path = "res://pe/pyrokinesis/sounds/level_3_instrument_1.node" },
 ]
 scripts = [
-    { uid = "uid://b4dyd2pycoqk", path = "res://pe/pyrokinesis/sounds/level_3_script_0.node" },
-    { uid = "uid://cnf7v12c2emu", path = "res://pe/pyrokinesis/sounds/level_3_script_1.node" },
-    { uid = "uid://14qoagukvwc1s", path = "res://pe/pyrokinesis/sounds/level_3_script_2.node" },
-    { uid = "uid://lbthwm3vndcp", path = "res://pe/pyrokinesis/sounds/level_3_script_3.node" },
+    { uid = "uid://18m5zmqacfkhw", path = "res://pe/pyrokinesis/sounds/level_3_script_0.node" },
+    { uid = "uid://1e6wxg816cpmp", path = "res://pe/pyrokinesis/sounds/level_3_script_1.node" },
+    { uid = "uid://4mtre20bhgd00", path = "res://pe/pyrokinesis/sounds/level_3_script_2.node" },
+    { uid = "uid://2dxbch2kr6vjs", path = "res://pe/pyrokinesis/sounds/level_3_script_3.node" },
 ]
 samples = [
-    { uid = "uid://rhqu4m81fawd", path = "res://pe/pyrokinesis/sounds/level_3_sample_0.node" },
-    { uid = "uid://kq0mw4z754gb", path = "res://pe/pyrokinesis/sounds/level_3_sample_1.node" },
+    { uid = "uid://34e0ns1rf81fd", path = "res://pe/pyrokinesis/sounds/level_3_sample_0.node" },
+    { uid = "uid://2bphw88mxbe6b", path = "res://pe/pyrokinesis/sounds/level_3_sample_1.node" },
 ]
 
 [level_3.from.USA]
@@ -62,102 +62,102 @@ at = [{ stage = 0, file = 50103, slot = "sounds" }]
 sha1 = "22a42a36cf334819c2e78a63d1daf9863dd4a782"
 
 [level_0_script_0]
-uid = "uid://fmwu9ar26noz"
+uid = "uid://1s3ykpf60ravk"
 template = "sound_script"
 instruments = [
-    { uid = "uid://tcoq4lj9qihs", path = "res://pe/pyrokinesis/sounds/level_0_instrument_0.node" },
+    { uid = "uid://3b7ctzefs6190", path = "res://pe/pyrokinesis/sounds/level_0_instrument_0.node" },
 ]
 
 [level_0_script_1]
-uid = "uid://1hztxlbktrm3l"
+uid = "uid://6587tp8spb9d1"
 template = "sound_script"
 instruments = [
-    { uid = "uid://tcoq4lj9qihs", path = "res://pe/pyrokinesis/sounds/level_0_instrument_0.node" },
-    { uid = "uid://164is3k9dxj8f", path = "res://pe/pyrokinesis/sounds/level_0_instrument_1.node" },
+    { uid = "uid://3b7ctzefs6190", path = "res://pe/pyrokinesis/sounds/level_0_instrument_0.node" },
+    { uid = "uid://4swm7xn9w1m4z", path = "res://pe/pyrokinesis/sounds/level_0_instrument_1.node" },
 ]
 
 [level_2_script_0]
-uid = "uid://llp4finhstp1"
+uid = "uid://2exdx1qs3kmjn"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1ghosh8q2jr7i", path = "res://pe/pyrokinesis/sounds/level_2_instrument_0.node" },
+    { uid = "uid://5zrdkvwq3seky", path = "res://pe/pyrokinesis/sounds/level_2_instrument_0.node" },
 ]
 
 [level_2_script_1]
-uid = "uid://1dt3du3jjpobn"
+uid = "uid://5nyr1xg88a5k3"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1ghosh8q2jr7i", path = "res://pe/pyrokinesis/sounds/level_2_instrument_0.node" },
+    { uid = "uid://5zrdkvwq3seky", path = "res://pe/pyrokinesis/sounds/level_2_instrument_0.node" },
 ]
 
 [level_3_script_0]
-uid = "uid://b4dyd2pycoqk"
+uid = "uid://18m5zmqacfkhw"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1m01mz5z29pt1", path = "res://pe/pyrokinesis/sounds/level_3_instrument_0.node" },
+    { uid = "uid://6kwhqbz7bda75", path = "res://pe/pyrokinesis/sounds/level_3_instrument_0.node" },
 ]
 
 [level_3_script_1]
-uid = "uid://cnf7v12c2emu"
+uid = "uid://1e6wxg816cpmp"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1m01mz5z29pt1", path = "res://pe/pyrokinesis/sounds/level_3_instrument_0.node" },
-    { uid = "uid://1swi8cix9i8oh", path = "res://pe/pyrokinesis/sounds/level_3_instrument_1.node" },
+    { uid = "uid://6kwhqbz7bda75", path = "res://pe/pyrokinesis/sounds/level_3_instrument_0.node" },
+    { uid = "uid://7d3cbrk94stbh", path = "res://pe/pyrokinesis/sounds/level_3_instrument_1.node" },
 ]
 
 [level_3_script_2]
-uid = "uid://14qoagukvwc1s"
+uid = "uid://4mtre20bhgd00"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1m01mz5z29pt1", path = "res://pe/pyrokinesis/sounds/level_3_instrument_0.node" },
-    { uid = "uid://1swi8cix9i8oh", path = "res://pe/pyrokinesis/sounds/level_3_instrument_1.node" },
+    { uid = "uid://6kwhqbz7bda75", path = "res://pe/pyrokinesis/sounds/level_3_instrument_0.node" },
+    { uid = "uid://7d3cbrk94stbh", path = "res://pe/pyrokinesis/sounds/level_3_instrument_1.node" },
 ]
 
 [level_3_script_3]
-uid = "uid://lbthwm3vndcp"
+uid = "uid://2dxbch2kr6vjs"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1m01mz5z29pt1", path = "res://pe/pyrokinesis/sounds/level_3_instrument_0.node" },
-    { uid = "uid://1swi8cix9i8oh", path = "res://pe/pyrokinesis/sounds/level_3_instrument_1.node" },
+    { uid = "uid://6kwhqbz7bda75", path = "res://pe/pyrokinesis/sounds/level_3_instrument_0.node" },
+    { uid = "uid://7d3cbrk94stbh", path = "res://pe/pyrokinesis/sounds/level_3_instrument_1.node" },
 ]
 
 [level_0_instrument_0]
-uid = "uid://tcoq4lj9qihs"
+uid = "uid://3b7ctzefs6190"
 template = "instrument"
 samples = [
-    { uid = "uid://1w0rp2njshn8b", path = "res://pe/pyrokinesis/sounds/level_0_sample_0.node" },
+    { uid = "uid://7rfy2r1k60hyv", path = "res://pe/pyrokinesis/sounds/level_0_sample_0.node" },
 ]
 
 [level_0_instrument_1]
-uid = "uid://164is3k9dxj8f"
+uid = "uid://4swm7xn9w1m4z"
 template = "instrument"
 samples = [
-    { uid = "uid://11djgxtufzf0u", path = "res://pe/pyrokinesis/sounds/level_0_sample_1.node" },
+    { uid = "uid://48hcwrcewzvee", path = "res://pe/pyrokinesis/sounds/level_0_sample_1.node" },
 ]
 
 [level_2_instrument_0]
-uid = "uid://1ghosh8q2jr7i"
+uid = "uid://5zrdkvwq3seky"
 template = "instrument"
 samples = [
-    { uid = "uid://13dppja80c7ki", path = "res://pe/pyrokinesis/sounds/level_2_sample_0.node" },
+    { uid = "uid://4fvrqgbw40caj", path = "res://pe/pyrokinesis/sounds/level_2_sample_0.node" },
 ]
 
 [level_3_instrument_0]
-uid = "uid://1m01mz5z29pt1"
+uid = "uid://6kwhqbz7bda75"
 template = "instrument"
 samples = [
-    { uid = "uid://rhqu4m81fawd", path = "res://pe/pyrokinesis/sounds/level_3_sample_0.node" },
+    { uid = "uid://34e0ns1rf81fd", path = "res://pe/pyrokinesis/sounds/level_3_sample_0.node" },
 ]
 
 [level_3_instrument_1]
-uid = "uid://1swi8cix9i8oh"
+uid = "uid://7d3cbrk94stbh"
 template = "instrument"
 samples = [
-    { uid = "uid://kq0mw4z754gb", path = "res://pe/pyrokinesis/sounds/level_3_sample_1.node" },
+    { uid = "uid://2bphw88mxbe6b", path = "res://pe/pyrokinesis/sounds/level_3_sample_1.node" },
 ]
 
 [level_0_sample_0]
-uid = "uid://1w0rp2njshn8b"
+uid = "uid://7rfy2r1k60hyv"
 template = "sound"
 rate = 22050
 
@@ -169,7 +169,7 @@ source = "sound.wav"
 sha1 = "2dd8533236da66dd625842521494eda5640331a4"
 
 [level_0_sample_1]
-uid = "uid://11djgxtufzf0u"
+uid = "uid://48hcwrcewzvee"
 template = "sound"
 rate = 22050
 
@@ -181,7 +181,7 @@ source = "sound.wav"
 sha1 = "fdf8a4de47e0da6e44794109d4bac7c138186f2a"
 
 [level_2_sample_0]
-uid = "uid://13dppja80c7ki"
+uid = "uid://4fvrqgbw40caj"
 template = "sound"
 rate = 22050
 mode = "high"
@@ -194,7 +194,7 @@ source = "sound.wav"
 sha1 = "9f69c3c476f5a3c0ca5b4931938c30c9bc53b2ea"
 
 [level_3_sample_0]
-uid = "uid://rhqu4m81fawd"
+uid = "uid://34e0ns1rf81fd"
 template = "sound"
 rate = 22050
 mode = "high"
@@ -207,7 +207,7 @@ source = "sound.wav"
 sha1 = "f1abf8955654822d9e2d6da1d790708aa4174208"
 
 [level_3_sample_1]
-uid = "uid://kq0mw4z754gb"
+uid = "uid://2bphw88mxbe6b"
 template = "sound"
 rate = 11025
 

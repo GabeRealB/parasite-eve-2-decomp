@@ -1,7 +1,7 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [movie_3]
-uid = "uid://ndjtz3udlxur"
+uid = "uid://2ncs4t42b9wx3"
 template = "movie"
 format = "str"
 
@@ -14,7 +14,7 @@ at = [{ stage = 1, folder = 801, stream = 0 }]
 sha1 = "b0ed996621207cd26baf50ef733de51bb0c59eb2"
 
 [movie_4]
-uid = "uid://qj24lvtb1ab5"
+uid = "uid://30xc8qj6zk6bh"
 template = "movie"
 format = "str"
 
@@ -27,7 +27,7 @@ at = [{ stage = 1, folder = 801, stream = 1 }]
 sha1 = "eb45cfaa1f26c442789a884c5889c3db6e41edf8"
 
 [movie_5]
-uid = "uid://t3xrzfsmbrlo"
+uid = "uid://3aazqr0btknkw"
 template = "movie"
 format = "str"
 
@@ -40,7 +40,7 @@ at = [{ stage = 1, folder = 801, stream = 2 }]
 sha1 = "ccc6bc46d9c71ad3d8ba57db1516695094bd1bee"
 
 [movie_6]
-uid = "uid://szdewprrhcrr"
+uid = "uid://39w59swr14cf7"
 template = "movie"
 format = "str"
 
@@ -53,7 +53,7 @@ at = [{ stage = 1, folder = 801, stream = 3 }]
 sha1 = "861cc0420b450b38dd525ea36f20a330eafc7084"
 
 [movie_7]
-uid = "uid://15thshgdcrkqh"
+uid = "uid://4rrtaq6969gds"
 template = "movie"
 format = "str"
 

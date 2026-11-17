@@ -1,12 +1,12 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [p1_preview]
-uid = "uid://kw45wrn73h3r"
+uid = "uid://2cabhpb35wk2q"
 template = "texture"
-page = { slot = { uid = "uid://1lrk6kmecvss", path = "res://engine/vram/preview_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://05vjnbgymsmfw", path = "res://engine/vram/preview_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [128, 96]
-palettes.default = { slot = { uid = "uid://1r4i1k0syt8ik", path = "res://engine/vram/preview_palette.node" }, at = [0, 0] }
+palettes.default = { slot = { uid = "uid://76kh9x5srr8jw", path = "res://engine/vram/preview_palette.node" }, at = [0, 0] }
 
 [p1_preview.import]
 importer = "pe2.images@ora"
@@ -23,12 +23,12 @@ sha1 = "0102295b5b41e55485d9fa8da7b0894466450ea0"
 palettes = { default = "96a4628df012d3727c80bb23e9f6b99e0e6fa360" }
 
 [p2_preview]
-uid = "uid://gy1i426vbxze"
+uid = "uid://1xx01e9vrzxya"
 template = "texture"
-page = { slot = { uid = "uid://1lrk6kmecvss", path = "res://engine/vram/preview_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://05vjnbgymsmfw", path = "res://engine/vram/preview_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [128, 96]
-palettes.default = { slot = { uid = "uid://1r4i1k0syt8ik", path = "res://engine/vram/preview_palette.node" }, at = [0, 0] }
+palettes.default = { slot = { uid = "uid://76kh9x5srr8jw", path = "res://engine/vram/preview_palette.node" }, at = [0, 0] }
 
 [p2_preview.import]
 importer = "pe2.images@ora"
@@ -45,12 +45,12 @@ sha1 = "34f00f0f59f95283174bc029674b8dd65930da7b"
 palettes = { default = "fd65b768dd2bdb9d111ca12c441fffff75b089cc" }
 
 [preview]
-uid = "uid://8k4q7fl1hxsj"
+uid = "uid://0z8k7s4v8b2jk"
 template = "texture"
-page = { slot = { uid = "uid://1lrk6kmecvss", path = "res://engine/vram/preview_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://05vjnbgymsmfw", path = "res://engine/vram/preview_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [128, 96]
-palettes.default = { slot = { uid = "uid://1r4i1k0syt8ik", path = "res://engine/vram/preview_palette.node" }, at = [0, 0] }
+palettes.default = { slot = { uid = "uid://76kh9x5srr8jw", path = "res://engine/vram/preview_palette.node" }, at = [0, 0] }
 
 [preview.import]
 importer = "pe2.images@ora"
@@ -67,12 +67,12 @@ sha1 = "012aff2fc44aef6499f85b21deecc4956043db5c"
 palettes = { default = "c055642e7a5c4527c60f8fbeb9595f3fcb4f2387" }
 
 [texture]
-uid = "uid://1y2k6zwojc7fd"
+uid = "uid://7zzj2sb1akgws"
 template = "texture"
-page = { slot = { uid = "uid://1gzaw7h5s737g", path = "res://engine/vram/weapon_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://61hkywyc57azw", path = "res://engine/vram/weapon_sheet.node" }, at = [0, 0] }
 mode = "indexed_4bpp"
 size = [256, 64]
-palettes.default = { slot = { uid = "uid://1s46guge2y3r0", path = "res://engine/vram/weapon_palette.node" }, at = [0, 0] }
+palettes.default = { slot = { uid = "uid://7a7csywsya0bw", path = "res://engine/vram/weapon_palette.node" }, at = [0, 0] }
 cells.body = { rect = [0, 0, 256, 64], palette = "default" }
 
 [texture.import]
@@ -90,9 +90,9 @@ sha1 = "4d54c1f98e93b0dda842a5d2b020ecd301c292b0"
 palettes = { default = "d6e378f2f5ada3581b219b44e01f24e8e229f859" }
 
 [aim_enter]
-uid = "uid://1npge0musvu05"
+uid = "uid://6t3z2j8r8sqd5"
 template = "clip"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [aim_enter.from.USA]
 at = [{ stage = 0, file = 10316, slot = "package" }]
@@ -109,9 +109,9 @@ address = 2148704088
 sha1 = "b7e6a4ad379cad3ed13c903d5218ed807d1d0147"
 
 [aim_exit]
-uid = "uid://1sqggbo4kjlss"
+uid = "uid://7cfqqym7xyp8w"
 template = "clip"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [aim_exit.from.USA]
 at = [{ stage = 0, file = 10316, slot = "package" }]
@@ -128,9 +128,9 @@ address = 2148705944
 sha1 = "441ce04b6a8686b1321d8b63cf1269ad7ef35386"
 
 [aim_idle]
-uid = "uid://148keznmwc25t"
+uid = "uid://4jzysja0z3zfh"
 template = "clip"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [aim_idle.from.USA]
 at = [{ stage = 0, file = 10316, slot = "package" }]
@@ -147,9 +147,9 @@ address = 2148693948
 sha1 = "6e36d3ea5fb7a0e65fe723bf0c0551e8fd8383ae"
 
 [fire]
-uid = "uid://14t8qonooepd9"
+uid = "uid://4n339hke7pqzd"
 template = "clip"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [fire.from.USA]
 at = [{ stage = 0, file = 10316, slot = "package" }]
@@ -166,9 +166,9 @@ address = 2148703116
 sha1 = "e1563a3ae7f8782b9aa4317ed1453acc0eebd1e6"
 
 [aim_backward]
-uid = "uid://416if4nywfpg"
+uid = "uid://0eqebpafxydc4"
 template = "clip"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [aim_backward.from.USA]
 at = [{ stage = 0, file = 10316, slot = "package" }]
@@ -185,9 +185,9 @@ address = 2148694424
 sha1 = "f36ada5dd5e4c85306d5814d92c5e70257f75c84"
 
 [reload]
-uid = "uid://1kjprknhxk3ur"
+uid = "uid://6ejkxcsgbesc3"
 template = "clip"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [reload.from.USA]
 at = [{ stage = 0, file = 10316, slot = "package" }]
@@ -204,22 +204,22 @@ address = 2148699176
 sha1 = "d07cbdc28c672688e02dd636fa37f5e7e230c315"
 
 [bank]
-uid = "uid://1p9i0bf8a7qpa"
+uid = "uid://6zsyyh13f377e"
 template = "animation_bank"
-base = { uid = "uid://1r6g09zd1kikf", path = "res://characters/aya/rifle/bank.node" }
-clips.aim_enter = { uid = "uid://1npge0musvu05", path = "res://weapons/m4a1/aim_enter.node" }
-clips.aim_exit = { uid = "uid://1sqggbo4kjlss", path = "res://weapons/m4a1/aim_exit.node" }
-clips.aim_idle = { uid = "uid://148keznmwc25t", path = "res://weapons/m4a1/aim_idle.node" }
-clips.fire = { uid = "uid://14t8qonooepd9", path = "res://weapons/m4a1/fire.node" }
-clips.secondary_fire = { uid = "uid://14t8qonooepd9", path = "res://weapons/m4a1/fire.node" }
-clips.aim_backward = { uid = "uid://416if4nywfpg", path = "res://weapons/m4a1/aim_backward.node" }
-clips.reload = { uid = "uid://1kjprknhxk3ur", path = "res://weapons/m4a1/reload.node" }
-clips.secondary_reload = { uid = "uid://1kjprknhxk3ur", path = "res://weapons/m4a1/reload.node" }
-clips.reload_battle_end = { uid = "uid://1kjprknhxk3ur", path = "res://weapons/m4a1/reload.node" }
+base = { uid = "uid://76sv8d1a53zzz", path = "res://characters/aya/rifle/bank.node" }
+clips.aim_enter = { uid = "uid://6t3z2j8r8sqd5", path = "res://weapons/m4a1/aim_enter.node" }
+clips.aim_exit = { uid = "uid://7cfqqym7xyp8w", path = "res://weapons/m4a1/aim_exit.node" }
+clips.aim_idle = { uid = "uid://4jzysja0z3zfh", path = "res://weapons/m4a1/aim_idle.node" }
+clips.fire = { uid = "uid://4n339hke7pqzd", path = "res://weapons/m4a1/fire.node" }
+clips.secondary_fire = { uid = "uid://4n339hke7pqzd", path = "res://weapons/m4a1/fire.node" }
+clips.aim_backward = { uid = "uid://0eqebpafxydc4", path = "res://weapons/m4a1/aim_backward.node" }
+clips.reload = { uid = "uid://6ejkxcsgbesc3", path = "res://weapons/m4a1/reload.node" }
+clips.secondary_reload = { uid = "uid://6ejkxcsgbesc3", path = "res://weapons/m4a1/reload.node" }
+clips.reload_battle_end = { uid = "uid://6ejkxcsgbesc3", path = "res://weapons/m4a1/reload.node" }
 # What the reload state plays of the weapon's sound bank (gameplay's _playerActorNormalState5), described: each
 # event in turn, at the reload's start (after `delay` ticks) or at the next cue of these bits; the last cue's event
 # again at every cue after.
-sounds = { uid = "uid://129p09uxhuy40", path = "res://weapons/m4a1/sounds/bank.node" }
+sounds = { uid = "uid://4bst4dm981z9g", path = "res://weapons/m4a1/sounds/bank.node" }
 cues.reload = [
     { on = "cue", cue = 3, slot = 3 },
 ]
@@ -230,46 +230,46 @@ cues.reload_battle_end = [
     { on = "cue", cue = 3, slot = 3 },
 ]
 order = [
-    { uid = "uid://uoo3xg8yfqd6", path = "res://characters/aya/idle.node" },
-    { uid = "uid://1s8ozfwpwruki", path = "res://characters/aya/unarmed_walk.node" },
-    { uid = "uid://vwnykcs79i3d", path = "res://characters/aya/turn_left.node" },
-    { uid = "uid://12jqtqkjpe6hn", path = "res://characters/aya/turn_right.node" },
-    { uid = "uid://bl1ghfilnh8s", path = "res://characters/aya/item_use.node" },
-    { uid = "uid://10vf9m8ut8jzs", path = "res://characters/aya/stair_ascent.node" },
-    { uid = "uid://18peocykh6lex", path = "res://characters/aya/stair_descent.node" },
-    { uid = "uid://1cmcyl6q31k4v", path = "res://characters/aya/stair_ascent_finish_odd.node" },
-    { uid = "uid://1hyutnhveo2l7", path = "res://characters/aya/stair_ascent_finish_even.node" },
-    { uid = "uid://ljeipl156tt8", path = "res://characters/aya/parasite_energy_begin_0.node" },
-    { uid = "uid://x8yply922mq2", path = "res://characters/aya/parasite_energy_charge_0.node" },
-    { uid = "uid://wu1n3ibix6jv", path = "res://characters/aya/parasite_energy_cast_0.node" },
-    { uid = "uid://167r0tbwem6b7", path = "res://characters/aya/parasite_energy_begin_1.node" },
-    { uid = "uid://165qrj4dv57l5", path = "res://characters/aya/parasite_energy_charge_1.node" },
-    { uid = "uid://1jcfsl6xtw3fr", path = "res://characters/aya/parasite_energy_cast_1.node" },
-    { uid = "uid://1nrh7yonk4wdi", path = "res://characters/aya/hit_head.node" },
-    { uid = "uid://zspuotz2j143", path = "res://characters/aya/hit_body.node" },
-    { uid = "uid://pw0v00f46jrj", path = "res://characters/aya/death.node" },
-    { uid = "uid://a4uz7oxmvjkk", path = "res://characters/aya/high_health_idle.node" },
-    { uid = "uid://lvtbhelhg0dq", path = "res://characters/aya/low_health_idle.node" },
-    { uid = "uid://rfjp7q1ko41g", path = "res://characters/aya/mid_health_idle.node" },
-    { uid = "uid://a1j0xx9z290l", path = "res://characters/aya/examine_enter.node" },
-    { uid = "uid://ew1m82usbi4p", path = "res://characters/aya/examine_exit.node" },
-    { uid = "uid://ygo680hlki7h", path = "res://characters/aya/parasite_energy_begin_2.node" },
-    { uid = "uid://1kwb8cgel3doe", path = "res://characters/aya/parasite_energy_charge_2.node" },
-    { uid = "uid://9lzv6q4u0mhz", path = "res://characters/aya/parasite_energy_cast_2.node" },
-    { uid = "uid://148keznmwc25t", path = "res://weapons/m4a1/aim_idle.node" },
-    { uid = "uid://416if4nywfpg", path = "res://weapons/m4a1/aim_backward.node" },
-    { uid = "uid://1olweyx96r8n0", path = "res://characters/aya/rifle/aim_forward.node" },
-    { uid = "uid://1kjprknhxk3ur", path = "res://weapons/m4a1/reload.node" },
-    { uid = "uid://14t8qonooepd9", path = "res://weapons/m4a1/fire.node" },
-    { uid = "uid://1npge0musvu05", path = "res://weapons/m4a1/aim_enter.node" },
-    { uid = "uid://1sqggbo4kjlss", path = "res://weapons/m4a1/aim_exit.node" },
-    { uid = "uid://1s5b6ostxg4uw", path = "res://characters/aya/rifle/walk.node" },
-    { uid = "uid://19nip6ec4j8az", path = "res://characters/aya/rifle/backward_walk.node" },
-    { uid = "uid://1wvke1rocik7n", path = "res://characters/aya/rifle/run.node" },
+    { uid = "uid://3g36yb5pg3x9t", path = "res://characters/aya/idle.node" },
+    { uid = "uid://7ap1xap30sdw2", path = "res://characters/aya/unarmed_walk.node" },
+    { uid = "uid://3mj2qw8a97pps", path = "res://characters/aya/turn_left.node" },
+    { uid = "uid://4ctegyqf3kfav", path = "res://characters/aya/turn_right.node" },
+    { uid = "uid://1aa8eq0v4590c", path = "res://characters/aya/item_use.node" },
+    { uid = "uid://46pj9w767731r", path = "res://characters/aya/stair_ascent.node" },
+    { uid = "uid://53a8dqj9kgmq9", path = "res://characters/aya/stair_descent.node" },
+    { uid = "uid://5hkzce5w6mhsf", path = "res://characters/aya/stair_ascent_finish_odd.node" },
+    { uid = "uid://6552fpc8cx78v", path = "res://characters/aya/stair_ascent_finish_even.node" },
+    { uid = "uid://2enzf43v7mdbc", path = "res://characters/aya/parasite_energy_begin_0.node" },
+    { uid = "uid://3sexn8x7j2hca", path = "res://characters/aya/parasite_energy_charge_0.node" },
+    { uid = "uid://3qyfd2rcpxqbb", path = "res://characters/aya/parasite_energy_cast_0.node" },
+    { uid = "uid://4t73s063ym1vk", path = "res://characters/aya/parasite_energy_begin_1.node" },
+    { uid = "uid://4t0k6nh0cd259", path = "res://characters/aya/parasite_energy_charge_1.node" },
+    { uid = "uid://6a62t914nnpk7", path = "res://characters/aya/parasite_energy_cast_1.node" },
+    { uid = "uid://6tah9xd3z3k76", path = "res://characters/aya/hit_head.node" },
+    { uid = "uid://42rw6krm842k3", path = "res://characters/aya/hit_body.node" },
+    { uid = "uid://2yjjjt02skjcf", path = "res://characters/aya/death.node" },
+    { uid = "uid://150t6v4313bpm", path = "res://characters/aya/high_health_idle.node" },
+    { uid = "uid://2fy95629v5aqe", path = "res://characters/aya/low_health_idle.node" },
+    { uid = "uid://346w82p9dsgkm", path = "res://characters/aya/mid_health_idle.node" },
+    { uid = "uid://14nzz308qbc95", path = "res://characters/aya/examine_enter.node" },
+    { uid = "uid://1pcppzyksy949", path = "res://characters/aya/examine_exit.node" },
+    { uid = "uid://3xwvf4rhcbchd", path = "res://characters/aya/parasite_energy_begin_2.node" },
+    { uid = "uid://6fvgv7xtr357y", path = "res://characters/aya/parasite_energy_charge_2.node" },
+    { uid = "uid://133hyfahp7zz7", path = "res://characters/aya/parasite_energy_cast_2.node" },
+    { uid = "uid://4jzysja0z3zfh", path = "res://weapons/m4a1/aim_idle.node" },
+    { uid = "uid://0eqebpafxydc4", path = "res://weapons/m4a1/aim_backward.node" },
+    { uid = "uid://6xdak3x1t0zkw", path = "res://characters/aya/rifle/aim_forward.node" },
+    { uid = "uid://6ejkxcsgbesc3", path = "res://weapons/m4a1/reload.node" },
+    { uid = "uid://4n339hke7pqzd", path = "res://weapons/m4a1/fire.node" },
+    { uid = "uid://6t3z2j8r8sqd5", path = "res://weapons/m4a1/aim_enter.node" },
+    { uid = "uid://7cfqqym7xyp8w", path = "res://weapons/m4a1/aim_exit.node" },
+    { uid = "uid://7ab2b02sfq4cr", path = "res://characters/aya/rifle/walk.node" },
+    { uid = "uid://56s1415ceth6b", path = "res://characters/aya/rifle/backward_walk.node" },
+    { uid = "uid://7vkyav22164pk", path = "res://characters/aya/rifle/run.node" },
 ]
 
 [mesh]
-uid = "uid://1li55movwz7pg"
+uid = "uid://6j2ddpzwp63e4"
 template = "mesh"
 
 [mesh.from.USA]
@@ -291,18 +291,18 @@ material_slots = ["body"]
 sha1 = "7b59d9a3b1da018d43776a50ed198b99372389d8"
 
 [material]
-uid = "uid://1kwxbdlygzobz"
+uid = "uid://6fxgk43xt3kff"
 template = "material"
 shader = "textured"
 surface = "opaque"
 blend = "mix"
-main = { uid = "uid://1y2k6zwojc7fd", path = "res://weapons/m4a1/texture.node", output = "cells/body", query = { palette = "default" } }
+main = { uid = "uid://7zzj2sb1akgws", path = "res://weapons/m4a1/texture.node", output = "cells/body", query = { palette = "default" } }
 
 [model]
-uid = "uid://yv0hi8n9wj9m"
+uid = "uid://3zbdt3nb3s3ma"
 template = "model"
-mesh = { slot = { uid = "uid://1li55movwz7pg", path = "res://weapons/m4a1/mesh.node" } }
-materials.body = { slot = { uid = "uid://1kwxbdlygzobz", path = "res://weapons/m4a1/material.node" } }
+mesh = { slot = { uid = "uid://6j2ddpzwp63e4", path = "res://weapons/m4a1/mesh.node" } }
+materials.body = { slot = { uid = "uid://6fxgk43xt3kff", path = "res://weapons/m4a1/material.node" } }
 
 [model.from.USA]
 at = [{ stage = 0, file = 10316, slot = "package" }]

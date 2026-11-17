@@ -1,13 +1,13 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [folder]
-uid = "uid://6105bk471df6"
+uid = "uid://0p0ntbkw6vw9j"
 template = "folder"
 files = [
-    { name = "base", id = 0, asset = { uid = "uid://1w9ga4afa30vz", path = "res://stages/mine_shelter/rooms/b1_control_room_access_tunnel/files/base.node" } },
-    { name = "view1", id = 1, asset = { uid = "uid://1arejv45t2h45", path = "res://stages/mine_shelter/rooms/b1_control_room_access_tunnel/files/view1.node" } },
-    { name = "view2", id = 2, asset = { uid = "uid://22clr3gtvpkq", path = "res://stages/mine_shelter/rooms/b1_control_room_access_tunnel/files/view2.node" } },
-    { name = "view3", id = 3, asset = { uid = "uid://119krn7642qi", path = "res://stages/mine_shelter/rooms/b1_control_room_access_tunnel/files/view3.node" } },
+    { name = "base", id = 0, asset = { uid = "uid://7sc4bmgmnqb9z", path = "res://stages/mine_shelter/rooms/b1_control_room_access_tunnel/files/base.node" } },
+    { name = "view1", id = 1, asset = { uid = "uid://5athq6cfcyd15", path = "res://stages/mine_shelter/rooms/b1_control_room_access_tunnel/files/view1.node" } },
+    { name = "view2", id = 2, asset = { uid = "uid://07he17b3zp01t", path = "res://stages/mine_shelter/rooms/b1_control_room_access_tunnel/files/view2.node" } },
+    { name = "view3", id = 3, asset = { uid = "uid://03s0f35h1mp6t", path = "res://stages/mine_shelter/rooms/b1_control_room_access_tunnel/files/view3.node" } },
 ]
 
 [folder.from.USA]
@@ -17,16 +17,16 @@ at = [{ stage = 4, folder = 2501 }]
 at = [{ stage = 4, folder = 2501 }]
 
 [image]
-uid = "uid://cxydl57mtus1"
+uid = "uid://1f93brc7sy8rh"
 template = "texture"
-page = { slot = { uid = "uid://2t95olu7p2b1", path = "res://engine/vram/dialogue_glyph_page.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://0a8srtee3zhqd", path = "res://engine/vram/dialogue_glyph_page.node" }, at = [0, 0] }
 mode = "indexed_4bpp"
 size = [32, 16]
-palettes.text_0 = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [0, 2] }
-palettes.text_1 = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [16, 2] }
-palettes.text_2 = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [32, 2] }
-palettes.text_3 = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 2] }
-palettes.plate = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 3] }
+palettes.text_0 = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [0, 2] }
+palettes.text_1 = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [16, 2] }
+palettes.text_2 = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [32, 2] }
+palettes.text_3 = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 2] }
+palettes.plate = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 3] }
 
 [image.import]
 importer = "pe2.images@ora"

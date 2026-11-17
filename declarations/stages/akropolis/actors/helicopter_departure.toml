@@ -1,12 +1,12 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [page_1]
-uid = "uid://1icxa4uwix93a"
+uid = "uid://66jrca7tr8qj6"
 template = "texture"
-page = { slot = { uid = "uid://xi3z21iyfb30", path = "res://engine/vram/room_sprite_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://3tcm2nd97rqyw", path = "res://engine/vram/room_sprite_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [128, 256]
-palettes.default = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 2] }
+palettes.default = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 2] }
 
 [page_1.import]
 importer = "pe2.images@ora"
@@ -23,13 +23,13 @@ sha1 = "d1ad2b7d7759a54b794f42d96453c79bad974cca"
 palettes = { default = "35ada31aaac5e8509ec338d4837edc65dcd0eb2c" }
 
 [page_2_sheet]
-uid = "uid://hfawgrcw7y3l"
+uid = "uid://1zn1pyemkra31"
 template = "texture"
-page = { slot = { uid = "uid://xi3z21iyfb30", path = "res://engine/vram/room_sprite_sheet.node" }, at = [64, 0] }
+page = { slot = { uid = "uid://3tcm2nd97rqyw", path = "res://engine/vram/room_sprite_sheet.node" }, at = [64, 0] }
 mode = "indexed_4bpp"
 size = [256, 256]
-palettes.page_2 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 2] }
-palettes.lamp = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 3] }
+palettes.page_2 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 2] }
+palettes.lamp = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 3] }
 cells.page_2 = { rect = [8, 0, 120, 256], palette = "page_2", mode = "indexed_8bpp" }
 cells.lamp = { rect = [0, 0, 16, 16], palette = "lamp" }
 

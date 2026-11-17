@@ -1,7 +1,7 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [base]
-uid = "uid://wjgrh62bm00w"
+uid = "uid://3pw400q4ycz50"
 template = "file"
 
 [[base.slots]]
@@ -16,7 +16,7 @@ type = "sound_bank"
 name = "dialogue_0_atlas"
 type = "image"
 pages = [
-    { image = { uid = "uid://qr6hps65bhpo", path = "res://stages/shelter_neo_ark/rooms/eve_elevator/dialogue_0_atlas.node" } },
+    { image = { uid = "uid://31qr5wny1pavc", path = "res://stages/shelter_neo_ark/rooms/eve_elevator/dialogue_0_atlas.node" } },
 ]
 
 [[base.slots]]
@@ -26,12 +26,12 @@ type = "package"
 [[base.slots]]
 name = "bundle"
 type = "bundle"
-bundle = { uid = "uid://qnwxrlvmj4c7", path = "res://stages/shelter_neo_ark/rooms/eve_elevator/files/bundle.node" }
+bundle = { uid = "uid://31d4vm1fejqnq", path = "res://stages/shelter_neo_ark/rooms/eve_elevator/files/bundle.node" }
 
 [[base.streams]]
 name = "movie_2"
 type = "movie"
-asset = { uid = "uid://1quzpncgl9joa", path = "res://stages/shelter_neo_ark/rooms/eve_elevator/movies/movie_2.node" }
+asset = { uid = "uid://75mn5dehnsg6t", path = "res://stages/shelter_neo_ark/rooms/eve_elevator/movies/movie_2.node" }
 view = 2
 vram_x = 0
 vram_y = 0
@@ -51,10 +51,10 @@ at = [{ stage = 5, folder = 901, file = 0 }]
 chunks = { dialogue_0_atlas = "c224e093174d24ea54347f79ffaabed632fe64fb" }
 
 [view1]
-uid = "uid://12m0w7bt9hnm1"
+uid = "uid://4d1vdfdrw2fp9"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://1841prjoyaazk", path = "res://stages/shelter_neo_ark/rooms/eve_elevator/views/view1_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://514wt57f4m210", path = "res://stages/shelter_neo_ark/rooms/eve_elevator/views/view1_background.node" } },
 ]
 
 [view1.from.USA]
@@ -64,10 +64,10 @@ at = [{ stage = 5, folder = 901, file = 1 }]
 at = [{ stage = 5, folder = 901, file = 1 }]
 
 [view2]
-uid = "uid://lbwnngi07vej"
+uid = "uid://2dxmgc5th9rnv"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://1t4iekkh0o4ag", path = "res://stages/shelter_neo_ark/rooms/eve_elevator/views/view2_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://7dxc5s9k3ckxr", path = "res://stages/shelter_neo_ark/rooms/eve_elevator/views/view2_background.node" } },
 ]
 
 [view2.from.USA]
@@ -77,10 +77,10 @@ at = [{ stage = 5, folder = 901, file = 2 }]
 at = [{ stage = 5, folder = 901, file = 2 }]
 
 [view3]
-uid = "uid://x1k5ddc82qc4"
+uid = "uid://3rpw7crb71eem"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://1xsml88c7heiz", path = "res://stages/shelter_neo_ark/rooms/eve_elevator/views/view3_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://7yz9vf6vndypb", path = "res://stages/shelter_neo_ark/rooms/eve_elevator/views/view3_background.node" } },
 ]
 
 [view3.from.USA]
@@ -90,10 +90,10 @@ at = [{ stage = 5, folder = 901, file = 3 }]
 at = [{ stage = 5, folder = 901, file = 3 }]
 
 [view4]
-uid = "uid://12elk57r5jzvb"
+uid = "uid://4c9qr72rxcqaq"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://1nzqpp51r4l1s", path = "res://stages/shelter_neo_ark/rooms/eve_elevator/views/view4_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://6v5c0s9xv4wmg", path = "res://stages/shelter_neo_ark/rooms/eve_elevator/views/view4_background.node" } },
 ]
 
 [view4.from.USA]
@@ -103,10 +103,10 @@ at = [{ stage = 5, folder = 901, file = 4 }]
 at = [{ stage = 5, folder = 901, file = 4 }]
 
 [bundle]
-uid = "uid://qnwxrlvmj4c7"
+uid = "uid://31d4vm1fejqnq"
 template = "bundle"
 resources = [
-    { index = 0, type = "dialogue", dialogue = { uid = "uid://ife1zujgwvaq", path = "res://stages/shelter_neo_ark/rooms/eve_elevator/dialogue_0.node" } },
+    { index = 0, type = "dialogue", dialogue = { uid = "uid://23a7qfkx9pgkj", path = "res://stages/shelter_neo_ark/rooms/eve_elevator/dialogue_0.node" } },
 ]
 
 [bundle.from.USA]

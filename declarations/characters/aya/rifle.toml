@@ -1,9 +1,9 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [walk]
-uid = "uid://1s5b6ostxg4uw"
+uid = "uid://7ab2b02sfq4cr"
 template = "clip"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [walk.from.USA]
 at = [{ stage = 0, file = 10312, slot = "package" }]
@@ -20,9 +20,9 @@ address = 2148714600
 sha1 = "3150e507f03b8b118d2ab4f1f9db35d342731941"
 
 [backward_walk]
-uid = "uid://19nip6ec4j8az"
+uid = "uid://56s1415ceth6b"
 template = "clip"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [backward_walk.from.USA]
 at = [{ stage = 0, file = 10312, slot = "package" }]
@@ -39,9 +39,9 @@ address = 2148716832
 sha1 = "423aa1efbd1937b443bd7f3e4b2698b47e03aa88"
 
 [run]
-uid = "uid://1wvke1rocik7n"
+uid = "uid://7vkyav22164pk"
 template = "clip"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [run.from.USA]
 at = [{ stage = 0, file = 10312, slot = "package" }]
@@ -58,9 +58,9 @@ address = 2148718784
 sha1 = "d10233355ec430ee15dba389e1580e0dc2d82fda"
 
 [aim_forward]
-uid = "uid://1olweyx96r8n0"
+uid = "uid://6xdak3x1t0zkw"
 template = "clip"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [aim_forward.from.USA]
 at = [{ stage = 0, file = 10303, slot = "package" }]
@@ -77,10 +77,10 @@ address = 2148699372
 sha1 = "e31299159b8cdd75a74ad1abb0d634a9472d18d1"
 
 [bank]
-uid = "uid://1r6g09zd1kikf"
+uid = "uid://76sv8d1a53zzz"
 template = "animation_bank"
-base = { uid = "uid://2modxwho7cpf", path = "res://characters/aya/bank.node" }
-clips.walk = { uid = "uid://1s5b6ostxg4uw", path = "res://characters/aya/rifle/walk.node" }
-clips.backward_walk = { uid = "uid://19nip6ec4j8az", path = "res://characters/aya/rifle/backward_walk.node" }
-clips.run = { uid = "uid://1wvke1rocik7n", path = "res://characters/aya/rifle/run.node" }
-clips.aim_forward = { uid = "uid://1olweyx96r8n0", path = "res://characters/aya/rifle/aim_forward.node" }
+base = { uid = "uid://09keaqqqwcy0k", path = "res://characters/aya/bank.node" }
+clips.walk = { uid = "uid://7ab2b02sfq4cr", path = "res://characters/aya/rifle/walk.node" }
+clips.backward_walk = { uid = "uid://56s1415ceth6b", path = "res://characters/aya/rifle/backward_walk.node" }
+clips.run = { uid = "uid://7vkyav22164pk", path = "res://characters/aya/rifle/run.node" }
+clips.aim_forward = { uid = "uid://6xdak3x1t0zkw", path = "res://characters/aya/rifle/aim_forward.node" }

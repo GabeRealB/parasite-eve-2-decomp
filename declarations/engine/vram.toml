@@ -1,198 +1,198 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [actor_palettes]
-uid = "uid://m7hcmgasvw3o"
+uid = "uid://2h45jrvrnje24"
 template = "vram_slot"
 rect = [0, 245, 256, 8]
 
 [actor_sheet]
-uid = "uid://w22e86j5tdow"
+uid = "uid://3n3kzg78736wg"
 template = "vram_slot"
 rect = [384, 256, 448, 256]
 
 [character_palette]
-uid = "uid://11pipfqna1uxw"
+uid = "uid://49r9n8w609e74"
 template = "vram_slot"
 rect = [0, 245, 256, 2]
 
 [character_sheet]
-uid = "uid://tifo5i55y0n5"
+uid = "uid://3bt264hfzfw61"
 template = "vram_slot"
 rect = [384, 256, 128, 256]
 
 [credits_font]
-uid = "uid://1t7dq37x7a7u4"
+uid = "uid://7e6pd8q2sr09c"
 template = "vram_slot"
 rect = [896, 256, 64, 256]
 
 [credits_logo_palettes]
-uid = "uid://ikv3llus3jwg"
+uid = "uid://23w0g4r3bbtw0"
 template = "vram_slot"
 rect = [320, 256, 64, 256]
 
 [credits_logos]
-uid = "uid://qnx1brk2em4b"
+uid = "uid://31d54raqdntbv"
 template = "vram_slot"
 rect = [896, 0, 64, 256]
 
 [dialogue_glyph_page]
-uid = "uid://2t95olu7p2b1"
+uid = "uid://0a8srtee3zhqd"
 template = "vram_slot"
 rect = [384, 0, 64, 256]
 
 [dialogue_palettes]
-uid = "uid://lmjscox2t1qy"
+uid = "uid://2f06dfanf750t"
 template = "vram_slot"
 rect = [256, 243, 64, 6]
 
 [effect_palettes]
-uid = "uid://1gp7leszhiipc"
+uid = "uid://60gv9h02d731g"
 template = "vram_slot"
 rect = [0, 261, 320, 11]
 
 [effect_sheet]
-uid = "uid://17nhe5wbc0j3b"
+uid = "uid://4zf3gxjjk8e57"
 template = "vram_slot"
 rect = [512, 0, 384, 256]
 
 [energy_picture]
-uid = "uid://zzgq8eon5b0v"
+uid = "uid://43es8nazfyzgf"
 template = "vram_slot"
 rect = [960, 0, 40, 64]
-within = { uid = "uid://xdefb7sjn2jj", path = "res://engine/vram/preview_picture.node" }
+within = { uid = "uid://3sxanrrzqwzwz", path = "res://engine/vram/preview_picture.node" }
 
 [frame_buffer_0]
-uid = "uid://1ttvas17ru1sp"
+uid = "uid://7gfq88f9gftws"
 template = "vram_slot"
 rect = [0, 0, 320, 240]
 
 [frame_buffer_1]
-uid = "uid://1f7awwy24dswj"
+uid = "uid://5v1sg9848bfwk"
 template = "vram_slot"
 rect = [0, 272, 320, 240]
 
 [glyph_palette_block]
-uid = "uid://1ewtfp0d17dk6"
+uid = "uid://5szqx8wfh0xb6"
 template = "vram_slot"
 rect = [256, 240, 64, 3]
 
 [held_weapon_palette]
-uid = "uid://qemb3djlk7f1"
+uid = "uid://30eyyep638mwd"
 template = "vram_slot"
 rect = [0, 244, 16, 1]
 
 [held_weapon_sheet]
-uid = "uid://7hpx62tky6nk"
+uid = "uid://0vbvrbvegc7hg"
 template = "vram_slot"
 rect = [448, 64, 64, 64]
 
 [map_palettes]
-uid = "uid://fsmv9ev0ri61"
+uid = "uid://1spha49drf45s"
 template = "vram_slot"
 rect = [0, 255, 256, 6]
 borrows = [
-    { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" },
+    { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" },
 ]
 
 [map_sheet]
-uid = "uid://qy0eoildj00s"
+uid = "uid://32dy0p96qthyw"
 template = "vram_slot"
 rect = [896, 0, 128, 256]
 borrows = [
-    { uid = "uid://xi3z21iyfb30", path = "res://engine/vram/room_sprite_sheet.node" },
+    { uid = "uid://3tcm2nd97rqyw", path = "res://engine/vram/room_sprite_sheet.node" },
 ]
 
 [preview_palette]
-uid = "uid://1r4i1k0syt8ik"
+uid = "uid://76kh9x5srr8jw"
 template = "vram_slot"
 rect = [0, 255, 256, 1]
 borrows = [
-    { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" },
+    { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" },
 ]
 
 [preview_picture]
-uid = "uid://xdefb7sjn2jj"
+uid = "uid://3sxanrrzqwzwz"
 template = "vram_slot"
 rect = [960, 0, 64, 96]
-within = { uid = "uid://1lrk6kmecvss", path = "res://engine/vram/preview_sheet.node" }
+within = { uid = "uid://05vjnbgymsmfw", path = "res://engine/vram/preview_sheet.node" }
 
 [preview_sheet]
-uid = "uid://1lrk6kmecvss"
+uid = "uid://05vjnbgymsmfw"
 template = "vram_slot"
 rect = [960, 0, 64, 128]
 borrows = [
-    { uid = "uid://xi3z21iyfb30", path = "res://engine/vram/room_sprite_sheet.node" },
+    { uid = "uid://3tcm2nd97rqyw", path = "res://engine/vram/room_sprite_sheet.node" },
 ]
 
 [room_model_sheet]
-uid = "uid://mlk4og23ganv"
+uid = "uid://2jhwd2y1zhh7v"
 template = "vram_slot"
 rect = [320, 256, 64, 256]
 
 [room_sprite_palettes]
-uid = "uid://rjjf0tst9g36"
+uid = "uid://34kv2yryyfdnj"
 template = "vram_slot"
 rect = [0, 255, 256, 6]
 
 [room_sprite_sheet]
-uid = "uid://xi3z21iyfb30"
+uid = "uid://3tcm2nd97rqyw"
 template = "vram_slot"
 rect = [768, 0, 256, 256]
 
 [screen_palettes]
-uid = "uid://155w90bcvxfkw"
+uid = "uid://4pc643pag1b10"
 template = "vram_slot"
 rect = [0, 255, 256, 6]
 
 [screen_sheet]
-uid = "uid://yjoa5nyt3fs0"
+uid = "uid://3y6kh0fa8y9x0"
 template = "vram_slot"
 rect = [960, 0, 64, 256]
 
 [shared_palettes]
-uid = "uid://wpn0tw2abf5i"
+uid = "uid://3qg5hrnr1hwvp"
 template = "vram_slot"
 rect = [0, 253, 256, 2]
 
 [shared_sheets]
-uid = "uid://1ndxe29dxqbxv"
+uid = "uid://6ryh5vq2q1rzk"
 template = "vram_slot"
 rect = [384, 128, 128, 160]
 
 [tall_preview]
-uid = "uid://11t0an647k29l"
+uid = "uid://4a3m5q033gqvs"
 template = "vram_slot"
 rect = [960, 0, 64, 160]
 borrows = [
-    { uid = "uid://xi3z21iyfb30", path = "res://engine/vram/room_sprite_sheet.node" },
+    { uid = "uid://3tcm2nd97rqyw", path = "res://engine/vram/room_sprite_sheet.node" },
 ]
 
 [title_chrome]
-uid = "uid://1wuaueevtzyud"
+uid = "uid://7vftvvh0kp515"
 template = "vram_slot"
 rect = [768, 256, 128, 256]
 
 [ui_font]
-uid = "uid://1woctxwwnoy2p"
+uid = "uid://7twh3w5nchyc1"
 template = "vram_slot"
 rect = [960, 256, 64, 256]
 
 [ui_palettes]
-uid = "uid://16npji49wkpmr"
+uid = "uid://4vty4afvscrp3"
 template = "vram_slot"
 rect = [0, 240, 256, 3]
 
 [ui_sheet]
-uid = "uid://zlu7juzpqhk1"
+uid = "uid://422hc9djtk831"
 template = "vram_slot"
 rect = [896, 256, 64, 256]
 
 [weapon_palette]
-uid = "uid://1s46guge2y3r0"
+uid = "uid://7a7csywsya0bw"
 template = "vram_slot"
 rect = [0, 243, 320, 1]
 
 [weapon_sheet]
-uid = "uid://1gzaw7h5s737g"
+uid = "uid://61hkywyc57azw"
 template = "vram_slot"
 rect = [448, 0, 64, 64]

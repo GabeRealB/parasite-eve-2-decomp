@@ -1,13 +1,13 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [texture]
-uid = "uid://ia3kabh7feir"
+uid = "uid://22s1w2p8rewj3"
 template = "texture"
-page = { slot = { uid = "uid://tifo5i55y0n5", path = "res://engine/vram/character_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://3bt264hfzfw61", path = "res://engine/vram/character_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [256, 256]
-palettes.default = { slot = { uid = "uid://11pipfqna1uxw", path = "res://engine/vram/character_palette.node" }, at = [0, 0] }
-palettes.default_2 = { slot = { uid = "uid://11pipfqna1uxw", path = "res://engine/vram/character_palette.node" }, at = [0, 1] }
+palettes.default = { slot = { uid = "uid://49r9n8w609e74", path = "res://engine/vram/character_palette.node" }, at = [0, 0] }
+palettes.default_2 = { slot = { uid = "uid://49r9n8w609e74", path = "res://engine/vram/character_palette.node" }, at = [0, 1] }
 cells.page_0 = { rect = [0, 0, 128, 256], palette = "default" }
 cells.page_1 = { rect = [128, 0, 128, 256], palette = "default_2" }
 
@@ -28,11 +28,11 @@ palettes = { default = "b577e8c57e9b10fd96d55de2234ba0b736838650", default_2 = "
 # The stored models: a mesh with its slots filled.
 
 [body]
-uid = "uid://178c1fzlfalk5"
+uid = "uid://4xxxbk2hrtqn5"
 template = "model"
-mesh = { slot = { uid = "uid://1x23myeyxaqlq", path = "res://characters/aya/meshes/body_dryfield.node" } }
-materials.page_1 = { slot = { uid = "uid://19uczqssg3cp1", path = "res://characters/aya/dryfield/materials/page_1.node" } }
-materials.page_0 = { slot = { uid = "uid://j5zz2yowhexx", path = "res://characters/aya/dryfield/materials/page_0.node" } }
+mesh = { slot = { uid = "uid://7w95c7hg3h3he", path = "res://characters/aya/meshes/body_dryfield.node" } }
+materials.page_1 = { slot = { uid = "uid://57f81qhqb38r5", path = "res://characters/aya/dryfield/materials/page_1.node" } }
+materials.page_0 = { slot = { uid = "uid://260mrs84bq1f5", path = "res://characters/aya/dryfield/materials/page_0.node" } }
 
 [body.from.USA]
 at = [{ stage = 0, file = 10300, slot = "package" }]
@@ -51,10 +51,10 @@ symbol = "gAyaDryfieldBodyModel"
 sha1 = "72c36c39a6b3417a796cd7cecb98f3a7362db521"
 
 [hand_left_open]
-uid = "uid://15nmha2hfi98n"
+uid = "uid://4r5rc8ta1fwj7"
 template = "model"
-mesh = { slot = { uid = "uid://10fwi70p8xjv4", path = "res://characters/aya/meshes/hand_left_open_dryfield.node" } }
-materials.page_0 = { slot = { uid = "uid://j5zz2yowhexx", path = "res://characters/aya/dryfield/materials/page_0.node" } }
+mesh = { slot = { uid = "uid://4545e1a9h9bpg", path = "res://characters/aya/meshes/hand_left_open_dryfield.node" } }
+materials.page_0 = { slot = { uid = "uid://260mrs84bq1f5", path = "res://characters/aya/dryfield/materials/page_0.node" } }
 
 [hand_left_open.from.USA]
 at = [{ stage = 0, file = 10300, slot = "package" }]
@@ -73,10 +73,10 @@ symbol = "gAyaDryfieldFirstPairHand0Model"
 sha1 = "ba098eb688250bdab02cb70223812de1551fa1ca"
 
 [hand_right_open]
-uid = "uid://pn0nqlxq7qy1"
+uid = "uid://2xnarvwa59mh9"
 template = "model"
-mesh = { slot = { uid = "uid://14e46fpwxxoj3", path = "res://characters/aya/meshes/hand_right_open_dryfield.node" } }
-materials.page_0 = { slot = { uid = "uid://j5zz2yowhexx", path = "res://characters/aya/dryfield/materials/page_0.node" } }
+mesh = { slot = { uid = "uid://4khzd8r55x2vf", path = "res://characters/aya/meshes/hand_right_open_dryfield.node" } }
+materials.page_0 = { slot = { uid = "uid://260mrs84bq1f5", path = "res://characters/aya/dryfield/materials/page_0.node" } }
 
 [hand_right_open.from.USA]
 at = [{ stage = 0, file = 10300, slot = "package" }]
@@ -95,10 +95,10 @@ symbol = "gAyaDryfieldFirstPairHand1Model"
 sha1 = "83000542d3be709099d65d30e17d6b46ab693377"
 
 [hand_left_closed]
-uid = "uid://13zgdpqtqfmkf"
+uid = "uid://4j2bxggyw5vfz"
 template = "model"
-mesh = { slot = { uid = "uid://157y6p12tuiv3", path = "res://characters/aya/meshes/hand_left_open_mist.node" } }
-materials.page_0 = { slot = { uid = "uid://j5zz2yowhexx", path = "res://characters/aya/dryfield/materials/page_0.node" } }
+mesh = { slot = { uid = "uid://4pjvhdqwt73zz", path = "res://characters/aya/meshes/hand_left_open_mist.node" } }
+materials.page_0 = { slot = { uid = "uid://260mrs84bq1f5", path = "res://characters/aya/dryfield/materials/page_0.node" } }
 
 [hand_left_closed.from.USA]
 at = [{ stage = 0, file = 10300, slot = "package" }]
@@ -117,10 +117,10 @@ symbol = "gAyaDryfieldSecondPairHand0Model"
 sha1 = "82eed07a9357cc828423fe0d5d71e0375ad23a6c"
 
 [hand_right_closed]
-uid = "uid://19ylu10rcv2jz"
+uid = "uid://57x17d4t6jdnf"
 template = "model"
-mesh = { slot = { uid = "uid://tu55n0w44lk4", path = "res://characters/aya/meshes/hand_right_closed_dryfield.node" } }
-materials.page_0 = { slot = { uid = "uid://j5zz2yowhexx", path = "res://characters/aya/dryfield/materials/page_0.node" } }
+mesh = { slot = { uid = "uid://3d02t186cy2h4", path = "res://characters/aya/meshes/hand_right_closed_dryfield.node" } }
+materials.page_0 = { slot = { uid = "uid://260mrs84bq1f5", path = "res://characters/aya/dryfield/materials/page_0.node" } }
 
 [hand_right_closed.from.USA]
 at = [{ stage = 0, file = 10300, slot = "package" }]
@@ -141,7 +141,7 @@ sha1 = "2ac211a85f1fa2016bc44ba0170c75058af28700"
 # The frames the game uploads over the face at run time: stored in the package, palettes those of the head's cell.
 
 [eyes_open]
-uid = "uid://1zmsq0rqx0gu"
+uid = "uid://078kq0tb3f9my"
 template = "texture"
 mode = "indexed_8bpp"
 size = [50, 16]
@@ -163,7 +163,7 @@ size = 800
 sha1 = "8271c0ff3d4761c1462cf026eff6a94ed96d49d7"
 
 [eyes_half_closed]
-uid = "uid://zb8ivzhp5t0w"
+uid = "uid://4103mptsz9bsg"
 template = "texture"
 mode = "indexed_8bpp"
 size = [50, 16]
@@ -185,7 +185,7 @@ size = 800
 sha1 = "640b34187d8851f0a6490baad51aba94d0c28986"
 
 [eyes_closed]
-uid = "uid://klal2y9l8ael"
+uid = "uid://2b7710bhbjzxd"
 template = "texture"
 mode = "indexed_8bpp"
 size = [50, 16]
@@ -207,7 +207,7 @@ size = 800
 sha1 = "25730932ade07e117fe7cde77f48d70f55f655e2"
 
 [mouth_rest]
-uid = "uid://q0c347avmygk"
+uid = "uid://2z0jmpwadnbqm"
 template = "texture"
 mode = "indexed_8bpp"
 size = [28, 20]
@@ -229,7 +229,7 @@ size = 560
 sha1 = "682f7a493078402eadeb8ea6f5889e0553836042"
 
 [mouth_alternate]
-uid = "uid://1pf66u5vaq3ux"
+uid = "uid://70ccac9bj3309"
 template = "texture"
 mode = "indexed_8bpp"
 size = [28, 20]

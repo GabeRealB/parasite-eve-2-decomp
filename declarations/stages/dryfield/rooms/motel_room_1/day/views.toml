@@ -1,7 +1,7 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [view1_background]
-uid = "uid://xrivpmx0mbem"
+uid = "uid://3vb6axg0qb9sy"
 template = "background"
 format = "bs"
 
@@ -17,7 +17,7 @@ at = [{ stage = 2, folder = 1101, file = 1, slot = "background" }, { stage = 3, 
 sha1 = "54b517688e7033f6d5b8f49c0a0e8031da89423b"
 
 [view2_background]
-uid = "uid://1c2if7zep35i8"
+uid = "uid://5fkgvtf0t3qx0"
 template = "background"
 format = "bs"
 
@@ -33,7 +33,7 @@ at = [{ stage = 2, folder = 1101, file = 2, slot = "background" }]
 sha1 = "f98cfacccc1225f672811bf642e82f146d610f11"
 
 [view3_background]
-uid = "uid://1ojh6aojir0wv"
+uid = "uid://6x5ertjxgsetz"
 template = "background"
 format = "bs"
 
@@ -49,7 +49,7 @@ at = [{ stage = 2, folder = 1101, file = 3, slot = "background" }]
 sha1 = "4735fca4ed6f2dbb1ec85a0d40f39e201c8e7092"
 
 [view4_background]
-uid = "uid://rhb1xemu7d2l"
+uid = "uid://34ck3wx40cmzd"
 template = "background"
 format = "bs"
 
@@ -65,7 +65,7 @@ at = [{ stage = 2, folder = 1101, file = 4, slot = "background" }]
 sha1 = "8ac057c90ae27fb73953dc93df68ae9901b4d26c"
 
 [view5_background]
-uid = "uid://4f7cjnhyuam7"
+uid = "uid://0g4zjjszp61sz"
 template = "background"
 format = "bs"
 
@@ -81,7 +81,7 @@ at = [{ stage = 2, folder = 1101, file = 5, slot = "background" }]
 sha1 = "0e2e65b5aca76cc0171f317f74af311cedc75424"
 
 [view6_background]
-uid = "uid://1qodf02x7er21"
+uid = "uid://74z5aesvwwavs"
 template = "background"
 format = "bs"
 
@@ -97,7 +97,7 @@ at = [{ stage = 2, folder = 1101, file = 6, slot = "background" }]
 sha1 = "e8dfa96f78abdb5587477e024afb9ecf2c9af29c"
 
 [view7_background]
-uid = "uid://1uzpqrlh8bwqh"
+uid = "uid://7mqkkvg5gaxks"
 template = "background"
 format = "bs"
 
@@ -113,7 +113,7 @@ at = [{ stage = 2, folder = 1101, file = 7, slot = "background" }]
 sha1 = "e88ced377fdb32ef6de1f6e7017b80d0d982b105"
 
 [view8_background]
-uid = "uid://tk5whl6deyyb"
+uid = "uid://3bzntbhabmfbk"
 template = "background"
 format = "bs"
 
@@ -129,7 +129,7 @@ at = [{ stage = 2, folder = 1101, file = 8, slot = "background" }]
 sha1 = "8dda65a55646cd4c82c54d67c0f3438477ea1d66"
 
 [view9_background]
-uid = "uid://6rgmxej99cav"
+uid = "uid://0rpk63bt8d6w7"
 template = "background"
 format = "bs"
 
@@ -145,12 +145,12 @@ at = [{ stage = 2, folder = 1101, file = 9, slot = "background" }]
 sha1 = "d020e90e4bb8ab757dc0a774ff37974aeb9b97ac"
 
 [view4]
-uid = "uid://tn8p22kam807"
+uid = "uid://3c9nm5d78h307"
 template = "texture"
-page = { slot = { uid = "uid://xi3z21iyfb30", path = "res://engine/vram/room_sprite_sheet.node" }, at = [128, 0] }
+page = { slot = { uid = "uid://3tcm2nd97rqyw", path = "res://engine/vram/room_sprite_sheet.node" }, at = [128, 0] }
 mode = "indexed_8bpp"
 size = [256, 256]
-palettes.row_0 = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
+palettes.row_0 = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
 cells.view4_sprite_0 = { rect = [160, 120, 16, 40], palette = "row_0" }
 cells.view4_sprite_1 = { rect = [216, 240, 16, 16], palette = "row_0" }
 cells.view4_sprite_2 = { rect = [112, 120, 8, 32], palette = "row_0" }
@@ -209,12 +209,12 @@ sha1 = "f6a10cf019493409a68fbe986f59530edc270dff"
 palettes = { row_0 = "76d5484c8fcfa6072f424ac49d267a737fef8f20" }
 
 [view5]
-uid = "uid://3j5u5crqpwpv"
+uid = "uid://0cwxysmarm5z3"
 template = "texture"
-page = { slot = { uid = "uid://xi3z21iyfb30", path = "res://engine/vram/room_sprite_sheet.node" }, at = [64, 0] }
+page = { slot = { uid = "uid://3tcm2nd97rqyw", path = "res://engine/vram/room_sprite_sheet.node" }, at = [64, 0] }
 mode = "indexed_8bpp"
 size = [384, 256]
-palettes.row_0 = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
+palettes.row_0 = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
 cells.view5_sprite_0 = { rect = [256, 160, 40, 40], palette = "row_0" }
 cells.view5_sprite_1 = { rect = [256, 0, 40, 40], palette = "row_0" }
 cells.view5_sprite_2 = { rect = [272, 200, 40, 40], palette = "row_0" }
@@ -316,12 +316,12 @@ sha1 = "9ba8c1b31aa661d30d2524f13dd25ca61f3181d1"
 palettes = { row_0 = "5f12e8735d952651d0b4d69b3bf27a367eef94d0" }
 
 [view6]
-uid = "uid://qk1bjdq5hz4q"
+uid = "uid://310hvd0y26a8t"
 template = "texture"
-page = { slot = { uid = "uid://xi3z21iyfb30", path = "res://engine/vram/room_sprite_sheet.node" }, at = [128, 0] }
+page = { slot = { uid = "uid://3tcm2nd97rqyw", path = "res://engine/vram/room_sprite_sheet.node" }, at = [128, 0] }
 mode = "indexed_8bpp"
 size = [256, 256]
-palettes.row_0 = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
+palettes.row_0 = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
 cells.view6_sprite_0 = { rect = [160, 160, 32, 40], palette = "row_0" }
 cells.view6_sprite_1 = { rect = [160, 120, 32, 40], palette = "row_0" }
 cells.view6_sprite_2 = { rect = [160, 80, 32, 40], palette = "row_0" }
@@ -399,12 +399,12 @@ sha1 = "d2b73cab4f35d4485f4f2c2c6d52a113e692f728"
 palettes = { row_0 = "16f30dbc66e34f0b944f66875b1918a2041e9cfd" }
 
 [view7]
-uid = "uid://6n69ufxr33ee"
+uid = "uid://0r8nkthkz7gqp"
 template = "texture"
-page = { slot = { uid = "uid://xi3z21iyfb30", path = "res://engine/vram/room_sprite_sheet.node" }, at = [192, 0] }
+page = { slot = { uid = "uid://3tcm2nd97rqyw", path = "res://engine/vram/room_sprite_sheet.node" }, at = [192, 0] }
 mode = "indexed_8bpp"
 size = [128, 256]
-palettes.row_0 = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
+palettes.row_0 = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
 cells.view7_sprite_0 = { rect = [88, 192, 8, 8], palette = "row_0" }
 cells.view7_sprite_1 = { rect = [40, 24, 24, 24], palette = "row_0" }
 cells.view7_sprite_2 = { rect = [40, 48, 24, 24], palette = "row_0" }
@@ -450,12 +450,12 @@ sha1 = "3edf201ba4a317c55c57d3a91b6002c5ce6e3ce0"
 palettes = { row_0 = "bbe95a85261022d9a36b9ca8519c54b8708e76f5" }
 
 [view8]
-uid = "uid://1pc5krbv8x2ok"
+uid = "uid://702jsyvx0sqym"
 template = "texture"
-page = { slot = { uid = "uid://xi3z21iyfb30", path = "res://engine/vram/room_sprite_sheet.node" }, at = [128, 0] }
+page = { slot = { uid = "uid://3tcm2nd97rqyw", path = "res://engine/vram/room_sprite_sheet.node" }, at = [128, 0] }
 mode = "indexed_8bpp"
 size = [256, 256]
-palettes.row_0 = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
+palettes.row_0 = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
 cells.view8_sprite_0 = { rect = [64, 24, 8, 8], palette = "row_0" }
 cells.view8_sprite_1 = { rect = [64, 32, 8, 8], palette = "row_0" }
 cells.view8_sprite_2 = { rect = [64, 144, 8, 8], palette = "row_0" }
@@ -583,13 +583,13 @@ sha1 = "0b4139976a8439d6af468d25e4da30a781cf86e2"
 palettes = { row_0 = "830a5dc2b6623a8c1a766062c67fd24913dc755c" }
 
 [view9]
-uid = "uid://1mavnh9gq6hu1"
+uid = "uid://6mzqg8xa1c2e9"
 template = "texture"
-page = { slot = { uid = "uid://xi3z21iyfb30", path = "res://engine/vram/room_sprite_sheet.node" }, at = [128, 0] }
+page = { slot = { uid = "uid://3tcm2nd97rqyw", path = "res://engine/vram/room_sprite_sheet.node" }, at = [128, 0] }
 mode = "indexed_8bpp"
 size = [256, 256]
-palettes.row_0 = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
-palettes.row_1 = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 1] }
+palettes.row_0 = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
+palettes.row_1 = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 1] }
 cells.view9_sprite_0 = { rect = [216, 192, 8, 8], palette = "row_0" }
 cells.view9_sprite_1 = { rect = [208, 104, 8, 8], palette = "row_0" }
 cells.view9_sprite_2 = { rect = [120, 128, 32, 24], palette = "row_0" }

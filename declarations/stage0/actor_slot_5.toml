@@ -1,7 +1,7 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [brahman_package]
-uid = "uid://16artf8nc6ghx"
+uid = "uid://4tgxt5qzp8885"
 template = "file"
 
 [[brahman_package.slots]]
@@ -12,46 +12,46 @@ type = "sound_bank"
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://2xhzgcx754dx", path = "res://enemies/brahman/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://2xhzgcx754dx", path = "res://enemies/brahman/texture.node", output = "palettes/default_2" } },
+    { palette = { uid = "uid://0apjx5xknbw3n", path = "res://enemies/brahman/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://0apjx5xknbw3n", path = "res://enemies/brahman/texture.node", output = "palettes/default_2" } },
 ]
 
 [[brahman_package.slots]]
 name = "palette_2"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://2xhzgcx754dx", path = "res://enemies/brahman/texture.node", output = "palettes/default_3" } },
+    { palette = { uid = "uid://0apjx5xknbw3n", path = "res://enemies/brahman/texture.node", output = "palettes/default_3" } },
 ]
 
 [[brahman_package.slots]]
 name = "palette_3"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://2xhzgcx754dx", path = "res://enemies/brahman/texture.node", output = "palettes/default_4" } },
-    { palette = { uid = "uid://2xhzgcx754dx", path = "res://enemies/brahman/texture.node", output = "palettes/default_5" } },
+    { palette = { uid = "uid://0apjx5xknbw3n", path = "res://enemies/brahman/texture.node", output = "palettes/default_4" } },
+    { palette = { uid = "uid://0apjx5xknbw3n", path = "res://enemies/brahman/texture.node", output = "palettes/default_5" } },
 ]
 
 [[brahman_package.slots]]
 name = "palette_4"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://2xhzgcx754dx", path = "res://enemies/brahman/texture.node", output = "palettes/default_6" } },
-    { palette = { uid = "uid://13qasu9h06zf7", path = "res://enemies/brahman/texture_2.node", output = "palettes/default" } },
+    { palette = { uid = "uid://0apjx5xknbw3n", path = "res://enemies/brahman/texture.node", output = "palettes/default_6" } },
+    { palette = { uid = "uid://4h4mjsrmf1v6k", path = "res://enemies/brahman/texture_2.node", output = "palettes/default" } },
 ]
-upload = { slot = { uid = "uid://m7hcmgasvw3o", path = "res://engine/vram/actor_palettes.node" }, at = [0, 5], size = [256, 3] }
+upload = { slot = { uid = "uid://2h45jrvrnje24", path = "res://engine/vram/actor_palettes.node" }, at = [0, 5], size = [256, 3] }
 
 [[brahman_package.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://2xhzgcx754dx", path = "res://enemies/brahman/texture.node" } },
+    { image = { uid = "uid://0apjx5xknbw3n", path = "res://enemies/brahman/texture.node" } },
 ]
 
 [[brahman_package.slots]]
 name = "image_2"
 type = "image"
 pages = [
-    { image = { uid = "uid://13qasu9h06zf7", path = "res://enemies/brahman/texture_2.node" } },
+    { image = { uid = "uid://4h4mjsrmf1v6k", path = "res://enemies/brahman/texture_2.node" } },
 ]
 page_slots = 2
 
@@ -68,7 +68,7 @@ at = [{ stage = 0, file = 503500 }]
 chunks = { palette = "0c9359adefd01a71482e7f176cd9213bf800789b", palette_2 = "2406240e63a12dcd49de6c9dcf50fb505173594e", palette_3 = "50203b1ab519e0e1c91fa722ae09bcdf6c8ba58f", palette_4 = "4a14c2508e7af9298f86b5dfb67b8fe535f11ea2", image = "8fc631fd4929ce84f4e46fb99633bb3d2eefe1d1", image_2 = "5cf7bec18828c2d4678c53cef3b669f0c8ebeaf1" }
 
 [no_9_golem_package_akropolis]
-uid = "uid://wsunjw1yuekn"
+uid = "uid://3qtkaddg4ett7"
 template = "file"
 
 [[no_9_golem_package_akropolis.slots]]
@@ -79,22 +79,22 @@ type = "sound_bank"
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://8k02somh1ij1", path = "res://enemies/golem/no_9/texture_akropolis.node", output = "palettes/default" } },
-    { palette = { uid = "uid://8k02somh1ij1", path = "res://enemies/golem/no_9/texture_akropolis.node", output = "palettes/default_2" } },
+    { palette = { uid = "uid://0z85t7yrfjq8d", path = "res://enemies/golem/no_9/texture_akropolis.node", output = "palettes/default" } },
+    { palette = { uid = "uid://0z85t7yrfjq8d", path = "res://enemies/golem/no_9/texture_akropolis.node", output = "palettes/default_2" } },
 ]
 
 [[no_9_golem_package_akropolis.slots]]
 name = "palette_2"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://8k02somh1ij1", path = "res://enemies/golem/no_9/texture_akropolis.node", output = "palettes/default_3" } },
+    { palette = { uid = "uid://0z85t7yrfjq8d", path = "res://enemies/golem/no_9/texture_akropolis.node", output = "palettes/default_3" } },
 ]
 
 [[no_9_golem_package_akropolis.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://8k02somh1ij1", path = "res://enemies/golem/no_9/texture_akropolis.node" } },
+    { image = { uid = "uid://0z85t7yrfjq8d", path = "res://enemies/golem/no_9/texture_akropolis.node" } },
 ]
 page_slots = 6
 
@@ -111,22 +111,22 @@ at = [{ stage = 0, file = 510900 }]
 chunks = { palette = "cf9959f2952722bf78513b1393525cbec4f57018", palette_2 = "2af25ad0cce4b9b82f813b5f13fd6f8067607e0b", image = "cac88a65c67965fbf6c3b79113936088db6d3d53" }
 
 [akropolis_helicopter_landing_pad_helicopter_departure]
-uid = "uid://14b78coep5ik2"
+uid = "uid://4k8gfgqeg47hj"
 template = "file"
 
 [[akropolis_helicopter_landing_pad_helicopter_departure.slots]]
 name = "bloodied_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://bra2qtgfsf8a", path = "res://characters/rupert/bloodied_texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://bra2qtgfsf8a", path = "res://characters/rupert/bloodied_texture.node", output = "palettes/default_2" } },
+    { palette = { uid = "uid://1aygta9xx0ert", path = "res://characters/rupert/bloodied_texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://1aygta9xx0ert", path = "res://characters/rupert/bloodied_texture.node", output = "palettes/default_2" } },
 ]
 
 [[akropolis_helicopter_landing_pad_helicopter_departure.slots]]
 name = "bloodied_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://bra2qtgfsf8a", path = "res://characters/rupert/bloodied_texture.node" } },
+    { image = { uid = "uid://1aygta9xx0ert", path = "res://characters/rupert/bloodied_texture.node" } },
 ]
 page_slots = 6
 
@@ -134,14 +134,14 @@ page_slots = 6
 name = "mongoose_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1qigsottx2pbg", path = "res://characters/rupert/mongoose_texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://74bzk4nkmp4dc", path = "res://characters/rupert/mongoose_texture.node", output = "palettes/default" } },
 ]
 
 [[akropolis_helicopter_landing_pad_helicopter_departure.slots]]
 name = "mongoose_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1qigsottx2pbg", path = "res://characters/rupert/mongoose_texture.node" } },
+    { image = { uid = "uid://74bzk4nkmp4dc", path = "res://characters/rupert/mongoose_texture.node" } },
 ]
 
 [[akropolis_helicopter_landing_pad_helicopter_departure.slots]]
@@ -157,7 +157,7 @@ at = [{ stage = 0, file = 511000 }]
 chunks = { mongoose_palette = "8f6157892c27b8ef032406255fd0db63ca76498a", mongoose_image = "ad4daeeed4b3a4d7b93d1a9ccfeb840d4b050a04", bloodied_palette = "f204981b9e88c3f37270d0f3c97480bada0e97a4", bloodied_image = "fce42cdf1e6d9352880eedc51205251b10684fb1" }
 
 [no_9_golem_package_dryfield]
-uid = "uid://1xa46m5j0disl"
+uid = "uid://7x368qcz4x735"
 template = "file"
 
 [[no_9_golem_package_dryfield.slots]]
@@ -168,22 +168,22 @@ type = "sound_bank"
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1hsffgjk201ux", path = "res://enemies/golem/no_9/texture_dryfield.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1hsffgjk201ux", path = "res://enemies/golem/no_9/texture_dryfield.node", output = "palettes/default_2" } },
+    { palette = { uid = "uid://64g6j7054ajv9", path = "res://enemies/golem/no_9/texture_dryfield.node", output = "palettes/default" } },
+    { palette = { uid = "uid://64g6j7054ajv9", path = "res://enemies/golem/no_9/texture_dryfield.node", output = "palettes/default_2" } },
 ]
 
 [[no_9_golem_package_dryfield.slots]]
 name = "palette_2"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1hsffgjk201ux", path = "res://enemies/golem/no_9/texture_dryfield.node", output = "palettes/default_3" } },
+    { palette = { uid = "uid://64g6j7054ajv9", path = "res://enemies/golem/no_9/texture_dryfield.node", output = "palettes/default_3" } },
 ]
 
 [[no_9_golem_package_dryfield.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1hsffgjk201ux", path = "res://enemies/golem/no_9/texture_dryfield.node" } },
+    { image = { uid = "uid://64g6j7054ajv9", path = "res://enemies/golem/no_9/texture_dryfield.node" } },
 ]
 page_slots = 6
 
@@ -200,22 +200,22 @@ at = [{ stage = 0, file = 521100 }]
 chunks = { palette = "6807da259f0902b8c8c91c65ca8d47b530d7a6ea", palette_2 = "e4e29496800573db7db990426c4145198368e756", image = "1e8ccf9275d5dae9c7bbab09c60a6b06acee1e98" }
 
 [actor_521200]
-uid = "uid://1q6jsaomc5fhf"
+uid = "uid://7359855tw30d3"
 template = "file"
 
 [[actor_521200.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ptqiaeaua165", path = "res://characters/anmc_woman_3/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ptqiaeaua165", path = "res://characters/anmc_woman_3/texture.node", output = "palettes/default_2" } },
+    { palette = { uid = "uid://71vnrq587vjkd", path = "res://characters/anmc_woman_3/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://71vnrq587vjkd", path = "res://characters/anmc_woman_3/texture.node", output = "palettes/default_2" } },
 ]
 
 [[actor_521200.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ptqiaeaua165", path = "res://characters/anmc_woman_3/texture.node" } },
+    { image = { uid = "uid://71vnrq587vjkd", path = "res://characters/anmc_woman_3/texture.node" } },
 ]
 
 [actor_521200.from.USA]
@@ -227,22 +227,22 @@ at = [{ stage = 0, file = 521200 }]
 chunks = { image = "fc957a8e7bd0312e97379ca4076177225f94abc6", palette = "cccfc15384841cae668df887d06d97dccbcc3773" }
 
 [dryfield_night_r08_eve_and_golems]
-uid = "uid://lasohtbk0qyh"
+uid = "uid://2dt13t22fae3s"
 template = "file"
 
 [[dryfield_night_r08_eve_and_golems.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://azv42w04vfqd", path = "res://characters/eve/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://azv42w04vfqd", path = "res://characters/eve/texture.node", output = "palettes/default_2" } },
+    { palette = { uid = "uid://185fy9bz2psb5", path = "res://characters/eve/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://185fy9bz2psb5", path = "res://characters/eve/texture.node", output = "palettes/default_2" } },
 ]
 
 [[dryfield_night_r08_eve_and_golems.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://azv42w04vfqd", path = "res://characters/eve/texture.node" } },
+    { image = { uid = "uid://185fy9bz2psb5", path = "res://characters/eve/texture.node" } },
 ]
 page_slots = 6
 
@@ -259,30 +259,30 @@ at = [{ stage = 0, file = 535700 }]
 chunks = { palette = "4e494b2511ab103b260a8156e5ca06e474c45213", image = "7393230cffdcfd32f2db49059471144571c4712b" }
 
 [pawn_palette]
-uid = "uid://1badneqpqjyk4"
+uid = "uid://5cr5fsrt5scxm"
 template = "file"
 
 [[pawn_palette.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://ehnqae93y99d", path = "res://enemies/golem/pawn/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://ehnqae93y99d", path = "res://enemies/golem/pawn/texture.node", output = "palettes/default_2" } },
+    { palette = { uid = "uid://1mxztnnh5rtk1", path = "res://enemies/golem/pawn/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://1mxztnnh5rtk1", path = "res://enemies/golem/pawn/texture.node", output = "palettes/default_2" } },
 ]
 
 [[pawn_palette.slots]]
 name = "golem_weapons_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://ehnqae93y99d", path = "res://enemies/golem/pawn/texture.node", output = "palettes/default_3" } },
-    { palette = { uid = "uid://bjnrctykk5po", path = "res://enemies/golem/rook/texture.node", output = "palettes/default_3" } },
+    { palette = { uid = "uid://1mxztnnh5rtk1", path = "res://enemies/golem/pawn/texture.node", output = "palettes/default_3" } },
+    { palette = { uid = "uid://1a5s06g6az1fc", path = "res://enemies/golem/rook/texture.node", output = "palettes/default_3" } },
 ]
 
 [[pawn_palette.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://ehnqae93y99d", path = "res://enemies/golem/pawn/texture.node" } },
+    { image = { uid = "uid://1mxztnnh5rtk1", path = "res://enemies/golem/pawn/texture.node" } },
 ]
 page_slots = 6
 
@@ -295,7 +295,7 @@ at = [{ stage = 0, file = 535800 }]
 chunks = { palette = "cc227a9fda0cadf16345e38159daf7fcf87fe34d", golem_weapons_palette = "e686ea27e93433b96e36c9b6f81986045bf1c4a5", image = "751a95ddd03c5580e9fa5e1f7aa169bd2e22972a" }
 
 [actor_548100]
-uid = "uid://tj9xp7etjuxu"
+uid = "uid://3bwshny26t232"
 template = "file"
 slots = [
     { name = "actor_548100", type = "package" },
@@ -308,7 +308,7 @@ at = [{ stage = 0, file = 548100 }]
 at = [{ stage = 0, file = 548100 }]
 
 [shelter_b1_pod_service_gantry_no_9]
-uid = "uid://ivctuzqdkr4d"
+uid = "uid://24y2tbbsvgjtd"
 template = "file"
 
 [[shelter_b1_pod_service_gantry_no_9.slots]]
@@ -319,22 +319,22 @@ type = "sound_bank"
 name = "palette_dryfield"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1hsffgjk201ux", path = "res://enemies/golem/no_9/texture_dryfield.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1hsffgjk201ux", path = "res://enemies/golem/no_9/texture_dryfield.node", output = "palettes/default_2" } },
+    { palette = { uid = "uid://64g6j7054ajv9", path = "res://enemies/golem/no_9/texture_dryfield.node", output = "palettes/default" } },
+    { palette = { uid = "uid://64g6j7054ajv9", path = "res://enemies/golem/no_9/texture_dryfield.node", output = "palettes/default_2" } },
 ]
 
 [[shelter_b1_pod_service_gantry_no_9.slots]]
 name = "palette_dryfield_2"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1hsffgjk201ux", path = "res://enemies/golem/no_9/texture_dryfield.node", output = "palettes/default_3" } },
+    { palette = { uid = "uid://64g6j7054ajv9", path = "res://enemies/golem/no_9/texture_dryfield.node", output = "palettes/default_3" } },
 ]
 
 [[shelter_b1_pod_service_gantry_no_9.slots]]
 name = "image_dryfield"
 type = "image"
 pages = [
-    { image = { uid = "uid://1hsffgjk201ux", path = "res://enemies/golem/no_9/texture_dryfield.node" } },
+    { image = { uid = "uid://64g6j7054ajv9", path = "res://enemies/golem/no_9/texture_dryfield.node" } },
 ]
 page_slots = 6
 

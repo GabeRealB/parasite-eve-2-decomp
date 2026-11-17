@@ -2,22 +2,22 @@
 # under the first bank binding it (tools/config/editor/sounds.py).
 
 [bank]
-uid = "uid://cft4vbjjc33z"
+uid = "uid://1de5rxv5s2adz"
 template = "sound_bank"
 instruments = [
-    { uid = "uid://5ww8s64gjbwq", path = "res://weapons/m93r/sounds/instrument_0.node" },
+    { uid = "uid://0nkawqtda7gra", path = "res://weapons/m93r/sounds/instrument_0.node" },
 ]
 scripts = [
-    { uid = "uid://4hgw9eeiqzld", path = "res://weapons/m93r/sounds/script_0.node" },
-    { uid = "uid://1595jcbtxs2b", path = "res://weapons/m93r/sounds/script_1.node" },
-    { uid = "uid://rb5yihad1d46", path = "res://weapons/m93r/sounds/script_2.node" },
-    { uid = "uid://lg1vteqv84rb", path = "res://weapons/m93r/sounds/script_3.node" },
+    { uid = "uid://0gcaz00g0h85h", path = "res://weapons/m93r/sounds/script_0.node" },
+    { uid = "uid://045yx1gr31nak", path = "res://weapons/m93r/sounds/script_1.node" },
+    { uid = "uid://33rmxraxpy7d6", path = "res://weapons/m93r/sounds/script_2.node" },
+    { uid = "uid://2eb386c1bg48q", path = "res://weapons/m93r/sounds/script_3.node" },
 ]
 samples = [
-    { uid = "uid://v4ixzkiiiyv0", path = "res://weapons/m249/sounds/sample_0.node" },
-    { uid = "uid://10tj7l2ty0hd6", path = "res://weapons/m93r/sounds/sample_1.node" },
-    { uid = "uid://1klnt3uelfaku", path = "res://weapons/m93r/sounds/sample_2.node" },
-    { uid = "uid://1uk7wda6isa4n", path = "res://weapons/m93r/sounds/sample_3.node" },
+    { uid = "uid://3hppnbwzz6pqw", path = "res://weapons/m249/sounds/sample_0.node" },
+    { uid = "uid://46gdvm1syhbfa", path = "res://weapons/m93r/sounds/sample_1.node" },
+    { uid = "uid://6ery33h583c2e", path = "res://weapons/m93r/sounds/sample_2.node" },
+    { uid = "uid://7k59cr4w1tb27", path = "res://weapons/m93r/sounds/sample_3.node" },
 ]
 
 [bank.from.USA]
@@ -25,45 +25,45 @@ at = [{ stage = 0, file = 10302, slot = "sounds" }]
 sha1 = "92ff39f0b183a60d2c4b2e60461e251c8ac790ae"
 
 [script_0]
-uid = "uid://4hgw9eeiqzld"
+uid = "uid://0gcaz00g0h85h"
 template = "sound_script"
 instruments = [
-    { uid = "uid://5ww8s64gjbwq", path = "res://weapons/m93r/sounds/instrument_0.node" },
+    { uid = "uid://0nkawqtda7gra", path = "res://weapons/m93r/sounds/instrument_0.node" },
 ]
 
 [script_1]
-uid = "uid://1595jcbtxs2b"
+uid = "uid://045yx1gr31nak"
 template = "sound_script"
 instruments = [
-    { uid = "uid://5ww8s64gjbwq", path = "res://weapons/m93r/sounds/instrument_0.node" },
+    { uid = "uid://0nkawqtda7gra", path = "res://weapons/m93r/sounds/instrument_0.node" },
 ]
 
 [script_2]
-uid = "uid://rb5yihad1d46"
+uid = "uid://33rmxraxpy7d6"
 template = "sound_script"
 instruments = [
-    { uid = "uid://5ww8s64gjbwq", path = "res://weapons/m93r/sounds/instrument_0.node" },
+    { uid = "uid://0nkawqtda7gra", path = "res://weapons/m93r/sounds/instrument_0.node" },
 ]
 
 [script_3]
-uid = "uid://lg1vteqv84rb"
+uid = "uid://2eb386c1bg48q"
 template = "sound_script"
 instruments = [
-    { uid = "uid://5ww8s64gjbwq", path = "res://weapons/m93r/sounds/instrument_0.node" },
+    { uid = "uid://0nkawqtda7gra", path = "res://weapons/m93r/sounds/instrument_0.node" },
 ]
 
 [instrument_0]
-uid = "uid://5ww8s64gjbwq"
+uid = "uid://0nkawqtda7gra"
 template = "instrument"
 samples = [
-    { uid = "uid://v4ixzkiiiyv0", path = "res://weapons/m249/sounds/sample_0.node" },
-    { uid = "uid://10tj7l2ty0hd6", path = "res://weapons/m93r/sounds/sample_1.node" },
-    { uid = "uid://1klnt3uelfaku", path = "res://weapons/m93r/sounds/sample_2.node" },
-    { uid = "uid://1uk7wda6isa4n", path = "res://weapons/m93r/sounds/sample_3.node" },
+    { uid = "uid://3hppnbwzz6pqw", path = "res://weapons/m249/sounds/sample_0.node" },
+    { uid = "uid://46gdvm1syhbfa", path = "res://weapons/m93r/sounds/sample_1.node" },
+    { uid = "uid://6ery33h583c2e", path = "res://weapons/m93r/sounds/sample_2.node" },
+    { uid = "uid://7k59cr4w1tb27", path = "res://weapons/m93r/sounds/sample_3.node" },
 ]
 
 [sample_1]
-uid = "uid://10tj7l2ty0hd6"
+uid = "uid://46gdvm1syhbfa"
 template = "sound"
 rate = 44100
 mode = "high"
@@ -76,7 +76,7 @@ source = "sound.wav"
 sha1 = "4c2761401f85a8fc2610abaa7e74192d5f5b2e2e"
 
 [sample_2]
-uid = "uid://1klnt3uelfaku"
+uid = "uid://6ery33h583c2e"
 template = "sound"
 rate = 44100
 mode = "high"
@@ -89,7 +89,7 @@ source = "sound.wav"
 sha1 = "215a7f449ece033529139101758c5806404f6b31"
 
 [sample_3]
-uid = "uid://1uk7wda6isa4n"
+uid = "uid://7k59cr4w1tb27"
 template = "sound"
 rate = 22050
 mode = "high"

@@ -1,7 +1,7 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [view1_background]
-uid = "uid://m8xbd72hrei9"
+uid = "uid://2h8vjpd0ywash"
 template = "background"
 format = "bs"
 
@@ -17,7 +17,7 @@ at = [{ stage = 4, folder = 3701, file = 1, slot = "background" }, { stage = 5, 
 sha1 = "e2c97b823b53c3fe1e295f85e124587206cbd55d"
 
 [view2_background]
-uid = "uid://zt0o774y17s6"
+uid = "uid://42sve0hawfzx6"
 template = "background"
 format = "bs"
 
@@ -33,7 +33,7 @@ at = [{ stage = 5, folder = 301, file = 2, slot = "background" }]
 sha1 = "83672fb1753749b00fd43ad21e6c91abea522bd6"
 
 [view3_background]
-uid = "uid://1uyqqxzxnflgi"
+uid = "uid://7mmekdnhyy9b2"
 template = "background"
 format = "bs"
 
@@ -49,12 +49,12 @@ at = [{ stage = 5, folder = 301, file = 3, slot = "background" }]
 sha1 = "cc43184d1db0b1d7f87eb03c51c33c7523d6c21a"
 
 [view3]
-uid = "uid://iwyl4g1m6nw6"
+uid = "uid://2539h9e3dme3p"
 template = "texture"
-page = { slot = { uid = "uid://xi3z21iyfb30", path = "res://engine/vram/room_sprite_sheet.node" }, at = [192, 0] }
+page = { slot = { uid = "uid://3tcm2nd97rqyw", path = "res://engine/vram/room_sprite_sheet.node" }, at = [192, 0] }
 mode = "indexed_8bpp"
 size = [128, 160]
-palettes.row_0 = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
+palettes.row_0 = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
 cells.view3_sprite_0 = { rect = [120, 152, 8, 8], palette = "row_0" }
 cells.view3_sprite_1 = { rect = [72, 144, 56, 8], palette = "row_0" }
 cells.view3_sprite_2 = { rect = [64, 112, 64, 16], palette = "row_0" }

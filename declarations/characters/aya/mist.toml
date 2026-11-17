@@ -1,13 +1,13 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [texture]
-uid = "uid://cpbbcp5we1s4"
+uid = "uid://1ed1fg54kvs44"
 template = "texture"
-page = { slot = { uid = "uid://tifo5i55y0n5", path = "res://engine/vram/character_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://3bt264hfzfw61", path = "res://engine/vram/character_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [256, 256]
-palettes.default = { slot = { uid = "uid://11pipfqna1uxw", path = "res://engine/vram/character_palette.node" }, at = [0, 0] }
-palettes.default_2 = { slot = { uid = "uid://11pipfqna1uxw", path = "res://engine/vram/character_palette.node" }, at = [0, 1] }
+palettes.default = { slot = { uid = "uid://49r9n8w609e74", path = "res://engine/vram/character_palette.node" }, at = [0, 0] }
+palettes.default_2 = { slot = { uid = "uid://49r9n8w609e74", path = "res://engine/vram/character_palette.node" }, at = [0, 1] }
 cells.page_0 = { rect = [0, 0, 128, 256], palette = "default" }
 cells.page_1 = { rect = [128, 0, 128, 256], palette = "default_2" }
 
@@ -28,11 +28,11 @@ palettes = { default = "161ab89296b46a476391b8eacb7408c55dde0760", default_2 = "
 # The stored models: a mesh with its slots filled.
 
 [body]
-uid = "uid://rnk0dzsfq9n7"
+uid = "uid://350wesw2eb0jk"
 template = "model"
-mesh = { slot = { uid = "uid://gvro3fkpzood", path = "res://characters/aya/meshes/body_mist.node" } }
-materials.page_1 = { slot = { uid = "uid://paeu9g49tri7", path = "res://characters/aya/mist/materials/page_1.node" } }
-materials.page_0 = { slot = { uid = "uid://1r5txtlx224c2", path = "res://characters/aya/mist/materials/page_0.node" } }
+mesh = { slot = { uid = "uid://1xnktk7kmz85d", path = "res://characters/aya/meshes/body_mist.node" } }
+materials.page_1 = { slot = { uid = "uid://2wcctdmwsvabz", path = "res://characters/aya/mist/materials/page_1.node" } }
+materials.page_0 = { slot = { uid = "uid://76qvj07v84y3j", path = "res://characters/aya/mist/materials/page_0.node" } }
 
 [body.from.USA]
 at = [{ stage = 0, file = 10200, slot = "package" }]
@@ -51,10 +51,10 @@ symbol = "gAyaMistBodyModel"
 sha1 = "a95603b44bcd221a5d26a0391f8ee74cd4afce19"
 
 [hand_left_open]
-uid = "uid://9sm4h928zhlm"
+uid = "uid://13s1nyt4b2ryt"
 template = "model"
-mesh = { slot = { uid = "uid://157y6p12tuiv3", path = "res://characters/aya/meshes/hand_left_open_mist.node" } }
-materials.page_0 = { slot = { uid = "uid://1r5txtlx224c2", path = "res://characters/aya/mist/materials/page_0.node" } }
+mesh = { slot = { uid = "uid://4pjvhdqwt73zz", path = "res://characters/aya/meshes/hand_left_open_mist.node" } }
+materials.page_0 = { slot = { uid = "uid://76qvj07v84y3j", path = "res://characters/aya/mist/materials/page_0.node" } }
 
 [hand_left_open.from.USA]
 at = [{ stage = 0, file = 10200, slot = "package" }]
@@ -73,10 +73,10 @@ symbol = "gAyaMistFirstPairHand0Model"
 sha1 = "613e29b670d26468283d2e7d766ea3be63575873"
 
 [hand_right_open]
-uid = "uid://jbzvx0e0j9qw"
+uid = "uid://26m406my67w0r"
 template = "model"
-mesh = { slot = { uid = "uid://1wqqv81bmkc2q", path = "res://characters/aya/meshes/hand_right_open_mist.node" } }
-materials.page_0 = { slot = { uid = "uid://1r5txtlx224c2", path = "res://characters/aya/mist/materials/page_0.node" } }
+mesh = { slot = { uid = "uid://7v49etrpvyv12", path = "res://characters/aya/meshes/hand_right_open_mist.node" } }
+materials.page_0 = { slot = { uid = "uid://76qvj07v84y3j", path = "res://characters/aya/mist/materials/page_0.node" } }
 
 [hand_right_open.from.USA]
 at = [{ stage = 0, file = 10200, slot = "package" }]
@@ -95,10 +95,10 @@ symbol = "gAyaMistFirstPairHand1Model"
 sha1 = "d8a72c1805fb2d90afadd00c4a67f73dcd280c85"
 
 [hand_left_closed]
-uid = "uid://f82nerjgfqn6"
+uid = "uid://1qkrnfnpcs852"
 template = "model"
-mesh = { slot = { uid = "uid://157y6p12tuiv3", path = "res://characters/aya/meshes/hand_left_open_mist.node" } }
-materials.page_0 = { slot = { uid = "uid://1r5txtlx224c2", path = "res://characters/aya/mist/materials/page_0.node" } }
+mesh = { slot = { uid = "uid://4pjvhdqwt73zz", path = "res://characters/aya/meshes/hand_left_open_mist.node" } }
+materials.page_0 = { slot = { uid = "uid://76qvj07v84y3j", path = "res://characters/aya/mist/materials/page_0.node" } }
 
 [hand_left_closed.from.USA]
 at = [{ stage = 0, file = 10200, slot = "package" }]
@@ -117,10 +117,10 @@ symbol = "gAyaMistSecondPairHand0Model"
 sha1 = "6b2996dcae3737aea01caa78f8c87afb3e9b3d00"
 
 [hand_right_closed]
-uid = "uid://16fnydch8grzu"
+uid = "uid://4v0t7nwqtkqdt"
 template = "model"
-mesh = { slot = { uid = "uid://1ty6lldf785kc", path = "res://characters/aya/meshes/hand_right_closed_mist.node" } }
-materials.page_0 = { slot = { uid = "uid://1r5txtlx224c2", path = "res://characters/aya/mist/materials/page_0.node" } }
+mesh = { slot = { uid = "uid://7gxqh2xkm9r9c", path = "res://characters/aya/meshes/hand_right_closed_mist.node" } }
+materials.page_0 = { slot = { uid = "uid://76qvj07v84y3j", path = "res://characters/aya/mist/materials/page_0.node" } }
 
 [hand_right_closed.from.USA]
 at = [{ stage = 0, file = 10200, slot = "package" }]
@@ -141,7 +141,7 @@ sha1 = "7177e5727c1b8ebea5795bcad719505102d587db"
 # The frames the game uploads over the face at run time: stored in the package, palettes those of the head's cell.
 
 [eyes_open]
-uid = "uid://wdmdjpvyovur"
+uid = "uid://3p94pyfb8yha3"
 template = "texture"
 mode = "indexed_8bpp"
 size = [50, 16]
@@ -163,7 +163,7 @@ size = 800
 sha1 = "389ef606f5c80cf707cd06cc7ab00f8e53f6a686"
 
 [eyes_half_closed]
-uid = "uid://16y82c6qbdb33"
+uid = "uid://4wx2qv76zyv2z"
 template = "texture"
 mode = "indexed_8bpp"
 size = [50, 16]
@@ -185,7 +185,7 @@ size = 800
 sha1 = "a63eab49ca8d9b26f1450e7098356868d85753e8"
 
 [eyes_closed]
-uid = "uid://hly3xgviep0o"
+uid = "uid://20am63ktm7s18"
 template = "texture"
 mode = "indexed_8bpp"
 size = [50, 16]
@@ -207,7 +207,7 @@ size = 800
 sha1 = "774603c0f70a650ede4b2451e75069d2396c618a"
 
 [mouth_rest]
-uid = "uid://ckn35d9cm31"
+uid = "uid://018thnvfre1yd"
 template = "texture"
 mode = "indexed_8bpp"
 size = [28, 20]

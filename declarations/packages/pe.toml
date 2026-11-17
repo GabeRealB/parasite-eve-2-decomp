@@ -4,215 +4,215 @@
 # The effect drawing only the Parasite Energies share: no files of its own, its modules under it
 # (declarations/packages/pe/effects.toml).
 [effects]
-uid = "uid://1dy6aogmszlzl"
+uid = "uid://5pf816rgbm3gh"
 template = "library"
 
 [pyrokinesis]
-uid = "uid://1op3jrqe78nmg"
+uid = "uid://6xqpxs5adbt4r"
 template = "package"
 headers.public = "include"
 sources.private = ["src/package.c"]
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://6xwnsgn9562h", path = "res://packages/psyq.node" },
-    { uid = "uid://11pxyk2e9y3yt", path = "res://packages/math.node" },
-    { uid = "uid://1gge5rcau98eq", path = "res://packages/engine.node" },
-    { uid = "uid://1xmru45vx7ejy", path = "res://packages/gameplay.node" },
-    { uid = "uid://zx23wj30enza", path = "res://packages/effects/glow.node" },
-    { uid = "uid://18pegqpw6yd4j", path = "res://packages/effects/jet_cone.node" },
-    { uid = "uid://1k4y31vpnn0ne", path = "res://packages/pe/effects/pyro_flame.node" },
-    { uid = "uid://1iqwfb7fj1ein", path = "res://packages/effects/sprite_quad.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://0sbgxr15zc4qs", path = "res://packages/psyq.node" },
+    { uid = "uid://49snp6ed6a2cn", path = "res://packages/math.node" },
+    { uid = "uid://5zm70meqv8p6j", path = "res://packages/engine.node" },
+    { uid = "uid://7yc9gjg94pcke", path = "res://packages/gameplay.node" },
+    { uid = "uid://436z7ph6tq376", path = "res://packages/effects/glow.node" },
+    { uid = "uid://53a7t63hxkk7k", path = "res://packages/effects/jet_cone.node" },
+    { uid = "uid://6d2n6y94483ga", path = "res://packages/pe/effects/pyro_flame.node" },
+    { uid = "uid://6804ptfb2sfnz", path = "res://packages/effects/sprite_quad.node" },
 ]
 
 [pyrokinesis.target.psx]
 link_script = "psx/link.ld"
 
 [combustion]
-uid = "uid://4cxnia2t2i36"
+uid = "uid://0fxkrgj6q0v8j"
 template = "package"
 headers.public = "include"
 sources.private = ["src/package.c"]
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://6xwnsgn9562h", path = "res://packages/psyq.node" },
-    { uid = "uid://11pxyk2e9y3yt", path = "res://packages/math.node" },
-    { uid = "uid://1gge5rcau98eq", path = "res://packages/engine.node" },
-    { uid = "uid://1xmru45vx7ejy", path = "res://packages/gameplay.node" },
-    { uid = "uid://1k4y31vpnn0ne", path = "res://packages/pe/effects/pyro_flame.node" },
-    { uid = "uid://1iqwfb7fj1ein", path = "res://packages/effects/sprite_quad.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://0sbgxr15zc4qs", path = "res://packages/psyq.node" },
+    { uid = "uid://49snp6ed6a2cn", path = "res://packages/math.node" },
+    { uid = "uid://5zm70meqv8p6j", path = "res://packages/engine.node" },
+    { uid = "uid://7yc9gjg94pcke", path = "res://packages/gameplay.node" },
+    { uid = "uid://6d2n6y94483ga", path = "res://packages/pe/effects/pyro_flame.node" },
+    { uid = "uid://6804ptfb2sfnz", path = "res://packages/effects/sprite_quad.node" },
 ]
 
 [combustion.target.psx]
 link_script = "psx/link.ld"
 
 [inferno]
-uid = "uid://h83ua2bzfrjs"
+uid = "uid://1yxnxyzfjft1r"
 template = "package"
 headers.public = "include"
 sources.private = ["src/package.c"]
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://6xwnsgn9562h", path = "res://packages/psyq.node" },
-    { uid = "uid://11pxyk2e9y3yt", path = "res://packages/math.node" },
-    { uid = "uid://1gge5rcau98eq", path = "res://packages/engine.node" },
-    { uid = "uid://1xmru45vx7ejy", path = "res://packages/gameplay.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://0sbgxr15zc4qs", path = "res://packages/psyq.node" },
+    { uid = "uid://49snp6ed6a2cn", path = "res://packages/math.node" },
+    { uid = "uid://5zm70meqv8p6j", path = "res://packages/engine.node" },
+    { uid = "uid://7yc9gjg94pcke", path = "res://packages/gameplay.node" },
 ]
 
 [inferno.target.psx]
 link_script = "psx/link.ld"
 
 [necrosis]
-uid = "uid://8t0blcbgsaqt"
+uid = "uid://105dr437hwgb5"
 template = "package"
 headers.public = "include"
 sources.private = ["src/package.c"]
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://6xwnsgn9562h", path = "res://packages/psyq.node" },
-    { uid = "uid://11pxyk2e9y3yt", path = "res://packages/math.node" },
-    { uid = "uid://1gge5rcau98eq", path = "res://packages/engine.node" },
-    { uid = "uid://1xmru45vx7ejy", path = "res://packages/gameplay.node" },
-    { uid = "uid://1iqwfb7fj1ein", path = "res://packages/effects/sprite_quad.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://0sbgxr15zc4qs", path = "res://packages/psyq.node" },
+    { uid = "uid://49snp6ed6a2cn", path = "res://packages/math.node" },
+    { uid = "uid://5zm70meqv8p6j", path = "res://packages/engine.node" },
+    { uid = "uid://7yc9gjg94pcke", path = "res://packages/gameplay.node" },
+    { uid = "uid://6804ptfb2sfnz", path = "res://packages/effects/sprite_quad.node" },
 ]
 
 [necrosis.target.psx]
 link_script = "psx/link.ld"
 
 [plasma]
-uid = "uid://rxeii8cqsyl5"
+uid = "uid://360vqmway3a0s"
 template = "package"
 headers.public = "include"
 sources.private = ["src/package.c"]
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://6xwnsgn9562h", path = "res://packages/psyq.node" },
-    { uid = "uid://11pxyk2e9y3yt", path = "res://packages/math.node" },
-    { uid = "uid://1gge5rcau98eq", path = "res://packages/engine.node" },
-    { uid = "uid://1xmru45vx7ejy", path = "res://packages/gameplay.node" },
-    { uid = "uid://zx23wj30enza", path = "res://packages/effects/glow.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://0sbgxr15zc4qs", path = "res://packages/psyq.node" },
+    { uid = "uid://49snp6ed6a2cn", path = "res://packages/math.node" },
+    { uid = "uid://5zm70meqv8p6j", path = "res://packages/engine.node" },
+    { uid = "uid://7yc9gjg94pcke", path = "res://packages/gameplay.node" },
+    { uid = "uid://436z7ph6tq376", path = "res://packages/effects/glow.node" },
 ]
 
 [plasma.target.psx]
 link_script = "psx/link.ld"
 
 [apobiosis]
-uid = "uid://1hy8mx4howi8t"
+uid = "uid://6532eabmqq82x"
 template = "package"
 headers.public = "include"
 sources.private = ["src/package.c"]
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://6xwnsgn9562h", path = "res://packages/psyq.node" },
-    { uid = "uid://11pxyk2e9y3yt", path = "res://packages/math.node" },
-    { uid = "uid://1gge5rcau98eq", path = "res://packages/engine.node" },
-    { uid = "uid://1xmru45vx7ejy", path = "res://packages/gameplay.node" },
-    { uid = "uid://zx23wj30enza", path = "res://packages/effects/glow.node" },
-    { uid = "uid://1wgc1w2tsxlku", path = "res://packages/pe/effects/strip.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://0sbgxr15zc4qs", path = "res://packages/psyq.node" },
+    { uid = "uid://49snp6ed6a2cn", path = "res://packages/math.node" },
+    { uid = "uid://5zm70meqv8p6j", path = "res://packages/engine.node" },
+    { uid = "uid://7yc9gjg94pcke", path = "res://packages/gameplay.node" },
+    { uid = "uid://436z7ph6tq376", path = "res://packages/effects/glow.node" },
+    { uid = "uid://7t2fhvact2evy", path = "res://packages/pe/effects/strip.node" },
 ]
 
 [apobiosis.target.psx]
 link_script = "psx/link.ld"
 
 [metabolism]
-uid = "uid://1gj5vbbviifl"
+uid = "uid://05ajvd141ta6h"
 template = "package"
 headers.public = "include"
 sources.private = ["src/package.c"]
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://6xwnsgn9562h", path = "res://packages/psyq.node" },
-    { uid = "uid://11pxyk2e9y3yt", path = "res://packages/math.node" },
-    { uid = "uid://1gge5rcau98eq", path = "res://packages/engine.node" },
-    { uid = "uid://1xmru45vx7ejy", path = "res://packages/gameplay.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://0sbgxr15zc4qs", path = "res://packages/psyq.node" },
+    { uid = "uid://49snp6ed6a2cn", path = "res://packages/math.node" },
+    { uid = "uid://5zm70meqv8p6j", path = "res://packages/engine.node" },
+    { uid = "uid://7yc9gjg94pcke", path = "res://packages/gameplay.node" },
 ]
 
 [metabolism.target.psx]
 link_script = "psx/link.ld"
 
 [healing]
-uid = "uid://isuxu31glku3"
+uid = "uid://24nzbd5r6bg5v"
 template = "package"
 headers.public = "include"
 sources.private = ["src/package.c"]
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://6xwnsgn9562h", path = "res://packages/psyq.node" },
-    { uid = "uid://11pxyk2e9y3yt", path = "res://packages/math.node" },
-    { uid = "uid://1gge5rcau98eq", path = "res://packages/engine.node" },
-    { uid = "uid://1xmru45vx7ejy", path = "res://packages/gameplay.node" },
-    { uid = "uid://ecqdneak01ny", path = "res://packages/pe/effects/rising_spark.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://0sbgxr15zc4qs", path = "res://packages/psyq.node" },
+    { uid = "uid://49snp6ed6a2cn", path = "res://packages/math.node" },
+    { uid = "uid://5zm70meqv8p6j", path = "res://packages/engine.node" },
+    { uid = "uid://7yc9gjg94pcke", path = "res://packages/gameplay.node" },
+    { uid = "uid://1mdzx27ean93e", path = "res://packages/pe/effects/rising_spark.node" },
 ]
 
 [healing.target.psx]
 link_script = "psx/link.ld"
 
 [lifedrain]
-uid = "uid://zeo5kki4ygpp"
+uid = "uid://41b8g6kvevn8x"
 template = "package"
 headers.public = "include"
 sources.private = ["src/package.c"]
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://6xwnsgn9562h", path = "res://packages/psyq.node" },
-    { uid = "uid://11pxyk2e9y3yt", path = "res://packages/math.node" },
-    { uid = "uid://1gge5rcau98eq", path = "res://packages/engine.node" },
-    { uid = "uid://1xmru45vx7ejy", path = "res://packages/gameplay.node" },
-    { uid = "uid://zx23wj30enza", path = "res://packages/effects/glow.node" },
-    { uid = "uid://ecqdneak01ny", path = "res://packages/pe/effects/rising_spark.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://0sbgxr15zc4qs", path = "res://packages/psyq.node" },
+    { uid = "uid://49snp6ed6a2cn", path = "res://packages/math.node" },
+    { uid = "uid://5zm70meqv8p6j", path = "res://packages/engine.node" },
+    { uid = "uid://7yc9gjg94pcke", path = "res://packages/gameplay.node" },
+    { uid = "uid://436z7ph6tq376", path = "res://packages/effects/glow.node" },
+    { uid = "uid://1mdzx27ean93e", path = "res://packages/pe/effects/rising_spark.node" },
 ]
 
 [lifedrain.target.psx]
 link_script = "psx/link.ld"
 
 [antibody]
-uid = "uid://19xxnrl47qua6"
+uid = "uid://57tveg651j8pe"
 template = "package"
 headers.public = "include"
 sources.private = ["src/package.c"]
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://6xwnsgn9562h", path = "res://packages/psyq.node" },
-    { uid = "uid://11pxyk2e9y3yt", path = "res://packages/math.node" },
-    { uid = "uid://1gge5rcau98eq", path = "res://packages/engine.node" },
-    { uid = "uid://1xmru45vx7ejy", path = "res://packages/gameplay.node" },
-    { uid = "uid://zx23wj30enza", path = "res://packages/effects/glow.node" },
-    { uid = "uid://1wgc1w2tsxlku", path = "res://packages/pe/effects/strip.node" },
-    { uid = "uid://1iqwfb7fj1ein", path = "res://packages/effects/sprite_quad.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://0sbgxr15zc4qs", path = "res://packages/psyq.node" },
+    { uid = "uid://49snp6ed6a2cn", path = "res://packages/math.node" },
+    { uid = "uid://5zm70meqv8p6j", path = "res://packages/engine.node" },
+    { uid = "uid://7yc9gjg94pcke", path = "res://packages/gameplay.node" },
+    { uid = "uid://436z7ph6tq376", path = "res://packages/effects/glow.node" },
+    { uid = "uid://7t2fhvact2evy", path = "res://packages/pe/effects/strip.node" },
+    { uid = "uid://6804ptfb2sfnz", path = "res://packages/effects/sprite_quad.node" },
 ]
 
 [antibody.target.psx]
 link_script = "psx/link.ld"
 
 [energyshot]
-uid = "uid://pygs4vrcw7aw"
+uid = "uid://2ytgbvrgz3d7r"
 template = "package"
 headers.public = "include"
 sources.private = ["src/package.c"]
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://6xwnsgn9562h", path = "res://packages/psyq.node" },
-    { uid = "uid://11pxyk2e9y3yt", path = "res://packages/math.node" },
-    { uid = "uid://1gge5rcau98eq", path = "res://packages/engine.node" },
-    { uid = "uid://1xmru45vx7ejy", path = "res://packages/gameplay.node" },
-    { uid = "uid://zx23wj30enza", path = "res://packages/effects/glow.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://0sbgxr15zc4qs", path = "res://packages/psyq.node" },
+    { uid = "uid://49snp6ed6a2cn", path = "res://packages/math.node" },
+    { uid = "uid://5zm70meqv8p6j", path = "res://packages/engine.node" },
+    { uid = "uid://7yc9gjg94pcke", path = "res://packages/gameplay.node" },
+    { uid = "uid://436z7ph6tq376", path = "res://packages/effects/glow.node" },
 ]
 
 [energyshot.target.psx]
 link_script = "psx/link.ld"
 
 [energyball]
-uid = "uid://1amlkgsa1czuu"
+uid = "uid://5aayd173dy2c6"
 template = "package"
 headers.public = "include"
 sources.private = ["src/package.c"]
 dependencies = [
-    { uid = "uid://1hq6535kv7l92", path = "res://packages/core.node" },
-    { uid = "uid://6xwnsgn9562h", path = "res://packages/psyq.node" },
-    { uid = "uid://11pxyk2e9y3yt", path = "res://packages/math.node" },
-    { uid = "uid://1gge5rcau98eq", path = "res://packages/engine.node" },
-    { uid = "uid://1xmru45vx7ejy", path = "res://packages/gameplay.node" },
-    { uid = "uid://1cvvl3dl69thi", path = "res://packages/effects/ground_glow.node" },
-    { uid = "uid://1iqwfb7fj1ein", path = "res://packages/effects/sprite_quad.node" },
+    { uid = "uid://648vxrxx8fhjp", path = "res://packages/core.node" },
+    { uid = "uid://0sbgxr15zc4qs", path = "res://packages/psyq.node" },
+    { uid = "uid://49snp6ed6a2cn", path = "res://packages/math.node" },
+    { uid = "uid://5zm70meqv8p6j", path = "res://packages/engine.node" },
+    { uid = "uid://7yc9gjg94pcke", path = "res://packages/gameplay.node" },
+    { uid = "uid://5jjwc40y3zhw6", path = "res://packages/effects/ground_glow.node" },
+    { uid = "uid://6804ptfb2sfnz", path = "res://packages/effects/sprite_quad.node" },
 ]
 
 [energyball.target.psx]

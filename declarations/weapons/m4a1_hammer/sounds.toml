@@ -2,24 +2,24 @@
 # under the first bank binding it (tools/config/editor/sounds.py).
 
 [bank]
-uid = "uid://inr3ixmsr0ny"
+uid = "uid://245cp85ceq00y"
 template = "sound_bank"
 instruments = [
-    { uid = "uid://1l64tby40pp7r", path = "res://weapons/m4a1_bayonet/sounds/instrument_0.node" },
-    { uid = "uid://161ivfal6yj4s", path = "res://weapons/m4a1_bayonet/sounds/instrument_1.node" },
-    { uid = "uid://1364cbd9sq6ct", path = "res://weapons/m4a1_hammer/sounds/instrument_2.node" },
+    { uid = "uid://6gvdf2mqfdez7", path = "res://weapons/m4a1_bayonet/sounds/instrument_0.node" },
+    { uid = "uid://4sjwrp2wxabtw", path = "res://weapons/m4a1_bayonet/sounds/instrument_1.node" },
+    { uid = "uid://4f33n1zhms4nd", path = "res://weapons/m4a1_hammer/sounds/instrument_2.node" },
 ]
 scripts = [
-    { uid = "uid://1ekguk8tf1tvy", path = "res://weapons/m4a1_bayonet/sounds/script_0.node" },
-    { uid = "uid://13ar3xh3xwsmh", path = "res://weapons/m4a1_bayonet/sounds/script_1.node" },
-    { uid = "uid://1bkm8y54h5a6n", path = "res://weapons/m4a1_bayonet/sounds/script_2.node" },
-    { uid = "uid://yvyo912ztk1k", path = "res://weapons/m4a1_hammer/sounds/script_3.node" },
+    { uid = "uid://5rqmkhtdfkm4e", path = "res://weapons/m4a1_bayonet/sounds/script_0.node" },
+    { uid = "uid://4fj511b2qmnf9", path = "res://weapons/m4a1_bayonet/sounds/script_1.node" },
+    { uid = "uid://5dsdejmw83myf", path = "res://weapons/m4a1_bayonet/sounds/script_2.node" },
+    { uid = "uid://3zegfy1ean9dr", path = "res://weapons/m4a1_hammer/sounds/script_3.node" },
 ]
 samples = [
-    { uid = "uid://1xf3w75vjopym", path = "res://weapons/m4a1_bayonet/sounds/sample_0.node" },
-    { uid = "uid://dbej0umv1jqd", path = "res://weapons/m4a1_bayonet/sounds/sample_1.node" },
-    { uid = "uid://yp6oabxok4l3", path = "res://weapons/m4a1_bayonet/sounds/sample_2.node" },
-    { uid = "uid://hlypuvyqcch", path = "res://weapons/m4a1_hammer/sounds/sample_3.node" },
+    { uid = "uid://7xkd097rkty3e", path = "res://weapons/m4a1_bayonet/sounds/sample_0.node" },
+    { uid = "uid://1gmrvy26r9495", path = "res://weapons/m4a1_bayonet/sounds/sample_1.node" },
+    { uid = "uid://3yrg65rtmhg1q", path = "res://weapons/m4a1_bayonet/sounds/sample_2.node" },
+    { uid = "uid://01s5y5nbz47r1", path = "res://weapons/m4a1_hammer/sounds/sample_3.node" },
 ]
 
 [bank.from.USA]
@@ -27,21 +27,21 @@ at = [{ stage = 0, file = 10325, slot = "sounds" }]
 sha1 = "f48a2254b6d2639d5c048528f729bf6eeb61035b"
 
 [script_3]
-uid = "uid://yvyo912ztk1k"
+uid = "uid://3zegfy1ean9dr"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1364cbd9sq6ct", path = "res://weapons/m4a1_hammer/sounds/instrument_2.node" },
+    { uid = "uid://4f33n1zhms4nd", path = "res://weapons/m4a1_hammer/sounds/instrument_2.node" },
 ]
 
 [instrument_2]
-uid = "uid://1364cbd9sq6ct"
+uid = "uid://4f33n1zhms4nd"
 template = "instrument"
 samples = [
-    { uid = "uid://hlypuvyqcch", path = "res://weapons/m4a1_hammer/sounds/sample_3.node" },
+    { uid = "uid://01s5y5nbz47r1", path = "res://weapons/m4a1_hammer/sounds/sample_3.node" },
 ]
 
 [sample_3]
-uid = "uid://hlypuvyqcch"
+uid = "uid://01s5y5nbz47r1"
 template = "sound"
 rate = 44100
 

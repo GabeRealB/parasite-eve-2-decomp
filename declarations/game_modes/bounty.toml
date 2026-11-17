@@ -1,7 +1,7 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [splash]
-uid = "uid://10m6n69uui9ek"
+uid = "uid://45rj618v2j9gw"
 template = "background"
 format = "bs"
 

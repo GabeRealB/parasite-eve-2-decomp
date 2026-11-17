@@ -1,11 +1,11 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [pyrokinesis_level_0]
-uid = "uid://l71symd8zngc"
+uid = "uid://2ddvsj09a17bw"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://1op3jrqe78nmg", path = "res://packages/pe/pyrokinesis.node" } },
+    { name = "package", type = "package", package = { uid = "uid://6xqpxs5adbt4r", path = "res://packages/pe/pyrokinesis.node" } },
 ]
 
 [pyrokinesis_level_0.from.USA]
@@ -15,11 +15,11 @@ at = [{ stage = 0, file = 50100 }, { stage = 0, file = 50101 }]
 at = [{ stage = 0, file = 50100 }, { stage = 0, file = 50101 }]
 
 [pyrokinesis_level_2]
-uid = "uid://mu03b3n6b8up"
+uid = "uid://2kd9sgn5q6wwh"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://1op3jrqe78nmg", path = "res://packages/pe/pyrokinesis.node" } },
+    { name = "package", type = "package", package = { uid = "uid://6xqpxs5adbt4r", path = "res://packages/pe/pyrokinesis.node" } },
 ]
 
 [pyrokinesis_level_2.from.USA]
@@ -29,11 +29,11 @@ at = [{ stage = 0, file = 50102 }]
 at = [{ stage = 0, file = 50102 }]
 
 [pyrokinesis_level_3]
-uid = "uid://lwjhtniflf7b"
+uid = "uid://2g0mq10e07ssq"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://1op3jrqe78nmg", path = "res://packages/pe/pyrokinesis.node" } },
+    { name = "package", type = "package", package = { uid = "uid://6xqpxs5adbt4r", path = "res://packages/pe/pyrokinesis.node" } },
 ]
 
 [pyrokinesis_level_3.from.USA]
@@ -43,11 +43,11 @@ at = [{ stage = 0, file = 50103 }]
 at = [{ stage = 0, file = 50103 }]
 
 [combustion_level_1]
-uid = "uid://1ejnr6wxkcx7n"
+uid = "uid://5rn0m7c4dets3"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://4cxnia2t2i36", path = "res://packages/pe/combustion.node" } },
+    { name = "package", type = "package", package = { uid = "uid://0fxkrgj6q0v8j", path = "res://packages/pe/combustion.node" } },
 ]
 
 [combustion_level_1.from.USA]
@@ -57,11 +57,11 @@ at = [{ stage = 0, file = 50104 }]
 at = [{ stage = 0, file = 50104 }]
 
 [combustion_level_2]
-uid = "uid://8q3n426v7joe"
+uid = "uid://0zvzk0mxsknjy"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://4cxnia2t2i36", path = "res://packages/pe/combustion.node" } },
+    { name = "package", type = "package", package = { uid = "uid://0fxkrgj6q0v8j", path = "res://packages/pe/combustion.node" } },
 ]
 
 [combustion_level_2.from.USA]
@@ -71,11 +71,11 @@ at = [{ stage = 0, file = 50105 }]
 at = [{ stage = 0, file = 50105 }]
 
 [combustion_level_3]
-uid = "uid://7hus7o8nqg5y"
+uid = "uid://0vc9sfwe5datp"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://4cxnia2t2i36", path = "res://packages/pe/combustion.node" } },
+    { name = "package", type = "package", package = { uid = "uid://0fxkrgj6q0v8j", path = "res://packages/pe/combustion.node" } },
 ]
 
 [combustion_level_3.from.USA]
@@ -85,11 +85,11 @@ at = [{ stage = 0, file = 50106 }]
 at = [{ stage = 0, file = 50106 }]
 
 [inferno_level_1]
-uid = "uid://u7tcmttsief6"
+uid = "uid://3ecfh54y2v6c2"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://h83ua2bzfrjs", path = "res://packages/pe/inferno.node" } },
+    { name = "package", type = "package", package = { uid = "uid://1yxnxyzfjft1r", path = "res://packages/pe/inferno.node" } },
 ]
 
 [inferno_level_1.from.USA]
@@ -99,11 +99,11 @@ at = [{ stage = 0, file = 50107 }]
 at = [{ stage = 0, file = 50107 }]
 
 [inferno_level_2]
-uid = "uid://1nd2mz0taqmg2"
+uid = "uid://6rvrd9zh6h4h2"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://h83ua2bzfrjs", path = "res://packages/pe/inferno.node" } },
+    { name = "package", type = "package", package = { uid = "uid://1yxnxyzfjft1r", path = "res://packages/pe/inferno.node" } },
 ]
 
 [inferno_level_2.from.USA]
@@ -113,11 +113,11 @@ at = [{ stage = 0, file = 50108 }]
 at = [{ stage = 0, file = 50108 }]
 
 [inferno_level_3]
-uid = "uid://1fhks362e166p"
+uid = "uid://5w3544x56w2wh"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://h83ua2bzfrjs", path = "res://packages/pe/inferno.node" } },
+    { name = "package", type = "package", package = { uid = "uid://1yxnxyzfjft1r", path = "res://packages/pe/inferno.node" } },
 ]
 
 [inferno_level_3.from.USA]
@@ -127,11 +127,11 @@ at = [{ stage = 0, file = 50109 }]
 at = [{ stage = 0, file = 50109 }]
 
 [necrosis_level_1]
-uid = "uid://fdlegz0qqkgn"
+uid = "uid://1r5pbtqhc4x0q"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://8t0blcbgsaqt", path = "res://packages/pe/necrosis.node" } },
+    { name = "package", type = "package", package = { uid = "uid://105dr437hwgb5", path = "res://packages/pe/necrosis.node" } },
 ]
 
 [necrosis_level_1.from.USA]
@@ -141,11 +141,11 @@ at = [{ stage = 0, file = 50110 }]
 at = [{ stage = 0, file = 50110 }]
 
 [necrosis_level_2]
-uid = "uid://f20f5cils9pb"
+uid = "uid://1q02r0fzghq8z"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://8t0blcbgsaqt", path = "res://packages/pe/necrosis.node" } },
+    { name = "package", type = "package", package = { uid = "uid://105dr437hwgb5", path = "res://packages/pe/necrosis.node" } },
 ]
 
 [necrosis_level_2.from.USA]
@@ -155,11 +155,11 @@ at = [{ stage = 0, file = 50111 }]
 at = [{ stage = 0, file = 50111 }]
 
 [necrosis_level_3]
-uid = "uid://1ph4tqvar4jdw"
+uid = "uid://70jr6y1yv83h4"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://8t0blcbgsaqt", path = "res://packages/pe/necrosis.node" } },
+    { name = "package", type = "package", package = { uid = "uid://105dr437hwgb5", path = "res://packages/pe/necrosis.node" } },
 ]
 
 [necrosis_level_3.from.USA]
@@ -169,11 +169,11 @@ at = [{ stage = 0, file = 50112 }]
 at = [{ stage = 0, file = 50112 }]
 
 [plasma_level_1]
-uid = "uid://19cbsk0pi1jcu"
+uid = "uid://55mp49p7etvhy"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://rxeii8cqsyl5", path = "res://packages/pe/plasma.node" } },
+    { name = "package", type = "package", package = { uid = "uid://360vqmway3a0s", path = "res://packages/pe/plasma.node" } },
 ]
 
 [plasma_level_1.from.USA]
@@ -183,11 +183,11 @@ at = [{ stage = 0, file = 50113 }]
 at = [{ stage = 0, file = 50113 }]
 
 [plasma_level_2]
-uid = "uid://zbmsy7lt29if"
+uid = "uid://411cvnxzfmfd7"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://rxeii8cqsyl5", path = "res://packages/pe/plasma.node" } },
+    { name = "package", type = "package", package = { uid = "uid://360vqmway3a0s", path = "res://packages/pe/plasma.node" } },
 ]
 
 [plasma_level_2.from.USA]
@@ -197,11 +197,11 @@ at = [{ stage = 0, file = 50114 }]
 at = [{ stage = 0, file = 50114 }]
 
 [plasma_level_3]
-uid = "uid://rlxboulb8zq9"
+uid = "uid://34vk22hk8h9f1"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://rxeii8cqsyl5", path = "res://packages/pe/plasma.node" } },
+    { name = "package", type = "package", package = { uid = "uid://360vqmway3a0s", path = "res://packages/pe/plasma.node" } },
 ]
 
 [plasma_level_3.from.USA]
@@ -211,11 +211,11 @@ at = [{ stage = 0, file = 50115 }]
 at = [{ stage = 0, file = 50115 }]
 
 [apobiosis_level_1]
-uid = "uid://3bobnp8t3pr9"
+uid = "uid://0c4m09msfmmh5"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://1hy8mx4howi8t", path = "res://packages/pe/apobiosis.node" } },
+    { name = "package", type = "package", package = { uid = "uid://6532eabmqq82x", path = "res://packages/pe/apobiosis.node" } },
 ]
 
 [apobiosis_level_1.from.USA]
@@ -225,11 +225,11 @@ at = [{ stage = 0, file = 50116 }]
 at = [{ stage = 0, file = 50116 }]
 
 [apobiosis_level_2]
-uid = "uid://7fokt8d12ya5"
+uid = "uid://0v581s2p3zkrd"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://1hy8mx4howi8t", path = "res://packages/pe/apobiosis.node" } },
+    { name = "package", type = "package", package = { uid = "uid://6532eabmqq82x", path = "res://packages/pe/apobiosis.node" } },
 ]
 
 [apobiosis_level_2.from.USA]
@@ -239,11 +239,11 @@ at = [{ stage = 0, file = 50117 }]
 at = [{ stage = 0, file = 50117 }]
 
 [apobiosis_level_3]
-uid = "uid://1h24c5hs2csp0"
+uid = "uid://61trs08k2k7j4"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://1hy8mx4howi8t", path = "res://packages/pe/apobiosis.node" } },
+    { name = "package", type = "package", package = { uid = "uid://6532eabmqq82x", path = "res://packages/pe/apobiosis.node" } },
 ]
 
 [apobiosis_level_3.from.USA]
@@ -253,11 +253,11 @@ at = [{ stage = 0, file = 50118 }]
 at = [{ stage = 0, file = 50118 }]
 
 [metabolism_level_1]
-uid = "uid://nalgsj8te3e8"
+uid = "uid://2n363yp5tf5dg"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://1gj5vbbviifl", path = "res://packages/pe/metabolism.node" } },
+    { name = "package", type = "package", package = { uid = "uid://05ajvd141ta6h", path = "res://packages/pe/metabolism.node" } },
 ]
 
 [metabolism_level_1.from.USA]
@@ -267,11 +267,11 @@ at = [{ stage = 0, file = 50119 }]
 at = [{ stage = 0, file = 50119 }]
 
 [metabolism_level_2]
-uid = "uid://b2vw8mo2hh5i"
+uid = "uid://18f9ya1s7gwrp"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://1gj5vbbviifl", path = "res://packages/pe/metabolism.node" } },
+    { name = "package", type = "package", package = { uid = "uid://05ajvd141ta6h", path = "res://packages/pe/metabolism.node" } },
 ]
 
 [metabolism_level_2.from.USA]
@@ -281,11 +281,11 @@ at = [{ stage = 0, file = 50120 }]
 at = [{ stage = 0, file = 50120 }]
 
 [metabolism_level_3]
-uid = "uid://1vwqyvljoll9z"
+uid = "uid://7r2wagbms1cqq"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://1gj5vbbviifl", path = "res://packages/pe/metabolism.node" } },
+    { name = "package", type = "package", package = { uid = "uid://05ajvd141ta6h", path = "res://packages/pe/metabolism.node" } },
 ]
 
 [metabolism_level_3.from.USA]
@@ -295,11 +295,11 @@ at = [{ stage = 0, file = 50121 }]
 at = [{ stage = 0, file = 50121 }]
 
 [healing_level_1]
-uid = "uid://qn3gxgjh7kf6"
+uid = "uid://31afsqw1kd012"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://isuxu31glku3", path = "res://packages/pe/healing.node" } },
+    { name = "package", type = "package", package = { uid = "uid://24nzbd5r6bg5v", path = "res://packages/pe/healing.node" } },
 ]
 
 [healing_level_1.from.USA]
@@ -309,11 +309,11 @@ at = [{ stage = 0, file = 50122 }]
 at = [{ stage = 0, file = 50122 }]
 
 [healing_level_2]
-uid = "uid://1ju32qbxjwq5m"
+uid = "uid://6bzcj4ft474va"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://isuxu31glku3", path = "res://packages/pe/healing.node" } },
+    { name = "package", type = "package", package = { uid = "uid://24nzbd5r6bg5v", path = "res://packages/pe/healing.node" } },
 ]
 
 [healing_level_2.from.USA]
@@ -323,11 +323,11 @@ at = [{ stage = 0, file = 50123 }]
 at = [{ stage = 0, file = 50123 }]
 
 [healing_level_3]
-uid = "uid://1eeyn1t4kv2bp"
+uid = "uid://5r5rfbvfg6mc5"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://isuxu31glku3", path = "res://packages/pe/healing.node" } },
+    { name = "package", type = "package", package = { uid = "uid://24nzbd5r6bg5v", path = "res://packages/pe/healing.node" } },
 ]
 
 [healing_level_3.from.USA]
@@ -337,11 +337,11 @@ at = [{ stage = 0, file = 50124 }]
 at = [{ stage = 0, file = 50124 }]
 
 [lifedrain_level_1]
-uid = "uid://8f4a0trdykb2"
+uid = "uid://0yrabzae67s2e"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://zeo5kki4ygpp", path = "res://packages/pe/lifedrain.node" } },
+    { name = "package", type = "package", package = { uid = "uid://41b8g6kvevn8x", path = "res://packages/pe/lifedrain.node" } },
 ]
 
 [lifedrain_level_1.from.USA]
@@ -351,11 +351,11 @@ at = [{ stage = 0, file = 50125 }]
 at = [{ stage = 0, file = 50125 }]
 
 [lifedrain_level_2]
-uid = "uid://14ir87hurcvrd"
+uid = "uid://4m11ka3398bp9"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://zeo5kki4ygpp", path = "res://packages/pe/lifedrain.node" } },
+    { name = "package", type = "package", package = { uid = "uid://41b8g6kvevn8x", path = "res://packages/pe/lifedrain.node" } },
 ]
 
 [lifedrain_level_2.from.USA]
@@ -365,11 +365,11 @@ at = [{ stage = 0, file = 50126 }]
 at = [{ stage = 0, file = 50126 }]
 
 [lifedrain_level_3]
-uid = "uid://thnrw5f2da9d"
+uid = "uid://3bqhndp23d8sh"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://zeo5kki4ygpp", path = "res://packages/pe/lifedrain.node" } },
+    { name = "package", type = "package", package = { uid = "uid://41b8g6kvevn8x", path = "res://packages/pe/lifedrain.node" } },
 ]
 
 [lifedrain_level_3.from.USA]
@@ -379,11 +379,11 @@ at = [{ stage = 0, file = 50127 }]
 at = [{ stage = 0, file = 50127 }]
 
 [antibody_level_1]
-uid = "uid://10ekh2xl2y0rf"
+uid = "uid://44ztsg8tnjzjv"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://19xxnrl47qua6", path = "res://packages/pe/antibody.node" } },
+    { name = "package", type = "package", package = { uid = "uid://57tveg651j8pe", path = "res://packages/pe/antibody.node" } },
 ]
 
 [antibody_level_1.from.USA]
@@ -393,11 +393,11 @@ at = [{ stage = 0, file = 50128 }]
 at = [{ stage = 0, file = 50128 }]
 
 [antibody_level_2]
-uid = "uid://1rn4fji1mlzg"
+uid = "uid://06enb0eqptcec"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://19xxnrl47qua6", path = "res://packages/pe/antibody.node" } },
+    { name = "package", type = "package", package = { uid = "uid://57tveg651j8pe", path = "res://packages/pe/antibody.node" } },
 ]
 
 [antibody_level_2.from.USA]
@@ -407,11 +407,11 @@ at = [{ stage = 0, file = 50129 }]
 at = [{ stage = 0, file = 50129 }]
 
 [antibody_level_3]
-uid = "uid://vmldqr5chwev"
+uid = "uid://3khc54xm5zbjq"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://19xxnrl47qua6", path = "res://packages/pe/antibody.node" } },
+    { name = "package", type = "package", package = { uid = "uid://57tveg651j8pe", path = "res://packages/pe/antibody.node" } },
 ]
 
 [antibody_level_3.from.USA]
@@ -421,11 +421,11 @@ at = [{ stage = 0, file = 50130 }]
 at = [{ stage = 0, file = 50130 }]
 
 [energyshot_level_1]
-uid = "uid://1uejq8h38lulk"
+uid = "uid://7jjw1wncz94h8"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://pygs4vrcw7aw", path = "res://packages/pe/energyshot.node" } },
+    { name = "package", type = "package", package = { uid = "uid://2ytgbvrgz3d7r", path = "res://packages/pe/energyshot.node" } },
 ]
 
 [energyshot_level_1.from.USA]
@@ -435,11 +435,11 @@ at = [{ stage = 0, file = 50131 }]
 at = [{ stage = 0, file = 50131 }]
 
 [energyshot_level_2]
-uid = "uid://zck6e2x3ht3u"
+uid = "uid://414d6abjc8n4t"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://pygs4vrcw7aw", path = "res://packages/pe/energyshot.node" } },
+    { name = "package", type = "package", package = { uid = "uid://2ytgbvrgz3d7r", path = "res://packages/pe/energyshot.node" } },
 ]
 
 [energyshot_level_2.from.USA]
@@ -449,11 +449,11 @@ at = [{ stage = 0, file = 50132 }]
 at = [{ stage = 0, file = 50132 }]
 
 [energyshot_level_3]
-uid = "uid://zyw1oewe61wx"
+uid = "uid://43cxj9heajz9h"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://pygs4vrcw7aw", path = "res://packages/pe/energyshot.node" } },
+    { name = "package", type = "package", package = { uid = "uid://2ytgbvrgz3d7r", path = "res://packages/pe/energyshot.node" } },
 ]
 
 [energyshot_level_3.from.USA]
@@ -463,11 +463,11 @@ at = [{ stage = 0, file = 50133 }]
 at = [{ stage = 0, file = 50133 }]
 
 [energyball_level_1]
-uid = "uid://17aum36nx9dtf"
+uid = "uid://4y62spkz7rjsk"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://1amlkgsa1czuu", path = "res://packages/pe/energyball.node" } },
+    { name = "package", type = "package", package = { uid = "uid://5aayd173dy2c6", path = "res://packages/pe/energyball.node" } },
 ]
 
 [energyball_level_1.from.USA]
@@ -477,11 +477,11 @@ at = [{ stage = 0, file = 50134 }]
 at = [{ stage = 0, file = 50134 }]
 
 [energyball_level_2]
-uid = "uid://17dze8y0eqcir"
+uid = "uid://4yg8b6ffxbbz3"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://1amlkgsa1czuu", path = "res://packages/pe/energyball.node" } },
+    { name = "package", type = "package", package = { uid = "uid://5aayd173dy2c6", path = "res://packages/pe/energyball.node" } },
 ]
 
 [energyball_level_2.from.USA]
@@ -491,11 +491,11 @@ at = [{ stage = 0, file = 50135 }]
 at = [{ stage = 0, file = 50135 }]
 
 [energyball_level_3]
-uid = "uid://1b0h97dp0g6qi"
+uid = "uid://5br0r8fvnm6gt"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://1amlkgsa1czuu", path = "res://packages/pe/energyball.node" } },
+    { name = "package", type = "package", package = { uid = "uid://5aayd173dy2c6", path = "res://packages/pe/energyball.node" } },
 ]
 
 [energyball_level_3.from.USA]
@@ -505,11 +505,11 @@ at = [{ stage = 0, file = 50136 }]
 at = [{ stage = 0, file = 50136 }]
 
 [flare_effect]
-uid = "uid://ehp7qbj1sr9v"
+uid = "uid://1my43shzmpxgk"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://19rsccrsbnj46", path = "res://packages/items/flare.node" } },
+    { name = "package", type = "package", package = { uid = "uid://576wkv1694jw6", path = "res://packages/items/flare.node" } },
 ]
 
 [flare_effect.from.USA]
@@ -519,11 +519,11 @@ at = [{ stage = 0, file = 50146 }]
 at = [{ stage = 0, file = 50146 }]
 
 [pepper_spray_effect]
-uid = "uid://1r3qy9rql37o0"
+uid = "uid://76h33hab045mg"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://52hf1ey699bj", path = "res://packages/items/pepper_spray.node" } },
+    { name = "package", type = "package", package = { uid = "uid://0jgjnjac0whbf", path = "res://packages/items/pepper_spray.node" } },
 ]
 
 [pepper_spray_effect.from.USA]
@@ -533,11 +533,11 @@ at = [{ stage = 0, file = 50149 }]
 at = [{ stage = 0, file = 50149 }]
 
 [combat_light_effect]
-uid = "uid://1pmjx4oujek8r"
+uid = "uid://714bbdqcj027v"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
-    { name = "package", type = "package", package = { uid = "uid://1282tn2n9bdoe", path = "res://packages/items/combat_light.node" } },
+    { name = "package", type = "package", package = { uid = "uid://4bmj61jfywqqy", path = "res://packages/items/combat_light.node" } },
 ]
 
 [combat_light_effect.from.USA]

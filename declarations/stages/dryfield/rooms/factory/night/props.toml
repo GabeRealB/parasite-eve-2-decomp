@@ -1,13 +1,13 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [car]
-uid = "uid://175douh30hkzq"
+uid = "uid://4xmac7ngs8046"
 template = "texture"
-page = { slot = { uid = "uid://17nhe5wbc0j3b", path = "res://engine/vram/effect_sheet.node" }, at = [192, 0] }
+page = { slot = { uid = "uid://4zf3gxjjk8e57", path = "res://engine/vram/effect_sheet.node" }, at = [192, 0] }
 mode = "indexed_8bpp"
 size = [256, 256]
-palettes.effect_row_2 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 2] }
-palettes.effect_row_3 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 3] }
+palettes.effect_row_2 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 2] }
+palettes.effect_row_3 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 3] }
 cells.dryfield_factory_model_06604_0 = { rect = [0, 165, 76, 46], palette = "effect_row_3" }
 cells.dryfield_factory_model_06604_1 = { rect = [0, 0, 128, 165], palette = "effect_row_3" }
 cells.dryfield_factory_model_06604_2 = { rect = [128, 0, 128, 224], palette = "effect_row_2" }

@@ -1,12 +1,12 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [rifle_texture]
-uid = "uid://dv6ql3yvmy7j"
+uid = "uid://1jn0nh1gcy3df"
 template = "texture"
-page = { slot = { uid = "uid://7hpx62tky6nk", path = "res://engine/vram/held_weapon_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://0vbvrbvegc7hg", path = "res://engine/vram/held_weapon_sheet.node" }, at = [0, 0] }
 mode = "indexed_4bpp"
 size = [256, 64]
-palettes.default = { slot = { uid = "uid://qemb3djlk7f1", path = "res://engine/vram/held_weapon_palette.node" }, at = [0, 0] }
+palettes.default = { slot = { uid = "uid://30eyyep638mwd", path = "res://engine/vram/held_weapon_palette.node" }, at = [0, 0] }
 
 [rifle_texture.import]
 importer = "pe2.images@ora"
@@ -23,13 +23,13 @@ sha1 = "4d54c1f98e93b0dda842a5d2b020ecd301c292b0"
 palettes = { default = "d6e378f2f5ada3581b219b44e01f24e8e229f859" }
 
 [texture]
-uid = "uid://yky3uqqb5owm"
+uid = "uid://3yaqsrzm91g2p"
 template = "texture"
-page = { slot = { uid = "uid://w22e86j5tdow", path = "res://engine/vram/actor_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://3n3kzg78736wg", path = "res://engine/vram/actor_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [256, 256]
-palettes.default = { slot = { uid = "uid://m7hcmgasvw3o", path = "res://engine/vram/actor_palettes.node" }, at = [0, 0] }
-palettes.default_2 = { slot = { uid = "uid://m7hcmgasvw3o", path = "res://engine/vram/actor_palettes.node" }, at = [0, 1] }
+palettes.default = { slot = { uid = "uid://2h45jrvrnje24", path = "res://engine/vram/actor_palettes.node" }, at = [0, 0] }
+palettes.default_2 = { slot = { uid = "uid://2h45jrvrnje24", path = "res://engine/vram/actor_palettes.node" }, at = [0, 1] }
 cells.page_0 = { rect = [0, 0, 128, 256], palette = "default" }
 cells.page_1 = { rect = [128, 0, 128, 256], palette = "default_2" }
 

@@ -1,7 +1,7 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [gameplay]
-uid = "uid://3zg81cuz90q"
+uid = "uid://00cy292x3ddka"
 template = "file"
 slots = [
     { name = "sounds", type = "sound_bank" },
@@ -15,7 +15,7 @@ at = [{ stage = 0, file = 0 }]
 at = [{ stage = 0, file = 0 }]
 
 [title]
-uid = "uid://swvvgzpql4fk"
+uid = "uid://39m2v594g35xg"
 template = "file"
 
 [[title.slots]]
@@ -26,91 +26,91 @@ type = "sound_bank"
 name = "font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1lszyuxlyyz77", path = "res://ui/font/texture.node" } },
+    { image = { uid = "uid://6k5ngag9pmk5k", path = "res://ui/font/texture.node" } },
 ]
 
 [[title.slots]]
 name = "dialogue_palette"
 type = "palette"
 palettes = [
-    { name = "text_0", entries = 16, slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [0, 2] },
-    { name = "text_1", entries = 16, slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [16, 2] },
-    { name = "text_2", entries = 16, slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [32, 2] },
-    { name = "text_3", entries = 16, slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 2] },
-    { name = "plate", entries = 16, slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 3] },
-    { name = "unread", entries = 16, slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [0, 4] },
+    { name = "text_0", entries = 16, slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [0, 2] },
+    { name = "text_1", entries = 16, slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [16, 2] },
+    { name = "text_2", entries = 16, slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [32, 2] },
+    { name = "text_3", entries = 16, slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 2] },
+    { name = "plate", entries = 16, slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 3] },
+    { name = "unread", entries = 16, slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [0, 4] },
 ]
-upload = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" } }
+upload = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" } }
 
 [[title.slots]]
 name = "sheet_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node" } },
+    { image = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node" } },
 ]
 
 [[title.slots]]
 name = "sheet_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/shoulder" } },
-    { name = "row_inactive", entries = 16, slot = { uid = "uid://16npji49wkpmr", path = "res://engine/vram/ui_palettes.node" }, at = [16, 0] },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/player_name" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/frame" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/pe_fire" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/pe_wind" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/pe_water" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/pe_earth" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/status" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/arrow_up" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/cursor" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/gauge" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/disc" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/marker_targeted" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/background" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/portrait" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/weapon_battery" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/lock_on" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/range_around" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/other_item" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/background_pulse" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/caption_earth" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/caption_wind" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/action_cursor_hotspot" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/action_cursor" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/ammunition_ammo_40mm" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/empty" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/pe_fallback" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/ammunition_ammo_44_magnum" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/other_item_ammo_9mm" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/unidentified" } },
-    { palette = { uid = "uid://1phwsc8thzr3b", path = "res://ui/sheet/atlas.node", output = "palettes/key_item" } },
-    { name = "unread_ui_row_1_1", entries = 16, slot = { uid = "uid://16npji49wkpmr", path = "res://engine/vram/ui_palettes.node" }, at = [16, 1] },
-    { name = "unread_ui_row_1_2", entries = 16, slot = { uid = "uid://16npji49wkpmr", path = "res://engine/vram/ui_palettes.node" }, at = [32, 1] },
-    { name = "unread_ui_row_1_3", entries = 16, slot = { uid = "uid://16npji49wkpmr", path = "res://engine/vram/ui_palettes.node" }, at = [48, 1] },
-    { name = "unread_ui_row_1_4", entries = 16, slot = { uid = "uid://16npji49wkpmr", path = "res://engine/vram/ui_palettes.node" }, at = [64, 1] },
-    { name = "unread_ui_row_1_5", entries = 16, slot = { uid = "uid://16npji49wkpmr", path = "res://engine/vram/ui_palettes.node" }, at = [80, 1] },
-    { name = "unread_ui_row_1_6", entries = 16, slot = { uid = "uid://16npji49wkpmr", path = "res://engine/vram/ui_palettes.node" }, at = [96, 1] },
-    { name = "unread_ui_row_1_7", entries = 16, slot = { uid = "uid://16npji49wkpmr", path = "res://engine/vram/ui_palettes.node" }, at = [112, 1] },
-    { name = "unread_ui_row_1_8", entries = 16, slot = { uid = "uid://16npji49wkpmr", path = "res://engine/vram/ui_palettes.node" }, at = [128, 1] },
-    { name = "unread_ui_row_1_9", entries = 16, slot = { uid = "uid://16npji49wkpmr", path = "res://engine/vram/ui_palettes.node" }, at = [144, 1] },
-    { name = "unread_ui_row_1_10", entries = 16, slot = { uid = "uid://16npji49wkpmr", path = "res://engine/vram/ui_palettes.node" }, at = [160, 1] },
-    { name = "unread_ui_row_1_11", entries = 16, slot = { uid = "uid://16npji49wkpmr", path = "res://engine/vram/ui_palettes.node" }, at = [176, 1] },
-    { name = "unread_ui_row_1_12", entries = 16, slot = { uid = "uid://16npji49wkpmr", path = "res://engine/vram/ui_palettes.node" }, at = [192, 1] },
-    { name = "unread_ui_row_1_13", entries = 16, slot = { uid = "uid://16npji49wkpmr", path = "res://engine/vram/ui_palettes.node" }, at = [208, 1] },
-    { name = "unread_ui_row_1_14", entries = 16, slot = { uid = "uid://16npji49wkpmr", path = "res://engine/vram/ui_palettes.node" }, at = [224, 1] },
-    { name = "unread_ui_row_1_15", entries = 16, slot = { uid = "uid://16npji49wkpmr", path = "res://engine/vram/ui_palettes.node" }, at = [240, 1] },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/shoulder" } },
+    { name = "row_inactive", entries = 16, slot = { uid = "uid://4vty4afvscrp3", path = "res://engine/vram/ui_palettes.node" }, at = [16, 0] },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/player_name" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/frame" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/pe_fire" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/pe_wind" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/pe_water" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/pe_earth" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/status" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/arrow_up" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/cursor" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/gauge" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/disc" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/marker_targeted" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/background" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/portrait" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/weapon_battery" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/lock_on" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/range_around" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/other_item" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/background_pulse" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/caption_earth" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/caption_wind" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/action_cursor_hotspot" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/action_cursor" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/ammunition_ammo_40mm" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/empty" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/pe_fallback" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/ammunition_ammo_44_magnum" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/other_item_ammo_9mm" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/unidentified" } },
+    { palette = { uid = "uid://70n8xmhgt2e77", path = "res://ui/sheet/atlas.node", output = "palettes/key_item" } },
+    { name = "unread_ui_row_1_1", entries = 16, slot = { uid = "uid://4vty4afvscrp3", path = "res://engine/vram/ui_palettes.node" }, at = [16, 1] },
+    { name = "unread_ui_row_1_2", entries = 16, slot = { uid = "uid://4vty4afvscrp3", path = "res://engine/vram/ui_palettes.node" }, at = [32, 1] },
+    { name = "unread_ui_row_1_3", entries = 16, slot = { uid = "uid://4vty4afvscrp3", path = "res://engine/vram/ui_palettes.node" }, at = [48, 1] },
+    { name = "unread_ui_row_1_4", entries = 16, slot = { uid = "uid://4vty4afvscrp3", path = "res://engine/vram/ui_palettes.node" }, at = [64, 1] },
+    { name = "unread_ui_row_1_5", entries = 16, slot = { uid = "uid://4vty4afvscrp3", path = "res://engine/vram/ui_palettes.node" }, at = [80, 1] },
+    { name = "unread_ui_row_1_6", entries = 16, slot = { uid = "uid://4vty4afvscrp3", path = "res://engine/vram/ui_palettes.node" }, at = [96, 1] },
+    { name = "unread_ui_row_1_7", entries = 16, slot = { uid = "uid://4vty4afvscrp3", path = "res://engine/vram/ui_palettes.node" }, at = [112, 1] },
+    { name = "unread_ui_row_1_8", entries = 16, slot = { uid = "uid://4vty4afvscrp3", path = "res://engine/vram/ui_palettes.node" }, at = [128, 1] },
+    { name = "unread_ui_row_1_9", entries = 16, slot = { uid = "uid://4vty4afvscrp3", path = "res://engine/vram/ui_palettes.node" }, at = [144, 1] },
+    { name = "unread_ui_row_1_10", entries = 16, slot = { uid = "uid://4vty4afvscrp3", path = "res://engine/vram/ui_palettes.node" }, at = [160, 1] },
+    { name = "unread_ui_row_1_11", entries = 16, slot = { uid = "uid://4vty4afvscrp3", path = "res://engine/vram/ui_palettes.node" }, at = [176, 1] },
+    { name = "unread_ui_row_1_12", entries = 16, slot = { uid = "uid://4vty4afvscrp3", path = "res://engine/vram/ui_palettes.node" }, at = [192, 1] },
+    { name = "unread_ui_row_1_13", entries = 16, slot = { uid = "uid://4vty4afvscrp3", path = "res://engine/vram/ui_palettes.node" }, at = [208, 1] },
+    { name = "unread_ui_row_1_14", entries = 16, slot = { uid = "uid://4vty4afvscrp3", path = "res://engine/vram/ui_palettes.node" }, at = [224, 1] },
+    { name = "unread_ui_row_1_15", entries = 16, slot = { uid = "uid://4vty4afvscrp3", path = "res://engine/vram/ui_palettes.node" }, at = [240, 1] },
 ]
 
 [[title.slots]]
 name = "package"
 type = "package"
-package = { uid = "uid://pc4ree5f63i7", path = "res://packages/title.node" }
+package = { uid = "uid://2whzhx6pryphz", path = "res://packages/title.node" }
 
 [[title.streams]]
 name = "intro_disc_1"
 type = "movie"
-asset = { uid = "uid://1mke44i9w4b06", path = "res://stage0/movies/intro.node" }
+asset = { uid = "uid://6nym0xn1mp55p", path = "res://stage0/movies/intro.node" }
 disc = 1
 vram_x = 0
 vram_y = 0
@@ -124,7 +124,7 @@ upload_mode = 0
 [[title.streams]]
 name = "intro_disc_2"
 type = "movie"
-asset = { uid = "uid://1mke44i9w4b06", path = "res://stage0/movies/intro.node" }
+asset = { uid = "uid://6nym0xn1mp55p", path = "res://stage0/movies/intro.node" }
 disc = 2
 vram_x = 0
 vram_y = 0
@@ -144,28 +144,28 @@ at = [{ stage = 0, file = 1 }]
 chunks = { font_image = "be2e0e8b8369be9d2a7889b0335a6ee579de630c", dialogue_palette = "b770378551c0f0deda9e65172e056a817539c14f", sheet_image = "6891a8c4f5a876ab13c617bfa06851b3cdbbda4c", sheet_palette = "17188003fce13afabb38fed0a1d85b1e82622596" }
 
 [title_screen]
-uid = "uid://16bvb11pu8wbt"
+uid = "uid://4tmfsptvhb1x9"
 template = "file"
 
 [[title_screen.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://f1e963jhv4i4", path = "res://title/background.node" }
+asset = { uid = "uid://1py2rjatcfdcc", path = "res://title/background.node" }
 
 [[title_screen.slots]]
 name = "chrome_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://ise7wq932mjc", path = "res://title/chrome.node", output = "palettes/default" } },
-    { palette = { uid = "uid://ise7wq932mjc", path = "res://title/chrome.node", output = "palettes/default_2" } },
+    { palette = { uid = "uid://24mf2zy1et9cr", path = "res://title/chrome.node", output = "palettes/default" } },
+    { palette = { uid = "uid://24mf2zy1et9cr", path = "res://title/chrome.node", output = "palettes/default_2" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[title_screen.slots]]
 name = "chrome_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://ise7wq932mjc", path = "res://title/chrome.node" } },
+    { image = { uid = "uid://24mf2zy1et9cr", path = "res://title/chrome.node" } },
 ]
 
 [title_screen.from.USA]
@@ -177,14 +177,14 @@ at = [{ stage = 0, file = 2 }]
 chunks = { chrome_palette = "2d38102565e03e543c68396df95ab9a35247be24", chrome_image = "265dfbebeafa8446495f04515607ea05ffaa30f6" }
 
 [load_screen_detailed_caption]
-uid = "uid://17pgwew839yc7"
+uid = "uid://4znhxwmfe568q"
 template = "file"
 
 [[load_screen_detailed_caption.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -192,14 +192,14 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [load_screen_detailed_caption.from.USA]
 at = [{ stage = 0, file = 3 }]
@@ -210,14 +210,14 @@ at = [{ stage = 0, file = 3 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_dryfield_motel_room_6]
-uid = "uid://rwmh9qls3fia"
+uid = "uid://35yat5ewe0ra2"
 template = "file"
 
 [[load_screen_dryfield_motel_room_6.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -225,19 +225,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_dryfield_motel_room_6.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://8o2jk5et34ka", path = "res://load_screens/dryfield_motel_room_6/background.node" }
+asset = { uid = "uid://0znck0pvh3fpt", path = "res://load_screens/dryfield_motel_room_6/background.node" }
 
 [load_screen_dryfield_motel_room_6.from.USA]
 at = [{ stage = 0, file = 4 }]
@@ -248,14 +248,14 @@ at = [{ stage = 0, file = 4 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_acropolis_square]
-uid = "uid://9j09den9b98l"
+uid = "uid://12svb3chmh245"
 template = "file"
 
 [[load_screen_acropolis_square.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -263,19 +263,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_acropolis_square.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://z3no05xnxsb", path = "res://load_screens/acropolis_square/background.node" }
+asset = { uid = "uid://03hzht1ptszyb", path = "res://load_screens/acropolis_square/background.node" }
 
 [load_screen_acropolis_square.from.USA]
 at = [{ stage = 0, file = 5 }]
@@ -286,14 +286,14 @@ at = [{ stage = 0, file = 5 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_acropolis_other]
-uid = "uid://xnhrvhgisg39"
+uid = "uid://3ty3fnrr198kn"
 template = "file"
 
 [[load_screen_acropolis_other.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -301,19 +301,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_acropolis_other.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://1dtz8qcfbgmpr", path = "res://load_screens/acropolis_other/background.node" }
+asset = { uid = "uid://5p1m0kg2w17fz", path = "res://load_screens/acropolis_other/background.node" }
 
 [load_screen_acropolis_other.from.USA]
 at = [{ stage = 0, file = 6 }]
@@ -324,14 +324,14 @@ at = [{ stage = 0, file = 6 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_mist_arrival]
-uid = "uid://1x88eqf8vxsc7"
+uid = "uid://7wx2mgp1km75q"
 template = "file"
 
 [[load_screen_mist_arrival.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -339,19 +339,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_mist_arrival.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://1aq0jsm63w6oh", path = "res://load_screens/mist_arrival/background.node" }
+asset = { uid = "uid://5ap1ckg0v216h", path = "res://load_screens/mist_arrival/background.node" }
 
 [load_screen_mist_arrival.from.USA]
 at = [{ stage = 0, file = 7 }]
@@ -362,14 +362,14 @@ at = [{ stage = 0, file = 7 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_mist_departure]
-uid = "uid://6q4hd3kwtouy"
+uid = "uid://0rj864x9eb0rt"
 template = "file"
 
 [[load_screen_mist_departure.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -377,19 +377,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_mist_departure.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://j7skem9e6wkf", path = "res://load_screens/mist_departure/background.node" }
+asset = { uid = "uid://266f726ft4q2z", path = "res://load_screens/mist_departure/background.node" }
 
 [load_screen_mist_departure.from.USA]
 at = [{ stage = 0, file = 8 }]
@@ -400,14 +400,14 @@ at = [{ stage = 0, file = 8 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_unselected_9]
-uid = "uid://b1r3qlr5e7w6"
+uid = "uid://18bm6emvqer3p"
 template = "file"
 
 [[load_screen_unselected_9.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -415,14 +415,14 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [load_screen_unselected_9.from.USA]
 at = [{ stage = 0, file = 9 }]
@@ -433,14 +433,14 @@ at = [{ stage = 0, file = 9 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_dryfield_main_street]
-uid = "uid://1nf0kus3cfye5"
+uid = "uid://6s229mytc84yx"
 template = "file"
 
 [[load_screen_dryfield_main_street.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -448,19 +448,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_dryfield_main_street.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://4x46obzknjvc", path = "res://load_screens/dryfield_main_street/background.node" }
+asset = { uid = "uid://0hz4x1c66ex2r", path = "res://load_screens/dryfield_main_street/background.node" }
 
 [load_screen_dryfield_main_street.from.USA]
 at = [{ stage = 0, file = 10 }]
@@ -471,14 +471,14 @@ at = [{ stage = 0, file = 10 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_dryfield_trailer_coach]
-uid = "uid://1jhwdzl7xm2h1"
+uid = "uid://6aqt9bp7480r5"
 template = "file"
 
 [[load_screen_dryfield_trailer_coach.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -486,19 +486,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_dryfield_trailer_coach.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://1n8h4vuxcem6", path = "res://load_screens/dryfield_trailer_coach/background.node" }
+asset = { uid = "uid://060bd1wy35ffy", path = "res://load_screens/dryfield_trailer_coach/background.node" }
 
 [load_screen_dryfield_trailer_coach.from.USA]
 at = [{ stage = 0, file = 11 }]
@@ -509,14 +509,14 @@ at = [{ stage = 0, file = 11 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_dryfield_night_lobby_chapter_3]
-uid = "uid://1gc9m6fl98zlb"
+uid = "uid://5z6t7wrzsvwsf"
 template = "file"
 
 [[load_screen_dryfield_night_lobby_chapter_3.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -524,19 +524,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_dryfield_night_lobby_chapter_3.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://1ngvlhwnshr0h", path = "res://load_screens/dryfield_night_lobby_chapter_3/background.node" }
+asset = { uid = "uid://6s83qz71x8er1", path = "res://load_screens/dryfield_night_lobby_chapter_3/background.node" }
 
 [load_screen_dryfield_night_lobby_chapter_3.from.USA]
 at = [{ stage = 0, file = 12 }]
@@ -547,14 +547,14 @@ at = [{ stage = 0, file = 12 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_dryfield_night_trailer_chapter_3]
-uid = "uid://1k0y4y3bpenfa"
+uid = "uid://6cnnprzsbvrrp"
 template = "file"
 
 [[load_screen_dryfield_night_trailer_chapter_3.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -562,19 +562,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_dryfield_night_trailer_chapter_3.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://1rqegd9xmrb9v", path = "res://load_screens/dryfield_night_trailer_chapter_3/background.node" }
+asset = { uid = "uid://78tn22z5syeyk", path = "res://load_screens/dryfield_night_trailer_chapter_3/background.node" }
 
 [load_screen_dryfield_night_trailer_chapter_3.from.USA]
 at = [{ stage = 0, file = 13 }]
@@ -585,14 +585,14 @@ at = [{ stage = 0, file = 13 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_dryfield_night_other_chapter_3]
-uid = "uid://14rxpy0ra57ri"
+uid = "uid://4myvjb0mr9k4e"
 template = "file"
 
 [[load_screen_dryfield_night_other_chapter_3.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -600,19 +600,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_dryfield_night_other_chapter_3.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://1p0ovmfohl7dx", path = "res://load_screens/dryfield_night_other_chapter_3/background.node" }
+asset = { uid = "uid://6yxbhr5hgs6d5", path = "res://load_screens/dryfield_night_other_chapter_3/background.node" }
 
 [load_screen_dryfield_night_other_chapter_3.from.USA]
 at = [{ stage = 0, file = 14 }]
@@ -623,14 +623,14 @@ at = [{ stage = 0, file = 14 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_dryfield_night_other_chapter_4]
-uid = "uid://tqhfnsr43ub9"
+uid = "uid://3cm6k4kptj31n"
 template = "file"
 
 [[load_screen_dryfield_night_other_chapter_4.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -638,19 +638,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_dryfield_night_other_chapter_4.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://1mzy7nne0o1vi", path = "res://load_screens/dryfield_night_other_chapter_4/background.node" }
+asset = { uid = "uid://6qh4r6h4yehvy", path = "res://load_screens/dryfield_night_other_chapter_4/background.node" }
 
 [load_screen_dryfield_night_other_chapter_4.from.USA]
 at = [{ stage = 0, file = 15 }]
@@ -661,14 +661,14 @@ at = [{ stage = 0, file = 15 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_mine_refuge_chapter_4]
-uid = "uid://1qgusn0ctk7pb"
+uid = "uid://746r5n270247z"
 template = "file"
 
 [[load_screen_mine_refuge_chapter_4.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -676,19 +676,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_mine_refuge_chapter_4.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://12c0c5psu19yu", path = "res://load_screens/mine_refuge_chapter_4/background.node" }
+asset = { uid = "uid://4c1anffzkf1np", path = "res://load_screens/mine_refuge_chapter_4/background.node" }
 
 [load_screen_mine_refuge_chapter_4.from.USA]
 at = [{ stage = 0, file = 16 }]
@@ -699,14 +699,14 @@ at = [{ stage = 0, file = 16 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_shelter_sterilization_chapter_4]
-uid = "uid://ufzhiuguw4ua"
+uid = "uid://3f70hz0qq6qm2"
 template = "file"
 
 [[load_screen_shelter_sterilization_chapter_4.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -714,19 +714,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_shelter_sterilization_chapter_4.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://85n5kj3msav2", path = "res://load_screens/shelter_sterilization_chapter_4/background.node" }
+asset = { uid = "uid://0xshpzf8q85zy", path = "res://load_screens/shelter_sterilization_chapter_4/background.node" }
 
 [load_screen_shelter_sterilization_chapter_4.from.USA]
 at = [{ stage = 0, file = 17 }]
@@ -737,14 +737,14 @@ at = [{ stage = 0, file = 17 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_shelter_incinerator_chapter_4]
-uid = "uid://58tgk214r4o4"
+uid = "uid://0k54xdmgx7634"
 template = "file"
 
 [[load_screen_shelter_incinerator_chapter_4.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -752,19 +752,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_shelter_incinerator_chapter_4.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://1jma2af3929c5", path = "res://load_screens/shelter_incinerator_chapter_4/background.node" }
+asset = { uid = "uid://6b61dgyxt5865", path = "res://load_screens/shelter_incinerator_chapter_4/background.node" }
 
 [load_screen_shelter_incinerator_chapter_4.from.USA]
 at = [{ stage = 0, file = 18 }]
@@ -775,14 +775,14 @@ at = [{ stage = 0, file = 18 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_dryfield_night_lobby_chapter_4]
-uid = "uid://i6hjrttpfffs"
+uid = "uid://22dajwmbksp78"
 template = "file"
 
 [[load_screen_dryfield_night_lobby_chapter_4.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -790,19 +790,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_dryfield_night_lobby_chapter_4.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://1nma6kpcwdq1p", path = "res://load_screens/dryfield_night_lobby_chapter_4/background.node" }
+asset = { uid = "uid://6ssndfvd9298x", path = "res://load_screens/dryfield_night_lobby_chapter_4/background.node" }
 
 [load_screen_dryfield_night_lobby_chapter_4.from.USA]
 at = [{ stage = 0, file = 19 }]
@@ -813,14 +813,14 @@ at = [{ stage = 0, file = 19 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_dryfield_night_trailer_chapter_4]
-uid = "uid://1pt0ralb3p7sv"
+uid = "uid://71sbe85mmkcnz"
 template = "file"
 
 [[load_screen_dryfield_night_trailer_chapter_4.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -828,19 +828,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_dryfield_night_trailer_chapter_4.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://1kbc6mkb70d0e", path = "res://load_screens/dryfield_night_trailer_chapter_4/background.node" }
+asset = { uid = "uid://6dqdct16max6y", path = "res://load_screens/dryfield_night_trailer_chapter_4/background.node" }
 
 [load_screen_dryfield_night_trailer_chapter_4.from.USA]
 at = [{ stage = 0, file = 20 }]
@@ -851,14 +851,14 @@ at = [{ stage = 0, file = 20 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_shelter_laboratory_chapter_4]
-uid = "uid://9lljs66tyz8t"
+uid = "uid://1328m207w0pzd"
 template = "file"
 
 [[load_screen_shelter_laboratory_chapter_4.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -866,19 +866,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_shelter_laboratory_chapter_4.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://1r2ip9t02yrmx", path = "res://load_screens/shelter_laboratory_chapter_4/background.node" }
+asset = { uid = "uid://76d3c7z3844k9", path = "res://load_screens/shelter_laboratory_chapter_4/background.node" }
 
 [load_screen_shelter_laboratory_chapter_4.from.USA]
 at = [{ stage = 0, file = 21 }]
@@ -889,14 +889,14 @@ at = [{ stage = 0, file = 21 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_shelter_pod_chapter_4]
-uid = "uid://sxvs8brosrb9"
+uid = "uid://39qag3dh7n3a5"
 template = "file"
 
 [[load_screen_shelter_pod_chapter_4.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -904,19 +904,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_shelter_pod_chapter_4.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://5or9kvj74n2s", path = "res://load_screens/shelter_pod_chapter_4/background.node" }
+asset = { uid = "uid://0mrx6wmwrbm6m", path = "res://load_screens/shelter_pod_chapter_4/background.node" }
 
 [load_screen_shelter_pod_chapter_4.from.USA]
 at = [{ stage = 0, file = 22 }]
@@ -927,14 +927,14 @@ at = [{ stage = 0, file = 22 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_mine_refuge_chapter_5]
-uid = "uid://ajkxpccrwq37"
+uid = "uid://16gky4j3s9xrk"
 template = "file"
 
 [[load_screen_mine_refuge_chapter_5.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -942,19 +942,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_mine_refuge_chapter_5.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://1iif5xzzdeph4", path = "res://load_screens/mine_refuge_chapter_5/background.node" }
+asset = { uid = "uid://674kjfbpm50br", path = "res://load_screens/mine_refuge_chapter_5/background.node" }
 
 [load_screen_mine_refuge_chapter_5.from.USA]
 at = [{ stage = 0, file = 23 }]
@@ -965,14 +965,14 @@ at = [{ stage = 0, file = 23 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_shelter_sterilization_chapter_5]
-uid = "uid://ebpou1hnbjw6"
+uid = "uid://1map04hck293p"
 template = "file"
 
 [[load_screen_shelter_sterilization_chapter_5.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -980,19 +980,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_shelter_sterilization_chapter_5.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://1o0vmy1blcho", path = "res://load_screens/shelter_sterilization_chapter_5/background.node" }
+asset = { uid = "uid://062xcjgbxrrbw", path = "res://load_screens/shelter_sterilization_chapter_5/background.node" }
 
 [load_screen_shelter_sterilization_chapter_5.from.USA]
 at = [{ stage = 0, file = 24 }]
@@ -1003,14 +1003,14 @@ at = [{ stage = 0, file = 24 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_shelter_incinerator_chapter_5]
-uid = "uid://1qnszvquqjsay"
+uid = "uid://74xac9nddr20a"
 template = "file"
 
 [[load_screen_shelter_incinerator_chapter_5.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -1018,19 +1018,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_shelter_incinerator_chapter_5.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://1e243gzvq88p2", path = "res://load_screens/shelter_incinerator_chapter_5/background.node" }
+asset = { uid = "uid://5pw1b09h50h06", path = "res://load_screens/shelter_incinerator_chapter_5/background.node" }
 
 [load_screen_shelter_incinerator_chapter_5.from.USA]
 at = [{ stage = 0, file = 25 }]
@@ -1041,14 +1041,14 @@ at = [{ stage = 0, file = 25 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_dryfield_night_lobby_chapter_5]
-uid = "uid://f64yb3xhoesm"
+uid = "uid://1qdffnm8d09f6"
 template = "file"
 
 [[load_screen_dryfield_night_lobby_chapter_5.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -1056,19 +1056,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_dryfield_night_lobby_chapter_5.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://zu6uk5x53u59", path = "res://load_screens/dryfield_night_lobby_chapter_5/background.node" }
+asset = { uid = "uid://42xn5sn6a0n2x", path = "res://load_screens/dryfield_night_lobby_chapter_5/background.node" }
 
 [load_screen_dryfield_night_lobby_chapter_5.from.USA]
 at = [{ stage = 0, file = 26 }]
@@ -1079,14 +1079,14 @@ at = [{ stage = 0, file = 26 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_dryfield_night_trailer_chapter_5]
-uid = "uid://ymepp3j4ajkh"
+uid = "uid://3yffmz5vgn8ch"
 template = "file"
 
 [[load_screen_dryfield_night_trailer_chapter_5.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -1094,19 +1094,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_dryfield_night_trailer_chapter_5.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://5bk96ge6w8o5", path = "res://load_screens/dryfield_night_trailer_chapter_5/background.node" }
+asset = { uid = "uid://0ke22yf9nacf5", path = "res://load_screens/dryfield_night_trailer_chapter_5/background.node" }
 
 [load_screen_dryfield_night_trailer_chapter_5.from.USA]
 at = [{ stage = 0, file = 27 }]
@@ -1117,14 +1117,14 @@ at = [{ stage = 0, file = 27 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_shelter_laboratory_chapter_5]
-uid = "uid://rw44bocppzu9"
+uid = "uid://35wntad3stanh"
 template = "file"
 
 [[load_screen_shelter_laboratory_chapter_5.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -1132,19 +1132,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_shelter_laboratory_chapter_5.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://4tzbbta0acc3", path = "res://load_screens/shelter_laboratory_chapter_5/background.node" }
+asset = { uid = "uid://0hmz3bs6wmn7k", path = "res://load_screens/shelter_laboratory_chapter_5/background.node" }
 
 [load_screen_shelter_laboratory_chapter_5.from.USA]
 at = [{ stage = 0, file = 28 }]
@@ -1155,14 +1155,14 @@ at = [{ stage = 0, file = 28 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_shelter_pod_chapter_5]
-uid = "uid://u4rv3zmtctpk"
+uid = "uid://3e2kg1z3nysk8"
 template = "file"
 
 [[load_screen_shelter_pod_chapter_5.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -1170,19 +1170,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_shelter_pod_chapter_5.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://149hai4u8qurv", path = "res://load_screens/shelter_pod_chapter_5/background.node" }
+asset = { uid = "uid://4k2xp6sdhm7jb", path = "res://load_screens/shelter_pod_chapter_5/background.node" }
 
 [load_screen_shelter_pod_chapter_5.from.USA]
 at = [{ stage = 0, file = 29 }]
@@ -1193,14 +1193,14 @@ at = [{ stage = 0, file = 29 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_shelter_nursery]
-uid = "uid://1hvtbx7uq17k0"
+uid = "uid://64v6e27faj7m0"
 template = "file"
 
 [[load_screen_shelter_nursery.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -1208,19 +1208,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_shelter_nursery.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://1jtu3deyg2sq6", path = "res://load_screens/shelter_nursery/background.node" }
+asset = { uid = "uid://6byjmf2t6sxfe", path = "res://load_screens/shelter_nursery/background.node" }
 
 [load_screen_shelter_nursery.from.USA]
 at = [{ stage = 0, file = 30 }]
@@ -1231,14 +1231,14 @@ at = [{ stage = 0, file = 30 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_shelter_parking_chapter_5]
-uid = "uid://1uzlyc287dpt8"
+uid = "uid://7mq8nsrzw2tqc"
 template = "file"
 
 [[load_screen_shelter_parking_chapter_5.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -1246,19 +1246,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_shelter_parking_chapter_5.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://15g3f5aqtjrzk", path = "res://load_screens/shelter_parking_chapter_5/background.node" }
+asset = { uid = "uid://4qd9z0amz5pbg", path = "res://load_screens/shelter_parking_chapter_5/background.node" }
 
 [load_screen_shelter_parking_chapter_5.from.USA]
 at = [{ stage = 0, file = 31 }]
@@ -1269,14 +1269,14 @@ at = [{ stage = 0, file = 31 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_dryfield_night_other_chapter_5]
-uid = "uid://2q5addrv4mjy"
+uid = "uid://09ypvkk3cg9he"
 template = "file"
 
 [[load_screen_dryfield_night_other_chapter_5.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -1284,19 +1284,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_dryfield_night_other_chapter_5.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://mck1q36pjf7j", path = "res://load_screens/dryfield_night_other_chapter_5/background.node" }
+asset = { uid = "uid://2hmmy6dt4y55z", path = "res://load_screens/dryfield_night_other_chapter_5/background.node" }
 
 [load_screen_dryfield_night_other_chapter_5.from.USA]
 at = [{ stage = 0, file = 32 }]
@@ -1307,14 +1307,14 @@ at = [{ stage = 0, file = 32 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_unselected_33]
-uid = "uid://1qi9wepkcz2dc"
+uid = "uid://74bbp3h13arp0"
 template = "file"
 
 [[load_screen_unselected_33.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -1322,14 +1322,14 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [load_screen_unselected_33.from.USA]
 at = [{ stage = 0, file = 33 }]
@@ -1340,14 +1340,14 @@ at = [{ stage = 0, file = 33 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_unselected_34]
-uid = "uid://xckev3r1rfju"
+uid = "uid://3stm1jgng2s3t"
 template = "file"
 
 [[load_screen_unselected_34.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -1355,14 +1355,14 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [load_screen_unselected_34.from.USA]
 at = [{ stage = 0, file = 34 }]
@@ -1373,14 +1373,14 @@ at = [{ stage = 0, file = 34 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_shelter_heliport]
-uid = "uid://1xtmum2qfj5wt"
+uid = "uid://7z2jgsyda0pxd"
 template = "file"
 
 [[load_screen_shelter_heliport.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -1388,19 +1388,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_shelter_heliport.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://wan52dw75k5p", path = "res://load_screens/shelter_heliport/background.node" }
+asset = { uid = "uid://3nzf5s7tstb2d", path = "res://load_screens/shelter_heliport/background.node" }
 
 [load_screen_shelter_heliport.from.USA]
 at = [{ stage = 0, file = 35 }]
@@ -1411,14 +1411,14 @@ at = [{ stage = 0, file = 35 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_shelter_sterilization_chapter_6]
-uid = "uid://ppvb06a786qf"
+uid = "uid://2xyk241yka0rq"
 template = "file"
 
 [[load_screen_shelter_sterilization_chapter_6.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -1426,19 +1426,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_shelter_sterilization_chapter_6.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://i460g81giqgy", path = "res://load_screens/shelter_sterilization_chapter_6/background.node" }
+asset = { uid = "uid://225ser3tbd2m2", path = "res://load_screens/shelter_sterilization_chapter_6/background.node" }
 
 [load_screen_shelter_sterilization_chapter_6.from.USA]
 at = [{ stage = 0, file = 36 }]
@@ -1449,14 +1449,14 @@ at = [{ stage = 0, file = 36 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_shelter_laboratory_chapter_6]
-uid = "uid://5v3sxb6fwyg5"
+uid = "uid://0ndgwfpkwqbb5"
 template = "file"
 
 [[load_screen_shelter_laboratory_chapter_6.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -1464,19 +1464,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_shelter_laboratory_chapter_6.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://5r79s23ufk4d", path = "res://load_screens/shelter_laboratory_chapter_6/background.node" }
+asset = { uid = "uid://0n0v7t05dvzcx", path = "res://load_screens/shelter_laboratory_chapter_6/background.node" }
 
 [load_screen_shelter_laboratory_chapter_6.from.USA]
 at = [{ stage = 0, file = 37 }]
@@ -1487,14 +1487,14 @@ at = [{ stage = 0, file = 37 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_shelter_parking_chapter_6]
-uid = "uid://12a1rry5a72de"
+uid = "uid://4btyzd48fmse2"
 template = "file"
 
 [[load_screen_shelter_parking_chapter_6.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -1502,19 +1502,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_shelter_parking_chapter_6.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://1x0lzku3u6ogy", path = "res://load_screens/shelter_parking_chapter_6/background.node" }
+asset = { uid = "uid://7w4agqktattv2", path = "res://load_screens/shelter_parking_chapter_6/background.node" }
 
 [load_screen_shelter_parking_chapter_6.from.USA]
 at = [{ stage = 0, file = 38 }]
@@ -1525,14 +1525,14 @@ at = [{ stage = 0, file = 38 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_dryfield_other]
-uid = "uid://1lybdgksxs5q3"
+uid = "uid://6kpy041c5bz7v"
 template = "file"
 
 [[load_screen_dryfield_other.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -1540,19 +1540,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_dryfield_other.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://1x0do78jqca67", path = "res://load_screens/dryfield_other/background.node" }
+asset = { uid = "uid://7w3jgk5pnb13z", path = "res://load_screens/dryfield_other/background.node" }
 
 [load_screen_dryfield_other.from.USA]
 at = [{ stage = 0, file = 39 }]
@@ -1563,14 +1563,14 @@ at = [{ stage = 0, file = 39 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [load_screen_shelter_parking_chapter_4]
-uid = "uid://ecjsb96p4obf"
+uid = "uid://1mdcw3m670d8v"
 template = "file"
 
 [[load_screen_shelter_parking_chapter_4.slots]]
 name = "caption_font_image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node" } },
+    { image = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node" } },
 ]
 page_slots = 3
 
@@ -1578,19 +1578,19 @@ page_slots = 3
 name = "caption_font_palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
-    { palette = { uid = "uid://1ctxcectnfq4q", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/default" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x16" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x32" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x48" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x64" } },
+    { palette = { uid = "uid://5jchm189qjz8a", path = "res://ui/caption_font/texture.node", output = "palettes/x80" } },
 ]
-upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } }
+upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } }
 
 [[load_screen_shelter_parking_chapter_4.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://sxfxggcfx5wn", path = "res://load_screens/shelter_parking_chapter_4/background.node" }
+asset = { uid = "uid://39nwqky6kkes7", path = "res://load_screens/shelter_parking_chapter_4/background.node" }
 
 [load_screen_shelter_parking_chapter_4.from.USA]
 at = [{ stage = 0, file = 40 }]
@@ -1601,10 +1601,10 @@ at = [{ stage = 0, file = 40 }]
 chunks = { caption_font_image = "b74465538751adb80ee4804069306f129585106c", caption_font_palette = "e523af5c11086379eac181adbaf5a69ca234abcd" }
 
 [mode_splash_replay]
-uid = "uid://g000rcmpgwbb"
+uid = "uid://1teentdp3rp4q"
 template = "file"
 slots = [
-    { name = "splash", type = "bs", asset = { uid = "uid://v8csf3kvq7fo", path = "res://game_modes/replay/splash.node" } },
+    { name = "splash", type = "bs", asset = { uid = "uid://3j34hwv991ss4", path = "res://game_modes/replay/splash.node" } },
 ]
 
 [mode_splash_replay.from.USA]
@@ -1614,10 +1614,10 @@ at = [{ stage = 0, file = 41 }]
 at = [{ stage = 0, file = 41 }]
 
 [mode_splash_bounty]
-uid = "uid://1aw2pq7mu0a70"
+uid = "uid://5b9q43g93g6cw"
 template = "file"
 slots = [
-    { name = "splash", type = "bs", asset = { uid = "uid://10m6n69uui9ek", path = "res://game_modes/bounty/splash.node" } },
+    { name = "splash", type = "bs", asset = { uid = "uid://45rj618v2j9gw", path = "res://game_modes/bounty/splash.node" } },
 ]
 
 [mode_splash_bounty.from.USA]
@@ -1627,10 +1627,10 @@ at = [{ stage = 0, file = 42 }]
 at = [{ stage = 0, file = 42 }]
 
 [mode_splash_scavenger]
-uid = "uid://u10dv6m2nou5"
+uid = "uid://3dpce39cwynvx"
 template = "file"
 slots = [
-    { name = "splash", type = "bs", asset = { uid = "uid://14n91xjmf1x0w", path = "res://game_modes/scavenger/splash.node" } },
+    { name = "splash", type = "bs", asset = { uid = "uid://4mfmpvqp9an3g", path = "res://game_modes/scavenger/splash.node" } },
 ]
 
 [mode_splash_scavenger.from.USA]
@@ -1640,10 +1640,10 @@ at = [{ stage = 0, file = 43 }]
 at = [{ stage = 0, file = 43 }]
 
 [mode_splash_nightmare]
-uid = "uid://o6t6wtq81ok7"
+uid = "uid://2rbsnrjwykcmq"
 template = "file"
 slots = [
-    { name = "splash", type = "bs", asset = { uid = "uid://mrlsxgise63x", path = "res://game_modes/nightmare/splash.node" } },
+    { name = "splash", type = "bs", asset = { uid = "uid://2k5gq72zrwykd", path = "res://game_modes/nightmare/splash.node" } },
 ]
 
 [mode_splash_nightmare.from.USA]

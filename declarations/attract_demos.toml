@@ -2,21 +2,21 @@
 
 # The attract demos, in the order the title plays them: each a file of saved state and the room's logo.
 [demos]
-uid = "uid://6p4qnxbnkvf7"
+uid = "uid://0rf10rasd8brk"
 template = "list"
 items = [
-    { uid = "uid://j9yxdst1ap8z", path = "res://stage0/companions.node", output = "files/akropolis_square" },
-    { uid = "uid://j9yxdst1ap8z", path = "res://stage0/companions.node", output = "files/dryfield_main_street" },
-    { uid = "uid://j9yxdst1ap8z", path = "res://stage0/companions.node", output = "files/dryfield_underpass" },
+    { uid = "uid://26dhd2trmvmtk", path = "res://stage0/companions.node", output = "files/akropolis_square" },
+    { uid = "uid://26dhd2trmvmtk", path = "res://stage0/companions.node", output = "files/dryfield_main_street" },
+    { uid = "uid://26dhd2trmvmtk", path = "res://stage0/companions.node", output = "files/dryfield_underpass" },
 ]
 
 [logo]
-uid = "uid://tudppllo4muy"
+uid = "uid://3d0vgfg1wet5t"
 template = "texture"
-page = { slot = { uid = "uid://1ndxe29dxqbxv", path = "res://engine/vram/shared_sheets.node" }, at = [64, 0] }
+page = { slot = { uid = "uid://6ryh5vq2q1rzk", path = "res://engine/vram/shared_sheets.node" }, at = [64, 0] }
 mode = "indexed_8bpp"
 size = [128, 64]
-palettes.default = { slot = { uid = "uid://wpn0tw2abf5i", path = "res://engine/vram/shared_palettes.node" }, at = [0, 1] }
+palettes.default = { slot = { uid = "uid://3qg5hrnr1hwvp", path = "res://engine/vram/shared_palettes.node" }, at = [0, 1] }
 
 [logo.import]
 importer = "pe2.images@ora"
@@ -33,12 +33,12 @@ sha1 = "9773576ae8f973ca2902e4e782b28a740925a25a"
 palettes = { default = "9b1bf0cd993dfb8bdfc03951b20b24ae1ba75fd0" }
 
 [logo_shadow]
-uid = "uid://owlpds0b4ml8"
+uid = "uid://2tzhtwf69jdjw"
 template = "texture"
-page = { slot = { uid = "uid://1ndxe29dxqbxv", path = "res://engine/vram/shared_sheets.node" }, at = [64, 64] }
+page = { slot = { uid = "uid://6ryh5vq2q1rzk", path = "res://engine/vram/shared_sheets.node" }, at = [64, 64] }
 mode = "indexed_8bpp"
 size = [128, 64]
-palettes.default = { slot = { uid = "uid://wpn0tw2abf5i", path = "res://engine/vram/shared_palettes.node" }, at = [0, 0] }
+palettes.default = { slot = { uid = "uid://3qg5hrnr1hwvp", path = "res://engine/vram/shared_palettes.node" }, at = [0, 0] }
 
 [logo_shadow.import]
 importer = "pe2.images@ora"

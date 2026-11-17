@@ -1,7 +1,7 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [base]
-uid = "uid://1jplau75nov80"
+uid = "uid://6bgsk95yqekrg"
 template = "file"
 
 [[base.slots]]
@@ -16,22 +16,22 @@ type = "sound_bank"
 name = "dialogue_0_atlas"
 type = "image"
 pages = [
-    { image = { uid = "uid://1vn0pz2xvzdem", path = "res://stages/akropolis/rooms/plaza/dialogue_0_atlas.node" } },
+    { image = { uid = "uid://7q39as1f8sccy", path = "res://stages/akropolis/rooms/plaza/dialogue_0_atlas.node" } },
 ]
 
 [[base.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://f324lztforcz", path = "res://stages/akropolis/rooms/plaza/radio.node", output = "palettes/default" } },
+    { palette = { uid = "uid://1q3fjz2ztt4w3", path = "res://stages/akropolis/rooms/plaza/radio.node", output = "palettes/default" } },
 ]
-upload = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 8], size = [320, 3] }
+upload = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 8], size = [320, 3] }
 
 [[base.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://f324lztforcz", path = "res://stages/akropolis/rooms/plaza/radio.node" } },
+    { image = { uid = "uid://1q3fjz2ztt4w3", path = "res://stages/akropolis/rooms/plaza/radio.node" } },
 ]
 page_slots = 3
 
@@ -42,12 +42,12 @@ type = "package"
 [[base.slots]]
 name = "bundle"
 type = "bundle"
-bundle = { uid = "uid://1b2cwcbnlek8q", path = "res://stages/akropolis/rooms/plaza/files/bundle.node" }
+bundle = { uid = "uid://5by409pc5kzqt", path = "res://stages/akropolis/rooms/plaza/files/bundle.node" }
 
 [[base.streams]]
 name = "movie_2_0"
 type = "movie"
-asset = { uid = "uid://t61gouhjlji3", path = "res://stages/akropolis/rooms/plaza/streams/movie_2_0.node" }
+asset = { uid = "uid://3aht6r8emj37v", path = "res://stages/akropolis/rooms/plaza/streams/movie_2_0.node" }
 view = 2
 vram_x = 0
 vram_y = 24
@@ -61,7 +61,7 @@ upload_mode = 0
 [[base.streams]]
 name = "movie_2_1"
 type = "movie"
-asset = { uid = "uid://5l3drpbi5xpw", path = "res://stages/akropolis/rooms/plaza/streams/movie_2_1.node" }
+asset = { uid = "uid://0md0h160xhszm", path = "res://stages/akropolis/rooms/plaza/streams/movie_2_1.node" }
 view = 2
 vram_x = 0
 vram_y = 24
@@ -75,7 +75,7 @@ upload_mode = 0
 [[base.streams]]
 name = "movie_2_2"
 type = "movie"
-asset = { uid = "uid://5cnknapc733z", path = "res://stages/akropolis/rooms/plaza/streams/movie_2_2.node" }
+asset = { uid = "uid://0khkjqkk11yvz", path = "res://stages/akropolis/rooms/plaza/streams/movie_2_2.node" }
 view = 2
 vram_x = 0
 vram_y = 24
@@ -89,7 +89,7 @@ upload_mode = 0
 [[base.streams]]
 name = "movie_2_3"
 type = "movie"
-asset = { uid = "uid://173h3kt6ct6iq", path = "res://stages/akropolis/rooms/plaza/streams/movie_2_3.node" }
+asset = { uid = "uid://4xe4cm4401yj2", path = "res://stages/akropolis/rooms/plaza/streams/movie_2_3.node" }
 view = 2
 vram_x = 0
 vram_y = 24
@@ -103,7 +103,7 @@ upload_mode = 0
 [[base.streams]]
 name = "movie_2_4"
 type = "movie"
-asset = { uid = "uid://1l2vrc8q5s5lf", path = "res://stages/akropolis/rooms/plaza/streams/movie_2_4.node" }
+asset = { uid = "uid://6ggvjwd446p2k", path = "res://stages/akropolis/rooms/plaza/streams/movie_2_4.node" }
 view = 2
 vram_x = 0
 vram_y = 24
@@ -117,7 +117,7 @@ upload_mode = 0
 [[base.streams]]
 name = "movie_2_5"
 type = "movie"
-asset = { uid = "uid://i8ybru8lsm6z", path = "res://stages/akropolis/rooms/plaza/streams/movie_2_5.node" }
+asset = { uid = "uid://22nav4je6pn2v", path = "res://stages/akropolis/rooms/plaza/streams/movie_2_5.node" }
 view = 2
 vram_x = 0
 vram_y = 24
@@ -131,7 +131,7 @@ upload_mode = 0
 [[base.streams]]
 name = "movie_100"
 type = "movie"
-asset = { uid = "uid://1wylkczfvlb8o", path = "res://stages/akropolis/rooms/plaza/movies/movie_100.node" }
+asset = { uid = "uid://7vxsf5phepxs8", path = "res://stages/akropolis/rooms/plaza/movies/movie_100.node" }
 vram_x = 0
 vram_y = 24
 frame_limit = 655
@@ -150,10 +150,10 @@ at = [{ stage = 1, folder = 501, file = 0 }]
 chunks = { palette = "e0fba54081099a907d06dfe2ab043ecee25cecb7", image = "a6db9ab1ac9e357ee4f7fd31e010dc18296fef03", dialogue_0_atlas = "cb93df1e724a86a7aa8c24205f2894cf1470609f" }
 
 [bundle]
-uid = "uid://1b2cwcbnlek8q"
+uid = "uid://5by409pc5kzqt"
 template = "bundle"
 resources = [
-    { index = 0, type = "dialogue", dialogue = { uid = "uid://13691w97m02sv", path = "res://stages/akropolis/rooms/plaza/dialogue_0.node" } },
+    { index = 0, type = "dialogue", dialogue = { uid = "uid://4f3h85cb95w1f", path = "res://stages/akropolis/rooms/plaza/dialogue_0.node" } },
 ]
 
 [bundle.from.USA]

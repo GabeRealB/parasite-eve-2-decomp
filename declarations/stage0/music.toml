@@ -1,7 +1,7 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [sequence_05]
-uid = "uid://1g1izp3y0uyiw"
+uid = "uid://5y3y82dp0rgj8"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -14,7 +14,7 @@ at = [{ stage = 0, file = 40105 }]
 at = [{ stage = 0, file = 40105 }]
 
 [sequence_06]
-uid = "uid://1kiyiq84wujsk"
+uid = "uid://6eg58rctbjvxm"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -27,7 +27,7 @@ at = [{ stage = 0, file = 40106 }]
 at = [{ stage = 0, file = 40106 }]
 
 [sequence_09]
-uid = "uid://18j02jum95ydo"
+uid = "uid://52nes2ppck7jc"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -40,7 +40,7 @@ at = [{ stage = 0, file = 40109 }]
 at = [{ stage = 0, file = 40109 }]
 
 [sequence_11]
-uid = "uid://mem0i9992cg0"
+uid = "uid://2hvaeaev2ga40"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -53,7 +53,7 @@ at = [{ stage = 0, file = 40111 }]
 at = [{ stage = 0, file = 40111 }]
 
 [sequence_12]
-uid = "uid://1de9wh07uxmxu"
+uid = "uid://5mem533r9k332"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -66,7 +66,7 @@ at = [{ stage = 0, file = 40112 }]
 at = [{ stage = 0, file = 40112 }]
 
 [sequence_17]
-uid = "uid://1rwjb8wupfuu8"
+uid = "uid://79ejjapnbceq0"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -79,7 +79,7 @@ at = [{ stage = 0, file = 40117 }]
 at = [{ stage = 0, file = 40117 }]
 
 [sequence_18]
-uid = "uid://1ik3k85qp1zi7"
+uid = "uid://67a1x713j86qz"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -92,7 +92,7 @@ at = [{ stage = 0, file = 40118 }]
 at = [{ stage = 0, file = 40118 }]
 
 [sequence_20]
-uid = "uid://1n160ivu3pt53"
+uid = "uid://6qn363dbektp7"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -105,7 +105,7 @@ at = [{ stage = 0, file = 40120 }]
 at = [{ stage = 0, file = 40120 }]
 
 [sequence_21]
-uid = "uid://fqz41kuu6hy7"
+uid = "uid://1sh4tjb5m0djz"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -118,7 +118,7 @@ at = [{ stage = 0, file = 40121 }]
 at = [{ stage = 0, file = 40121 }]
 
 [sequence_22]
-uid = "uid://1k3f9mu4620eu"
+uid = "uid://6cxpzjk91g94p"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -131,7 +131,7 @@ at = [{ stage = 0, file = 40122 }]
 at = [{ stage = 0, file = 40122 }]
 
 [sequence_23]
-uid = "uid://j4d0m95b8hku"
+uid = "uid://25vak03kwmefy"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -144,7 +144,7 @@ at = [{ stage = 0, file = 40123 }]
 at = [{ stage = 0, file = 40123 }]
 
 [sequence_29]
-uid = "uid://1cbfza5bob2ou"
+uid = "uid://5ggh1g312snjy"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -157,7 +157,7 @@ at = [{ stage = 0, file = 40129 }]
 at = [{ stage = 0, file = 40129 }]
 
 [sequence_30]
-uid = "uid://13foc5lotrw1q"
+uid = "uid://4g24kaeb9m1zy"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -170,7 +170,7 @@ at = [{ stage = 0, file = 40130 }]
 at = [{ stage = 0, file = 40130 }]
 
 [sequence_31]
-uid = "uid://yxoiooywxo58"
+uid = "uid://3zm30fqd1er3w"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -183,7 +183,7 @@ at = [{ stage = 0, file = 40131 }]
 at = [{ stage = 0, file = 40131 }]
 
 [sequence_32]
-uid = "uid://13k3wurmv4cxk"
+uid = "uid://4ggh6zj02brbr"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -196,7 +196,7 @@ at = [{ stage = 0, file = 40132 }]
 at = [{ stage = 0, file = 40132 }]
 
 [sequence_33]
-uid = "uid://driaza0usc80"
+uid = "uid://1j92cw73z0tq0"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -209,7 +209,7 @@ at = [{ stage = 0, file = 40133 }]
 at = [{ stage = 0, file = 40133 }]
 
 [sequence_34]
-uid = "uid://13ueawvx45je6"
+uid = "uid://4hhyb9vepd2be"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -222,7 +222,7 @@ at = [{ stage = 0, file = 40134 }]
 at = [{ stage = 0, file = 40134 }]
 
 [sequence_35]
-uid = "uid://1mrr4w2zl99tc"
+uid = "uid://6pph0f7v8ppqg"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -235,7 +235,7 @@ at = [{ stage = 0, file = 40135 }]
 at = [{ stage = 0, file = 40135 }]
 
 [sequence_36]
-uid = "uid://hg1qqbzz6ggc"
+uid = "uid://1zqf65ta70dyc"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -248,7 +248,7 @@ at = [{ stage = 0, file = 40136 }]
 at = [{ stage = 0, file = 40136 }]
 
 [sequence_37]
-uid = "uid://1k60ngg9xmm7i"
+uid = "uid://6d64h9cwdk7qe"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -261,7 +261,7 @@ at = [{ stage = 0, file = 40137 }]
 at = [{ stage = 0, file = 40137 }]
 
 [sequence_38]
-uid = "uid://b9at92meioys"
+uid = "uid://1944fpsk23574"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -274,7 +274,7 @@ at = [{ stage = 0, file = 40138 }]
 at = [{ stage = 0, file = 40138 }]
 
 [sequence_41]
-uid = "uid://16c81dh59335s"
+uid = "uid://4tnmhqaargqy0"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -287,7 +287,7 @@ at = [{ stage = 0, file = 40141 }]
 at = [{ stage = 0, file = 40141 }]
 
 [sequence_42]
-uid = "uid://wdj11rfy3tt"
+uid = "uid://03949tf12rmq1"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -300,7 +300,7 @@ at = [{ stage = 0, file = 40142 }]
 at = [{ stage = 0, file = 40142 }]
 
 [sequence_43]
-uid = "uid://8kmt7yb9hicq"
+uid = "uid://0za7e4rbc231a"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -313,7 +313,7 @@ at = [{ stage = 0, file = 40143 }]
 at = [{ stage = 0, file = 40143 }]
 
 [sequence_44]
-uid = "uid://lnbt7o50vbb2"
+uid = "uid://2f2q9zxsb3fqy"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -326,7 +326,7 @@ at = [{ stage = 0, file = 40144 }]
 at = [{ stage = 0, file = 40144 }]
 
 [sequence_45]
-uid = "uid://1q84hkdsu2n6d"
+uid = "uid://73acxkt9xwzyn"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -339,7 +339,7 @@ at = [{ stage = 0, file = 40145 }]
 at = [{ stage = 0, file = 40145 }]
 
 [sequence_46]
-uid = "uid://b51e24l8rk10"
+uid = "uid://18p9mcez0nph4"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -352,7 +352,7 @@ at = [{ stage = 0, file = 40146 }]
 at = [{ stage = 0, file = 40146 }]
 
 [sequence_47]
-uid = "uid://4uuv6mliiai"
+uid = "uid://00frq8mreq6gt"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -365,7 +365,7 @@ at = [{ stage = 0, file = 40147 }]
 at = [{ stage = 0, file = 40147 }]
 
 [sequence_48]
-uid = "uid://l07ook2d6dxj"
+uid = "uid://2cqnbztjswg87"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -378,7 +378,7 @@ at = [{ stage = 0, file = 40148 }]
 at = [{ stage = 0, file = 40148 }]
 
 [sequence_49]
-uid = "uid://qafqclsp0ip4"
+uid = "uid://301c9zz2ngnx8"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -391,7 +391,7 @@ at = [{ stage = 0, file = 40149 }]
 at = [{ stage = 0, file = 40149 }]
 
 [sequence_50]
-uid = "uid://8uyt6j5yn6sy"
+uid = "uid://10bs712hebj1j"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -404,7 +404,7 @@ at = [{ stage = 0, file = 40150 }]
 at = [{ stage = 0, file = 40150 }]
 
 [sequence_55]
-uid = "uid://97zbbideok5u"
+uid = "uid://11p1hx3zbazgj"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -417,7 +417,7 @@ at = [{ stage = 0, file = 40155 }]
 at = [{ stage = 0, file = 40155 }]
 
 [sequence_56]
-uid = "uid://154ny3o69x5qv"
+uid = "uid://4p867xpq80q2q"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -430,7 +430,7 @@ at = [{ stage = 0, file = 40156 }]
 at = [{ stage = 0, file = 40156 }]
 
 [sequence_57]
-uid = "uid://1bp4dt9360mtm"
+uid = "uid://5e81epztqqxca"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -443,7 +443,7 @@ at = [{ stage = 0, file = 40157 }]
 at = [{ stage = 0, file = 40157 }]
 
 [sequence_58]
-uid = "uid://175l83ahtt4l6"
+uid = "uid://4xn0468f5wfbt"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -456,7 +456,7 @@ at = [{ stage = 0, file = 40158 }]
 at = [{ stage = 0, file = 40158 }]
 
 [sequence_59]
-uid = "uid://bhky4c0nyc2v"
+uid = "uid://19z11y2fhba57"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -469,7 +469,7 @@ at = [{ stage = 0, file = 40159 }]
 at = [{ stage = 0, file = 40159 }]
 
 [sequence_60]
-uid = "uid://68jk54ww0kw7"
+uid = "uid://0ps585yc9s2e7"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -482,7 +482,7 @@ at = [{ stage = 0, file = 40160 }]
 at = [{ stage = 0, file = 40160 }]
 
 [sequence_61]
-uid = "uid://hreqibvou7bo"
+uid = "uid://20wbr7428x94m"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -495,7 +495,7 @@ at = [{ stage = 0, file = 40161 }]
 at = [{ stage = 0, file = 40161 }]
 
 [sequence_62]
-uid = "uid://tl8wdamvue8f"
+uid = "uid://3c36cda50m6mf"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -508,7 +508,7 @@ at = [{ stage = 0, file = 40162 }]
 at = [{ stage = 0, file = 40162 }]
 
 [sequence_63]
-uid = "uid://n3bgh7x1rpw2"
+uid = "uid://2mbhtnhbt8c6j"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -521,7 +521,7 @@ at = [{ stage = 0, file = 40163 }]
 at = [{ stage = 0, file = 40163 }]
 
 [sequence_65]
-uid = "uid://pizwhyhbm5cr"
+uid = "uid://2x88xyegzswwv"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -534,7 +534,7 @@ at = [{ stage = 0, file = 40165 }]
 at = [{ stage = 0, file = 40165 }]
 
 [sequence_66]
-uid = "uid://8a5713gbaxwc"
+uid = "uid://0y85ecam04s8w"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -547,7 +547,7 @@ at = [{ stage = 0, file = 40166 }]
 at = [{ stage = 0, file = 40166 }]
 
 [sequence_67]
-uid = "uid://7une7cc11hao"
+uid = "uid://0wnvb9z7wsqpg"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -560,7 +560,7 @@ at = [{ stage = 0, file = 40167 }]
 at = [{ stage = 0, file = 40167 }]
 
 [sequence_68]
-uid = "uid://kow1gud449cr"
+uid = "uid://2bjwphthwsg2v"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -573,7 +573,7 @@ at = [{ stage = 0, file = 40168 }]
 at = [{ stage = 0, file = 40168 }]
 
 [sequence_69]
-uid = "uid://ti2kbo6styi0"
+uid = "uid://3brwbh04va1z8"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -586,7 +586,7 @@ at = [{ stage = 0, file = 40169 }]
 at = [{ stage = 0, file = 40169 }]
 
 [sequence_70]
-uid = "uid://1liuska4cqqjt"
+uid = "uid://6j4qdrgbkhh79"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -599,7 +599,7 @@ at = [{ stage = 0, file = 40170 }]
 at = [{ stage = 0, file = 40170 }]
 
 [sequence_71]
-uid = "uid://1vmh7vct0lgqn"
+uid = "uid://7q1h1arfbtpzz"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -612,7 +612,7 @@ at = [{ stage = 0, file = 40171 }]
 at = [{ stage = 0, file = 40171 }]
 
 [sequence_72]
-uid = "uid://7vtvn4411dqh"
+uid = "uid://0wsnzgmv1rb69"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -625,7 +625,7 @@ at = [{ stage = 0, file = 40172 }]
 at = [{ stage = 0, file = 40172 }]
 
 [sequence_73]
-uid = "uid://6va9ymjtguo9"
+uid = "uid://0s30fmyd7wj29"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -638,7 +638,7 @@ at = [{ stage = 0, file = 40173 }]
 at = [{ stage = 0, file = 40173 }]
 
 [sequence_74]
-uid = "uid://74ad3l2aedtp"
+uid = "uid://0t07z0gdkqqvx"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -651,7 +651,7 @@ at = [{ stage = 0, file = 40174 }]
 at = [{ stage = 0, file = 40174 }]
 
 [sequence_75]
-uid = "uid://1dka8cq257qn6"
+uid = "uid://5n24k3wy7v3x2"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -664,7 +664,7 @@ at = [{ stage = 0, file = 40175 }]
 at = [{ stage = 0, file = 40175 }]
 
 [sequence_76]
-uid = "uid://v61xbaeay4qm"
+uid = "uid://3hvnbwmakbvky"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -677,7 +677,7 @@ at = [{ stage = 0, file = 40176 }]
 at = [{ stage = 0, file = 40176 }]
 
 [sequence_77]
-uid = "uid://apgxj3jprg1v"
+uid = "uid://173qvrfcqpqr3"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -690,7 +690,7 @@ at = [{ stage = 0, file = 40177 }]
 at = [{ stage = 0, file = 40177 }]
 
 [sequence_78]
-uid = "uid://43r4t054lbu"
+uid = "uid://00dafr0b2geft"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -703,7 +703,7 @@ at = [{ stage = 0, file = 40178 }]
 at = [{ stage = 0, file = 40178 }]
 
 [sequence_79]
-uid = "uid://h4in5bgsgh8f"
+uid = "uid://1yj105a5yz1sz"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -716,7 +716,7 @@ at = [{ stage = 0, file = 40179 }]
 at = [{ stage = 0, file = 40179 }]
 
 [sequence_80]
-uid = "uid://r3hh5shblhut"
+uid = "uid://32zpvk9g50755"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -729,7 +729,7 @@ at = [{ stage = 0, file = 40180 }]
 at = [{ stage = 0, file = 40180 }]
 
 [sequence_81]
-uid = "uid://1xtihb6djbk"
+uid = "uid://0069h48vam18g"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -742,7 +742,7 @@ at = [{ stage = 0, file = 40181 }]
 at = [{ stage = 0, file = 40181 }]
 
 [sequence_82]
-uid = "uid://18z43491v11bf"
+uid = "uid://549s03t66jvzb"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -755,7 +755,7 @@ at = [{ stage = 0, file = 40182 }]
 at = [{ stage = 0, file = 40182 }]
 
 [sequence_83]
-uid = "uid://1dntjcdjui5rb"
+uid = "uid://5ndm22ss3vhx7"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -768,7 +768,7 @@ at = [{ stage = 0, file = 40183 }]
 at = [{ stage = 0, file = 40183 }]
 
 [sequence_85]
-uid = "uid://uycco198c54y"
+uid = "uid://3h2m4xcp3d082"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -781,7 +781,7 @@ at = [{ stage = 0, file = 40185 }]
 at = [{ stage = 0, file = 40185 }]
 
 [sequence_86]
-uid = "uid://39w6wozk9d4t"
+uid = "uid://0bytwhf536anx"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -794,7 +794,7 @@ at = [{ stage = 0, file = 40186 }]
 at = [{ stage = 0, file = 40186 }]
 
 [sequence_89]
-uid = "uid://xrtso1lgyu6u"
+uid = "uid://3vc5v55kherap"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -807,7 +807,7 @@ at = [{ stage = 0, file = 40189 }]
 at = [{ stage = 0, file = 40189 }]
 
 [sequence_90]
-uid = "uid://1t97wijlvhh82"
+uid = "uid://7ecne20zs253j"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -820,7 +820,7 @@ at = [{ stage = 0, file = 40190 }]
 at = [{ stage = 0, file = 40190 }]
 
 [sequence_93]
-uid = "uid://132udud2643b5"
+uid = "uid://4erf5gxnfchy1"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -833,7 +833,7 @@ at = [{ stage = 0, file = 40193 }]
 at = [{ stage = 0, file = 40193 }]
 
 [sequence_94]
-uid = "uid://i9hbg9cow5ji"
+uid = "uid://22q1na1t9gf0e"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -846,7 +846,7 @@ at = [{ stage = 0, file = 40194 }]
 at = [{ stage = 0, file = 40194 }]
 
 [sequence_95]
-uid = "uid://4yz6y0nv2is4"
+uid = "uid://0j56acze1f1mm"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -859,7 +859,7 @@ at = [{ stage = 0, file = 40195 }]
 at = [{ stage = 0, file = 40195 }]
 
 [sequence_96]
-uid = "uid://17zgfk32b000h"
+uid = "uid://50nzq6tzygrrh"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -872,7 +872,7 @@ at = [{ stage = 0, file = 40196 }]
 at = [{ stage = 0, file = 40196 }]
 
 [sequence_97]
-uid = "uid://1n65u3n14cgpd"
+uid = "uid://6r5a7x31m2dwh"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },
@@ -885,7 +885,7 @@ at = [{ stage = 0, file = 40197 }]
 at = [{ stage = 0, file = 40197 }]
 
 [sequence_98]
-uid = "uid://gkz3btywcwf8"
+uid = "uid://1wjj6e2vef9s4"
 template = "file"
 slots = [
     { name = "data", type = "sequence" },

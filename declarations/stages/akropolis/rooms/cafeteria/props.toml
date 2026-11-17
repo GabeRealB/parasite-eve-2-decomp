@@ -1,15 +1,15 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [container]
-uid = "uid://1kh9tjaccx59w"
+uid = "uid://6eap20xgk2d7m"
 template = "texture"
-page = { slot = { uid = "uid://mlk4og23ganv", path = "res://engine/vram/room_model_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://2jhwd2y1zhh7v", path = "res://engine/vram/room_model_sheet.node" }, at = [0, 0] }
 mode = "indexed_4bpp"
 size = [256, 256]
-palettes.pain_reliever = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 0] }
-palettes.stim = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [16, 0] }
-palettes.ammunition = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [96, 0] }
-palettes.default = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [176, 0] }
+palettes.pain_reliever = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 0] }
+palettes.stim = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [16, 0] }
+palettes.ammunition = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [96, 0] }
+palettes.default = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [176, 0] }
 variants.default = { palette = "default" }
 variants.stim = { palette = "stim" }
 variants.pain_reliever = { palette = "pain_reliever" }
@@ -30,13 +30,13 @@ sha1 = "cf9ed5fdd2508eaf02d8b025be4d208b0c6a628c"
 palettes = { default = "f463efbf6a4702b2828c74dbe29753d07f8c5801", stim = "446d9d88a7824f0fda646bb10c2729bf93723522", pain_reliever = "9b382e8d84e2bd0ba0a9107cad362eef47487560", ammunition = "24d412eaad362c291e8a0b08b04ca63b9c57e8de" }
 
 [model]
-uid = "uid://78u9qvsagvui"
+uid = "uid://0tf12srf6sbst"
 template = "texture"
-page = { slot = { uid = "uid://xi3z21iyfb30", path = "res://engine/vram/room_sprite_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://3tcm2nd97rqyw", path = "res://engine/vram/room_sprite_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [128, 256]
-palettes.loose_prop = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 0] }
-palettes.default = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 3] }
+palettes.loose_prop = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 0] }
+palettes.default = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 3] }
 variants.default = { palette = "default" }
 variants.loose_prop = { palette = "loose_prop" }
 
@@ -55,12 +55,12 @@ sha1 = "05a24705ba2544bd45ec559e205fdf9b2cdb63e8"
 palettes = { default = "1a18cea47648422f0ad8958da6874d1776efe9ca", loose_prop = "d066cc61aaacb6b64a31999b3a4a6047da3793eb" }
 
 [puff]
-uid = "uid://5igeqovcfi78"
+uid = "uid://0m4echgvt4wf4"
 template = "texture"
-page = { slot = { uid = "uid://17nhe5wbc0j3b", path = "res://engine/vram/effect_sheet.node" }, at = [192, 0] }
+page = { slot = { uid = "uid://4zf3gxjjk8e57", path = "res://engine/vram/effect_sheet.node" }, at = [192, 0] }
 mode = "indexed_4bpp"
 size = [240, 160]
-palettes.default = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 9] }
+palettes.default = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 9] }
 cells.puff_0 = { rect = [0, 0, 48, 48], palette = "default" }
 cells.puff_1 = { rect = [48, 0, 48, 48], palette = "default" }
 cells.puff_2 = { rect = [96, 0, 48, 48], palette = "default" }

@@ -2,29 +2,29 @@
 # under the first bank binding it (tools/config/editor/sounds.py).
 
 [bank]
-uid = "uid://1hvronjcmctq9"
+uid = "uid://64v1nzygvd5w1"
 template = "sound_bank"
 instruments = [
-    { uid = "uid://6erffozs1q8w", path = "res://weapons/hypervelocity/sounds/instrument_0.node" },
+    { uid = "uid://0qdbek22xv0s0", path = "res://weapons/hypervelocity/sounds/instrument_0.node" },
 ]
 scripts = [
-    { uid = "uid://gpxvvxg5vw1t", path = "res://weapons/hypervelocity/sounds/script_0.node" },
-    { uid = "uid://10gh2t4lvsep3", path = "res://weapons/hypervelocity/sounds/script_1.node" },
-    { uid = "uid://uas50ccb5u9u", path = "res://weapons/hypervelocity/sounds/script_2.node" },
-    { uid = "uid://12b28kw3pdy7", path = "res://weapons/hypervelocity/sounds/script_3.node" },
-    { uid = "uid://1l4ap1dwnm08g", path = "res://weapons/hypervelocity/sounds/script_4.node" },
-    { uid = "uid://q4ya7iweac9b", path = "res://weapons/hypervelocity/sounds/script_5.node" },
-    { uid = "uid://1qe62mdcfdvym", path = "res://weapons/hypervelocity/sounds/script_6.node" },
+    { uid = "uid://1x2p98c0xxt81", path = "res://weapons/hypervelocity/sounds/script_0.node" },
+    { uid = "uid://4560t9gpevb37", path = "res://weapons/hypervelocity/sounds/script_1.node" },
+    { uid = "uid://3ep3rzzxtf0w2", path = "res://weapons/hypervelocity/sounds/script_2.node" },
+    { uid = "uid://03wcnhjpg1dez", path = "res://weapons/hypervelocity/sounds/script_3.node" },
+    { uid = "uid://6gnekrd689cdg", path = "res://weapons/hypervelocity/sounds/script_4.node" },
+    { uid = "uid://2zfjc19n5f2mf", path = "res://weapons/hypervelocity/sounds/script_5.node" },
+    { uid = "uid://73y0zhmd52mge", path = "res://weapons/hypervelocity/sounds/script_6.node" },
 ]
 samples = [
-    { uid = "uid://1vdnh6u2hbgzd", path = "res://weapons/hypervelocity/sounds/sample_0.node" },
-    { uid = "uid://1bfzhedo7navy", path = "res://weapons/hypervelocity/sounds/sample_1.node" },
-    { uid = "uid://14aaxghmybyt1", path = "res://weapons/hypervelocity/sounds/sample_2.node" },
-    { uid = "uid://1654mvcq5ra63", path = "res://weapons/hypervelocity/sounds/sample_3.node" },
-    { uid = "uid://1aihv5787jkwp", path = "res://weapons/hypervelocity/sounds/sample_4.node" },
-    { uid = "uid://1ts9nzfk2f39m", path = "res://weapons/hypervelocity/sounds/sample_5.node" },
-    { uid = "uid://1q5t5iril6wjp", path = "res://weapons/hypervelocity/sounds/sample_6.node" },
-    { uid = "uid://19rqngm0axy4", path = "res://weapons/hypervelocity/sounds/sample_7.node" },
+    { uid = "uid://7p4vw4n0af0xs", path = "res://weapons/hypervelocity/sounds/sample_0.node" },
+    { uid = "uid://5dac2rmdgqbey", path = "res://weapons/hypervelocity/sounds/sample_1.node" },
+    { uid = "uid://4k5k7s62ve3qn", path = "res://weapons/hypervelocity/sounds/sample_2.node" },
+    { uid = "uid://4sykakn41se9v", path = "res://weapons/hypervelocity/sounds/sample_3.node" },
+    { uid = "uid://59xm1xyqgm9ws", path = "res://weapons/hypervelocity/sounds/sample_4.node" },
+    { uid = "uid://7gagws8a0502a", path = "res://weapons/hypervelocity/sounds/sample_5.node" },
+    { uid = "uid://732wc4t3yxnt5", path = "res://weapons/hypervelocity/sounds/sample_6.node" },
+    { uid = "uid://04mm6w30718jw", path = "res://weapons/hypervelocity/sounds/sample_7.node" },
 ]
 
 [bank.from.USA]
@@ -32,70 +32,70 @@ at = [{ stage = 0, file = 10322, slot = "sounds" }]
 sha1 = "b22bd71959b0cac63ae52e22cca0083dcd6918f0"
 
 [script_0]
-uid = "uid://gpxvvxg5vw1t"
+uid = "uid://1x2p98c0xxt81"
 template = "sound_script"
 instruments = [
-    { uid = "uid://6erffozs1q8w", path = "res://weapons/hypervelocity/sounds/instrument_0.node" },
+    { uid = "uid://0qdbek22xv0s0", path = "res://weapons/hypervelocity/sounds/instrument_0.node" },
 ]
 
 [script_1]
-uid = "uid://10gh2t4lvsep3"
+uid = "uid://4560t9gpevb37"
 template = "sound_script"
 instruments = [
-    { uid = "uid://6erffozs1q8w", path = "res://weapons/hypervelocity/sounds/instrument_0.node" },
+    { uid = "uid://0qdbek22xv0s0", path = "res://weapons/hypervelocity/sounds/instrument_0.node" },
 ]
 
 [script_2]
-uid = "uid://uas50ccb5u9u"
+uid = "uid://3ep3rzzxtf0w2"
 template = "sound_script"
 instruments = [
-    { uid = "uid://6erffozs1q8w", path = "res://weapons/hypervelocity/sounds/instrument_0.node" },
+    { uid = "uid://0qdbek22xv0s0", path = "res://weapons/hypervelocity/sounds/instrument_0.node" },
 ]
 
 [script_3]
-uid = "uid://12b28kw3pdy7"
+uid = "uid://03wcnhjpg1dez"
 template = "sound_script"
 instruments = [
-    { uid = "uid://6erffozs1q8w", path = "res://weapons/hypervelocity/sounds/instrument_0.node" },
+    { uid = "uid://0qdbek22xv0s0", path = "res://weapons/hypervelocity/sounds/instrument_0.node" },
 ]
 
 [script_4]
-uid = "uid://1l4ap1dwnm08g"
+uid = "uid://6gnekrd689cdg"
 template = "sound_script"
 instruments = [
-    { uid = "uid://6erffozs1q8w", path = "res://weapons/hypervelocity/sounds/instrument_0.node" },
+    { uid = "uid://0qdbek22xv0s0", path = "res://weapons/hypervelocity/sounds/instrument_0.node" },
 ]
 
 [script_5]
-uid = "uid://q4ya7iweac9b"
+uid = "uid://2zfjc19n5f2mf"
 template = "sound_script"
 instruments = [
-    { uid = "uid://6erffozs1q8w", path = "res://weapons/hypervelocity/sounds/instrument_0.node" },
+    { uid = "uid://0qdbek22xv0s0", path = "res://weapons/hypervelocity/sounds/instrument_0.node" },
 ]
 
 [script_6]
-uid = "uid://1qe62mdcfdvym"
+uid = "uid://73y0zhmd52mge"
 template = "sound_script"
 instruments = [
-    { uid = "uid://6erffozs1q8w", path = "res://weapons/hypervelocity/sounds/instrument_0.node" },
+    { uid = "uid://0qdbek22xv0s0", path = "res://weapons/hypervelocity/sounds/instrument_0.node" },
 ]
 
 [instrument_0]
-uid = "uid://6erffozs1q8w"
+uid = "uid://0qdbek22xv0s0"
 template = "instrument"
 samples = [
-    { uid = "uid://1vdnh6u2hbgzd", path = "res://weapons/hypervelocity/sounds/sample_0.node" },
-    { uid = "uid://1bfzhedo7navy", path = "res://weapons/hypervelocity/sounds/sample_1.node" },
-    { uid = "uid://14aaxghmybyt1", path = "res://weapons/hypervelocity/sounds/sample_2.node" },
-    { uid = "uid://1654mvcq5ra63", path = "res://weapons/hypervelocity/sounds/sample_3.node" },
-    { uid = "uid://1aihv5787jkwp", path = "res://weapons/hypervelocity/sounds/sample_4.node" },
-    { uid = "uid://1ts9nzfk2f39m", path = "res://weapons/hypervelocity/sounds/sample_5.node" },
-    { uid = "uid://1q5t5iril6wjp", path = "res://weapons/hypervelocity/sounds/sample_6.node" },
-    { uid = "uid://19rqngm0axy4", path = "res://weapons/hypervelocity/sounds/sample_7.node" },
+    { uid = "uid://7p4vw4n0af0xs", path = "res://weapons/hypervelocity/sounds/sample_0.node" },
+    { uid = "uid://5dac2rmdgqbey", path = "res://weapons/hypervelocity/sounds/sample_1.node" },
+    { uid = "uid://4k5k7s62ve3qn", path = "res://weapons/hypervelocity/sounds/sample_2.node" },
+    { uid = "uid://4sykakn41se9v", path = "res://weapons/hypervelocity/sounds/sample_3.node" },
+    { uid = "uid://59xm1xyqgm9ws", path = "res://weapons/hypervelocity/sounds/sample_4.node" },
+    { uid = "uid://7gagws8a0502a", path = "res://weapons/hypervelocity/sounds/sample_5.node" },
+    { uid = "uid://732wc4t3yxnt5", path = "res://weapons/hypervelocity/sounds/sample_6.node" },
+    { uid = "uid://04mm6w30718jw", path = "res://weapons/hypervelocity/sounds/sample_7.node" },
 ]
 
 [sample_0]
-uid = "uid://1vdnh6u2hbgzd"
+uid = "uid://7p4vw4n0af0xs"
 template = "sound"
 rate = 22050
 
@@ -107,7 +107,7 @@ source = "sound.wav"
 sha1 = "3de3e74c1b5efd15df5f82c0dba35d3e7d0c124c"
 
 [sample_1]
-uid = "uid://1bfzhedo7navy"
+uid = "uid://5dac2rmdgqbey"
 template = "sound"
 rate = 11025
 
@@ -119,7 +119,7 @@ source = "sound.wav"
 sha1 = "9caa65180893c9f3dddf73920e64d2fef911ed37"
 
 [sample_2]
-uid = "uid://14aaxghmybyt1"
+uid = "uid://4k5k7s62ve3qn"
 template = "sound"
 rate = 11025
 mode = "low"
@@ -132,7 +132,7 @@ source = "sound.wav"
 sha1 = "3f4bb2f8893e93960c18aab1931ecbae185af383"
 
 [sample_3]
-uid = "uid://1654mvcq5ra63"
+uid = "uid://4sykakn41se9v"
 template = "sound"
 rate = 11025
 
@@ -144,7 +144,7 @@ source = "sound.wav"
 sha1 = "b1723416a6d2915e718fda1e5af189669bde7fd5"
 
 [sample_4]
-uid = "uid://1aihv5787jkwp"
+uid = "uid://59xm1xyqgm9ws"
 template = "sound"
 rate = 11025
 
@@ -156,7 +156,7 @@ source = "sound.wav"
 sha1 = "cfb35d1268a2d722cba222a297e66f58e0f16c3a"
 
 [sample_5]
-uid = "uid://1ts9nzfk2f39m"
+uid = "uid://7gagws8a0502a"
 template = "sound"
 rate = 11025
 
@@ -168,7 +168,7 @@ source = "sound.wav"
 sha1 = "7dc2ba4721f67903c2cae91e13ced0f4313cf284"
 
 [sample_6]
-uid = "uid://1q5t5iril6wjp"
+uid = "uid://732wc4t3yxnt5"
 template = "sound"
 rate = 11025
 
@@ -180,7 +180,7 @@ source = "sound.wav"
 sha1 = "5179aa5db3de4b33167f0a3edf4c72af998dd08d"
 
 [sample_7]
-uid = "uid://19rqngm0axy4"
+uid = "uid://04mm6w30718jw"
 template = "sound"
 rate = 1378
 mode = "low"

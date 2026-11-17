@@ -1,12 +1,12 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [pod_still_0]
-uid = "uid://1r7l4xblgoyj9"
+uid = "uid://76xhzdtenye6n"
 template = "texture"
-page = { slot = { uid = "uid://w22e86j5tdow", path = "res://engine/vram/actor_sheet.node" }, at = [192, 0] }
+page = { slot = { uid = "uid://3n3kzg78736wg", path = "res://engine/vram/actor_sheet.node" }, at = [192, 0] }
 mode = "indexed_8bpp"
 size = [320, 240]
-palettes.row_0 = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
+palettes.row_0 = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
 
 [pod_still_0.import]
 importer = "pe2.images@ora"
@@ -23,12 +23,12 @@ sha1 = "cb73dc4a28b9680235be9a12cc8ffd03df320fa2"
 palettes = { row_0 = "4bbbc3e9f1b379845747fecd44925b5304eccc68" }
 
 [pod_still_1]
-uid = "uid://j7yrmr0nuxxf"
+uid = "uid://26713t60qdbj3"
 template = "texture"
-page = { slot = { uid = "uid://xi3z21iyfb30", path = "res://engine/vram/room_sprite_sheet.node" }, at = [64, 0] }
+page = { slot = { uid = "uid://3tcm2nd97rqyw", path = "res://engine/vram/room_sprite_sheet.node" }, at = [64, 0] }
 mode = "indexed_8bpp"
 size = [320, 240]
-palettes.row_0 = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
+palettes.row_0 = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" }, at = [0, 0] }
 
 [pod_still_1.import]
 importer = "pe2.images@ora"

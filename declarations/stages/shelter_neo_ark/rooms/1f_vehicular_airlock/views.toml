@@ -1,7 +1,7 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [view1_background]
-uid = "uid://1uhwdo7fzdivw"
+uid = "uid://7jxra70j0dbyw"
 template = "background"
 format = "bs"
 
@@ -17,7 +17,7 @@ at = [{ stage = 5, folder = 201, file = 1, slot = "background" }]
 sha1 = "9dbf9f61250318a81390a691b49d19d5f31ca292"
 
 [view2_background]
-uid = "uid://1fbix1cnjwmx7"
+uid = "uid://5vfg8jdvgxtrb"
 template = "background"
 format = "bs"
 
@@ -33,7 +33,7 @@ at = [{ stage = 5, folder = 201, file = 2, slot = "background" }]
 sha1 = "88748eb203b36de22943c026ee54aa6f42bf37e5"
 
 [view3_background]
-uid = "uid://1sdps27cf2kun"
+uid = "uid://7b6bs1hw2fs8f"
 template = "background"
 format = "bs"
 

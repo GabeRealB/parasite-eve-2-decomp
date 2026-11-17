@@ -1,9 +1,9 @@
 # Declarations: the text of akropolis's dialogues, by key (tools/config/editor/dialogue.py).
 
 [dialogue]
-uid = "uid://15e4yena0gh1e"
+uid = "uid://4q6yj903bm4j2"
 template = "string_table"
 layers = [
-    { op = "uid://19asravi1hpai" },
+    { op = "uid://55fq8tm1r4cta" },
     { op = "output", name = "strings" },
 ]

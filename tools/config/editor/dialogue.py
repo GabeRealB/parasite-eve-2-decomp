@@ -42,6 +42,7 @@ import declarations as declared  # noqa: E402
 import init  # noqa: E402
 import plan as plans  # noqa: E402
 import toml_out  # noqa: E402
+import uids  # noqa: E402
 
 PLATES = HERE.parents[1] / "peassets" / "cap_plates.tsv"
 UI = "ui/dialogue"
@@ -68,7 +69,7 @@ SECTION = re.compile(r"^\[\[?([^\].]+)")
 
 
 def uid_for(kind: str, path: str) -> str:
-    return init.uid_text(int.from_bytes(hashlib.sha1(f"{kind}:{path}".encode()).digest()[:8], "big") >> 1)
+    return uids.hashed(f"{kind}:{path}")
 
 
 def ref(path: str, kind: str) -> dict:

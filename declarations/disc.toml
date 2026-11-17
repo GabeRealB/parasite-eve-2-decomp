@@ -3,7 +3,7 @@
 # sha1. The slots name them in turn, so a project made from the declarations has them filled.
 
 [license]                       # the system area's license data
-uid = "uid://vdx31ffeypvs"
+uid = "uid://3jn6psjkscmc8"
 template = "binary"
 format = "bin"
 
@@ -16,7 +16,7 @@ at = [{ disc = "disk1", slot = "license" }, { disc = "disk2", slot = "license" }
 sha1 = "80ffd037f7882ae26edd53cb29d3d40963f51ccd"
 
 [system_config_1]               # SYSTEM.CNF: boots the disc's executable
-uid = "uid://8aay9n5xeqyy"
+uid = "uid://0y8p23jn0498a"
 template = "text"
 format = "cnf"
 
@@ -29,7 +29,7 @@ at = [{ disc = "disk1", slot = "SYSTEM.CNF" }]
 sha1 = "6298f0029515aa8a2e3022c6418351443a366cae"
 
 [system_config_2]
-uid = "uid://jqe4f7yh1mge"
+uid = "uid://282vws0fdkm7e"
 template = "text"
 format = "cnf"
 
@@ -42,7 +42,7 @@ at = [{ disc = "disk2", slot = "SYSTEM.CNF" }]
 sha1 = "b5849ec861e3f2f03e9ed560877be0b714dd4f6e"
 
 [disc_marker]                   # PE_DISK.01 and .02: the same bytes on both discs, told apart by their names
-uid = "uid://1g0xo6rrbudqm"
+uid = "uid://5y20pszkse20e"
 template = "binary"
 format = "bin"
 
@@ -55,7 +55,7 @@ at = [{ disc = "disk1", slot = "PE_DISK.01" }, { disc = "disk2", slot = "PE_DISK
 sha1 = "d1f47474b02834625925f06811c39f1fb8009f33"
 
 [init_image]                    # INIT.BS
-uid = "uid://1skpauej8oul1"
+uid = "uid://7bx1snfn2ah6n"
 template = "background"
 format = "bs"
 
@@ -71,7 +71,7 @@ at = [{ disc = "disk1", slot = "INIT.BS" }, { disc = "disk2", slot = "INIT.BS" }
 sha1 = "fb9ff8dd31fa2e3d8ad4d035fd935912db452b1d"
 
 [dummy]                         # DUMMY.DMY
-uid = "uid://kz8sahthlcdt"
+uid = "uid://2cmgmbqxh41qh"
 template = "binary"
 format = "bin"
 

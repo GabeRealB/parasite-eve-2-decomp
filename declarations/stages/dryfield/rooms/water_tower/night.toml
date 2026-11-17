@@ -1,20 +1,20 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [folder]
-uid = "uid://e8hfn9ahqy46"
+uid = "uid://1m06dv6qv761p"
 template = "folder"
 files = [
-    { name = "base", id = 0, asset = { uid = "uid://1g8a7jjmoa40", path = "res://stages/dryfield/rooms/water_tower/night/files/base.node" } },
-    { name = "view1", id = 1, asset = { uid = "uid://1kr4wfq4gzwh7", path = "res://stages/dryfield/rooms/water_tower/night/files/view1.node" } },
-    { name = "view2", id = 2, asset = { uid = "uid://1x4n6kfcqlpbk", path = "res://stages/dryfield/rooms/water_tower/night/files/view2.node" } },
-    { name = "view3", id = 3, asset = { uid = "uid://dxytfku398a1", path = "res://stages/dryfield/rooms/water_tower/night/files/view3.node" } },
-    { name = "view4", id = 4, asset = { uid = "uid://1799o5ryttmd9", path = "res://stages/dryfield/rooms/water_tower/night/files/view4.node" } },
-    { name = "view5", id = 5, asset = { uid = "uid://x9weipmgmid8", path = "res://stages/dryfield/rooms/water_tower/night/files/view5.node" } },
-    { name = "view6", id = 6, asset = { uid = "uid://o9mtnyrshfda", path = "res://stages/dryfield/rooms/water_tower/night/files/view6.node" } },
-    { name = "view7", id = 7, asset = { uid = "uid://lh9dxvd2j93e", path = "res://stages/dryfield/rooms/water_tower/night/files/view7.node" } },
-    { name = "view8", id = 8, asset = { uid = "uid://w2txvmvhhzju", path = "res://stages/dryfield/rooms/water_tower/night/files/view8.node" } },
-    { name = "view9", id = 9, asset = { uid = "uid://1o2oseqbizsjv", path = "res://stages/dryfield/rooms/water_tower/night/files/view9.node" } },
-    { name = "view10", id = 10, asset = { uid = "uid://lbgj73hlyu72", path = "res://stages/dryfield/rooms/water_tower/night/files/view10.node" } },
+    { name = "base", id = 0, asset = { uid = "uid://059kefq4epesg", path = "res://stages/dryfield/rooms/water_tower/night/files/base.node" } },
+    { name = "view1", id = 1, asset = { uid = "uid://6faq06b5yq3sb", path = "res://stages/dryfield/rooms/water_tower/night/files/view1.node" } },
+    { name = "view2", id = 2, asset = { uid = "uid://7whdm223bmvbg", path = "res://stages/dryfield/rooms/water_tower/night/files/view2.node" } },
+    { name = "view3", id = 3, asset = { uid = "uid://1jy1hn3xxnb99", path = "res://stages/dryfield/rooms/water_tower/night/files/view3.node" } },
+    { name = "view4", id = 4, asset = { uid = "uid://4y0ye128v02vx", path = "res://stages/dryfield/rooms/water_tower/night/files/view4.node" } },
+    { name = "view5", id = 5, asset = { uid = "uid://3shyxb0h1pfkw", path = "res://stages/dryfield/rooms/water_tower/night/files/view5.node" } },
+    { name = "view6", id = 6, asset = { uid = "uid://2rmz1ayr8cc0e", path = "res://stages/dryfield/rooms/water_tower/night/files/view6.node" } },
+    { name = "view7", id = 7, asset = { uid = "uid://2ef0th4mwaypa", path = "res://stages/dryfield/rooms/water_tower/night/files/view7.node" } },
+    { name = "view8", id = 8, asset = { uid = "uid://3n63fvw1p8yst", path = "res://stages/dryfield/rooms/water_tower/night/files/view8.node" } },
+    { name = "view9", id = 9, asset = { uid = "uid://6vey6ryvbdyab", path = "res://stages/dryfield/rooms/water_tower/night/files/view9.node" } },
+    { name = "view10", id = 10, asset = { uid = "uid://2dw5z1wzwqnjy", path = "res://stages/dryfield/rooms/water_tower/night/files/view10.node" } },
 ]
 
 [folder.from.USA]
@@ -24,16 +24,16 @@ at = [{ stage = 3, folder = 2001 }]
 at = [{ stage = 3, folder = 2001 }]
 
 [dialogue_0_atlas]
-uid = "uid://extnt9hptcn3"
+uid = "uid://1pjfjmh6kmmhz"
 template = "texture"
-page = { slot = { uid = "uid://2t95olu7p2b1", path = "res://engine/vram/dialogue_glyph_page.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://0a8srtee3zhqd", path = "res://engine/vram/dialogue_glyph_page.node" }, at = [0, 0] }
 mode = "indexed_4bpp"
 size = [248, 32]
-palettes.text_0 = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [0, 2] }
-palettes.text_1 = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [16, 2] }
-palettes.text_2 = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [32, 2] }
-palettes.text_3 = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 2] }
-palettes.plate = { slot = { uid = "uid://lmjscox2t1qy", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 3] }
+palettes.text_0 = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [0, 2] }
+palettes.text_1 = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [16, 2] }
+palettes.text_2 = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [32, 2] }
+palettes.text_3 = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 2] }
+palettes.plate = { slot = { uid = "uid://2f06dfanf750t", path = "res://engine/vram/dialogue_palettes.node" }, at = [48, 3] }
 
 [dialogue_0_atlas.import]
 importer = "pe2.images@ora"

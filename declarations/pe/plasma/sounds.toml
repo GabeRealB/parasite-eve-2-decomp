@@ -2,18 +2,18 @@
 # under the first bank binding it (tools/config/editor/sounds.py).
 
 [level_1]
-uid = "uid://tox9vhs9bd6s"
+uid = "uid://3cf4fnmn1z044"
 template = "sound_bank"
 instruments = [
-    { uid = "uid://tpp5wb9iifz5", path = "res://pe/plasma/sounds/level_1_instrument_0.node" },
-    { uid = "uid://1je8tvigg6h5q", path = "res://pe/plasma/sounds/level_1_instrument_1.node" },
+    { uid = "uid://3chmzs16y1sv1", path = "res://pe/plasma/sounds/level_1_instrument_0.node" },
+    { uid = "uid://6abyhgkwvxk2y", path = "res://pe/plasma/sounds/level_1_instrument_1.node" },
 ]
 scripts = [
-    { uid = "uid://13q441bfuj30m", path = "res://pe/plasma/sounds/level_1_script_0.node" },
+    { uid = "uid://4h418ygy2c006", path = "res://pe/plasma/sounds/level_1_script_0.node" },
 ]
 samples = [
-    { uid = "uid://10qd6y7e6zsd0", path = "res://pe/plasma/sounds/level_1_sample_0.node" },
-    { uid = "uid://1hn4y22442idh", path = "res://pe/plasma/sounds/level_1_sample_1.node" },
+    { uid = "uid://4664r0h9y0a2m", path = "res://pe/plasma/sounds/level_1_sample_0.node" },
+    { uid = "uid://63z0qk8keyzc5", path = "res://pe/plasma/sounds/level_1_sample_1.node" },
 ]
 
 [level_1.from.USA]
@@ -21,17 +21,17 @@ at = [{ stage = 0, file = 50113, slot = "sounds" }]
 sha1 = "f8f9936497ac27b770b2265024f62f2ebd3c6fe3"
 
 [level_2]
-uid = "uid://1whpr9v1c4b2v"
+uid = "uid://7t6z10sc36w8q"
 template = "sound_bank"
 instruments = [
-    { uid = "uid://h9141fnu4l6r", path = "res://pe/plasma/sounds/level_2_instrument_0.node" },
+    { uid = "uid://1z0nz56yf23j3", path = "res://pe/plasma/sounds/level_2_instrument_0.node" },
 ]
 scripts = [
-    { uid = "uid://xm2v7ijysgm0", path = "res://pe/plasma/sounds/level_2_script_0.node" },
+    { uid = "uid://3tsghehr3zc8r", path = "res://pe/plasma/sounds/level_2_script_0.node" },
 ]
 samples = [
-    { uid = "uid://1jwsfw7bxugs8", path = "res://pe/plasma/sounds/level_2_sample_0.node" },
-    { uid = "uid://2y3ndafl1a8v", path = "res://pe/plasma/sounds/level_2_sample_1.node" },
+    { uid = "uid://6c85km8wrhvbr", path = "res://pe/plasma/sounds/level_2_sample_0.node" },
+    { uid = "uid://0arhe8x0wv6rz", path = "res://pe/plasma/sounds/level_2_sample_1.node" },
 ]
 
 [level_2.from.USA]
@@ -39,17 +39,17 @@ at = [{ stage = 0, file = 50114, slot = "sounds" }]
 sha1 = "4ebb0f47c9d6cff91b4fcd1ba9d2518bad1ee895"
 
 [level_3]
-uid = "uid://1ue6ztakx5ttb"
+uid = "uid://7jhq9nx22b5sf"
 template = "sound_bank"
 instruments = [
-    { uid = "uid://h9141fnu4l6r", path = "res://pe/plasma/sounds/level_2_instrument_0.node" },
+    { uid = "uid://1z0nz56yf23j3", path = "res://pe/plasma/sounds/level_2_instrument_0.node" },
 ]
 scripts = [
-    { uid = "uid://h6dp64ojnt51", path = "res://pe/plasma/sounds/level_3_script_0.node" },
+    { uid = "uid://1yr2j0wgqc1j5", path = "res://pe/plasma/sounds/level_3_script_0.node" },
 ]
 samples = [
-    { uid = "uid://1jwsfw7bxugs8", path = "res://pe/plasma/sounds/level_2_sample_0.node" },
-    { uid = "uid://2y3ndafl1a8v", path = "res://pe/plasma/sounds/level_2_sample_1.node" },
+    { uid = "uid://6c85km8wrhvbr", path = "res://pe/plasma/sounds/level_2_sample_0.node" },
+    { uid = "uid://0arhe8x0wv6rz", path = "res://pe/plasma/sounds/level_2_sample_1.node" },
 ]
 
 [level_3.from.USA]
@@ -57,51 +57,51 @@ at = [{ stage = 0, file = 50115, slot = "sounds" }]
 sha1 = "aaf2bc6a5b9732429ac8a6016bf1e9ba308b8881"
 
 [level_1_script_0]
-uid = "uid://13q441bfuj30m"
+uid = "uid://4h418ygy2c006"
 template = "sound_script"
 instruments = [
-    { uid = "uid://tpp5wb9iifz5", path = "res://pe/plasma/sounds/level_1_instrument_0.node" },
-    { uid = "uid://1je8tvigg6h5q", path = "res://pe/plasma/sounds/level_1_instrument_1.node" },
+    { uid = "uid://3chmzs16y1sv1", path = "res://pe/plasma/sounds/level_1_instrument_0.node" },
+    { uid = "uid://6abyhgkwvxk2y", path = "res://pe/plasma/sounds/level_1_instrument_1.node" },
 ]
 
 [level_2_script_0]
-uid = "uid://xm2v7ijysgm0"
+uid = "uid://3tsghehr3zc8r"
 template = "sound_script"
 instruments = [
-    { uid = "uid://h9141fnu4l6r", path = "res://pe/plasma/sounds/level_2_instrument_0.node" },
+    { uid = "uid://1z0nz56yf23j3", path = "res://pe/plasma/sounds/level_2_instrument_0.node" },
 ]
 
 [level_3_script_0]
-uid = "uid://h6dp64ojnt51"
+uid = "uid://1yr2j0wgqc1j5"
 template = "sound_script"
 instruments = [
-    { uid = "uid://h9141fnu4l6r", path = "res://pe/plasma/sounds/level_2_instrument_0.node" },
+    { uid = "uid://1z0nz56yf23j3", path = "res://pe/plasma/sounds/level_2_instrument_0.node" },
 ]
 
 [level_1_instrument_0]
-uid = "uid://tpp5wb9iifz5"
+uid = "uid://3chmzs16y1sv1"
 template = "instrument"
 samples = [
-    { uid = "uid://10qd6y7e6zsd0", path = "res://pe/plasma/sounds/level_1_sample_0.node" },
+    { uid = "uid://4664r0h9y0a2m", path = "res://pe/plasma/sounds/level_1_sample_0.node" },
 ]
 
 [level_1_instrument_1]
-uid = "uid://1je8tvigg6h5q"
+uid = "uid://6abyhgkwvxk2y"
 template = "instrument"
 samples = [
-    { uid = "uid://1hn4y22442idh", path = "res://pe/plasma/sounds/level_1_sample_1.node" },
+    { uid = "uid://63z0qk8keyzc5", path = "res://pe/plasma/sounds/level_1_sample_1.node" },
 ]
 
 [level_2_instrument_0]
-uid = "uid://h9141fnu4l6r"
+uid = "uid://1z0nz56yf23j3"
 template = "instrument"
 samples = [
-    { uid = "uid://1jwsfw7bxugs8", path = "res://pe/plasma/sounds/level_2_sample_0.node" },
-    { uid = "uid://2y3ndafl1a8v", path = "res://pe/plasma/sounds/level_2_sample_1.node" },
+    { uid = "uid://6c85km8wrhvbr", path = "res://pe/plasma/sounds/level_2_sample_0.node" },
+    { uid = "uid://0arhe8x0wv6rz", path = "res://pe/plasma/sounds/level_2_sample_1.node" },
 ]
 
 [level_1_sample_0]
-uid = "uid://10qd6y7e6zsd0"
+uid = "uid://4664r0h9y0a2m"
 template = "sound"
 rate = 11025
 
@@ -113,7 +113,7 @@ source = "sound.wav"
 sha1 = "c0c0e4e4328d76d8e7e99b945452013ee9aa450f"
 
 [level_1_sample_1]
-uid = "uid://1hn4y22442idh"
+uid = "uid://63z0qk8keyzc5"
 template = "sound"
 rate = 2756
 
@@ -125,7 +125,7 @@ source = "sound.wav"
 sha1 = "120be1591cf2d0edf6fb9705ea0b1c227e204070"
 
 [level_2_sample_0]
-uid = "uid://1jwsfw7bxugs8"
+uid = "uid://6c85km8wrhvbr"
 template = "sound"
 rate = 11025
 mode = "low"
@@ -138,7 +138,7 @@ source = "sound.wav"
 sha1 = "16fd0fc3efbb59906cbf12d92a0537a58d2e8054"
 
 [level_2_sample_1]
-uid = "uid://2y3ndafl1a8v"
+uid = "uid://0arhe8x0wv6rz"
 template = "sound"
 rate = 11025
 mode = "low"

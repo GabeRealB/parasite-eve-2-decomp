@@ -1,12 +1,12 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [messages]
-uid = "uid://1jjk3r2k54bgz"
+uid = "uid://6ax6n67q0kt0k"
 template = "texture"
-page = { slot = { uid = "uid://yjoa5nyt3fs0", path = "res://engine/vram/screen_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://3y6kh0fa8y9x0", path = "res://engine/vram/screen_sheet.node" }, at = [0, 0] }
 mode = "indexed_4bpp"
 size = [256, 48]
-palettes.default = { slot = { uid = "uid://155w90bcvxfkw", path = "res://engine/vram/screen_palettes.node" }, at = [0, 0] }
+palettes.default = { slot = { uid = "uid://4pc643pag1b10", path = "res://engine/vram/screen_palettes.node" }, at = [0, 0] }
 cells.disc_1 = { rect = [0, 0, 159, 16], palette = "default" }
 cells.disc_2 = { rect = [0, 16, 159, 16], palette = "default" }
 cells.wrong_disc = { rect = [0, 32, 104, 16], palette = "default" }

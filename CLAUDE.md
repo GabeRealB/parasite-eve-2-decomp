@@ -612,6 +612,9 @@ comments, tests or docs. Only this side knows the editor, so what pairs the two 
   `pe2.packages@generate` makes the package and library builds of, and gives every package node its build's layers
   (`uid://<build/ps1>/package`, `/library`). The splat build passes the same flags (`tools/config/splat/configure.py`):
   keep the two in step; both are held to `checksum.sha`.
+- **Uids**: `tools/config/uids.py` reads and writes a uid as `pe2_path::Uid` does - 64 bits, never 0, written `uid://`
+  and 13 lowercase characters of Crockford's base 32, read in either case, unpadded, with `i`/`l`/`o` for `1`/`1`/`0` -
+  and the Python side compares uids by what they read as (`uids.canonical`), never by their text.
 - **The project lock**: `tools/config/editor/project_lock.py` takes the editor's lock by the same file and frames
   (`project::lock`, `project::wire`); its frames are what `project::wire`'s test reads.
 - **Where a project keeps things is the editor's to say**: the Python side never builds a path into a project - its

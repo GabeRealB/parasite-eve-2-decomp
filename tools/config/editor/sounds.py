@@ -39,6 +39,7 @@ sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent))   # tools/config: declarations
 sys.path.insert(0, str(HERE.parents[1] / "peassets"))
 import declarations as declared  # noqa: E402
+import uids  # noqa: E402
 import init  # noqa: E402
 import plan as plans  # noqa: E402
 import toml_out  # noqa: E402
@@ -184,7 +185,7 @@ def named(banks: list[dict]) -> dict:
 def node_uid(path: str, taken: set[str]) -> str:
     salt = 0
     while True:
-        uid = init.uid_text(int.from_bytes(hashlib.sha1(f"sound:{path}:{salt}".encode()).digest()[:8], "big") >> 1)
+        uid = uids.hashed(f"sound:{path}:{salt}")
         if uid not in taken:
             return uid
         salt += 1

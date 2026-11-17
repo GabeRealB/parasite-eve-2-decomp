@@ -1,21 +1,21 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [page_0]
-uid = "uid://1uni7g97jnvun"
+uid = "uid://7kfywmjagszzz"
 template = "texture"
-page = { slot = { uid = "uid://qy0eoildj00s", path = "res://engine/vram/map_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://32dy0p96qthyw", path = "res://engine/vram/map_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [256, 240]
-palettes.pattern = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [0, 0] }
-palettes.picture = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [0, 1] }
-palettes.cursor = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [0, 2] }
-palettes.telephone = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [16, 2] }
-palettes.box = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [32, 2] }
-palettes.marker_key = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [48, 2] }
-palettes.objective = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [64, 2] }
-palettes.arrow = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [80, 2] }
-palettes.marker_cross = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [96, 2] }
-palettes.help = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [112, 2] }
+palettes.pattern = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [0, 0] }
+palettes.picture = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [0, 1] }
+palettes.cursor = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [0, 2] }
+palettes.telephone = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [16, 2] }
+palettes.box = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [32, 2] }
+palettes.marker_key = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [48, 2] }
+palettes.objective = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [64, 2] }
+palettes.arrow = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [80, 2] }
+palettes.marker_cross = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [96, 2] }
+palettes.help = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [112, 2] }
 cells.picture = { rect = [1, 32, 254, 208], palette = "picture" }
 cells.area_pattern = { rect = [0, 0, 32, 32], palette = "pattern" }
 cells.telephone = { rect = [64, 0, 16, 16], palette = "telephone", mode = "indexed_4bpp" }
@@ -50,21 +50,21 @@ sha1 = "95e616bc3d03a319703f15c612aea2a06aab1359"
 palettes = { pattern = "122cce8726f9f5d8750aa4318bf7f913e7fb93a9", picture = "653a3b64fb4c8c8c0295e08f69b6f972ab9f7ac7", cursor = "fe1f74ebd9848eb4663dee12bbc7890f216a9219", telephone = "1c5956ce599e47e88400ec01e72a30c0d524ed36", box = "72128bef2c203cd776022593aba8acac2ff159dd", marker_key = "c6e69ae5d4555fc8383def8f4586a13d629cee82", objective = "02509c388153634aef38849273933a1626727054", arrow = "47ff3b5d5d17d79a23313c1910e6d227461c5d64", marker_cross = "21e42843da88413fe260e39363c1594625ce9797", help = "fc60f54047d17737be3a0465ced7a5d6d36de9f2" }
 
 [page_2]
-uid = "uid://1lsobi7c9yjlm"
+uid = "uid://6k4kwbe0m7r5t"
 template = "texture"
-page = { slot = { uid = "uid://qy0eoildj00s", path = "res://engine/vram/map_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://32dy0p96qthyw", path = "res://engine/vram/map_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [256, 240]
-palettes.pattern = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [0, 0] }
-palettes.picture = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [0, 1] }
-palettes.cursor = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [0, 2] }
-palettes.telephone = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [16, 2] }
-palettes.box = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [32, 2] }
-palettes.marker_key = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [48, 2] }
-palettes.objective = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [64, 2] }
-palettes.arrow = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [80, 2] }
-palettes.marker_cross = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [96, 2] }
-palettes.help = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [112, 2] }
+palettes.pattern = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [0, 0] }
+palettes.picture = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [0, 1] }
+palettes.cursor = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [0, 2] }
+palettes.telephone = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [16, 2] }
+palettes.box = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [32, 2] }
+palettes.marker_key = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [48, 2] }
+palettes.objective = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [64, 2] }
+palettes.arrow = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [80, 2] }
+palettes.marker_cross = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [96, 2] }
+palettes.help = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [112, 2] }
 cells.picture = { rect = [1, 32, 254, 208], palette = "picture" }
 cells.area_pattern = { rect = [0, 0, 32, 32], palette = "pattern" }
 cells.telephone = { rect = [64, 0, 16, 16], palette = "telephone", mode = "indexed_4bpp" }
@@ -99,21 +99,21 @@ sha1 = "cd205309b136e5974d8dec2b95b00e50cb14aadd"
 palettes = { pattern = "122cce8726f9f5d8750aa4318bf7f913e7fb93a9", picture = "17d31f26cc84a8772aacd4a184e2dbc1ff723a0b", cursor = "fe1f74ebd9848eb4663dee12bbc7890f216a9219", telephone = "1c5956ce599e47e88400ec01e72a30c0d524ed36", box = "72128bef2c203cd776022593aba8acac2ff159dd", marker_key = "c6e69ae5d4555fc8383def8f4586a13d629cee82", objective = "02509c388153634aef38849273933a1626727054", arrow = "47ff3b5d5d17d79a23313c1910e6d227461c5d64", marker_cross = "21e42843da88413fe260e39363c1594625ce9797", help = "fc60f54047d17737be3a0465ced7a5d6d36de9f2" }
 
 [page_3]
-uid = "uid://2d2tse6xs0tc"
+uid = "uid://08m8vznrbgv10"
 template = "texture"
-page = { slot = { uid = "uid://qy0eoildj00s", path = "res://engine/vram/map_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://32dy0p96qthyw", path = "res://engine/vram/map_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [256, 240]
-palettes.pattern = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [0, 0] }
-palettes.picture = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [0, 1] }
-palettes.cursor = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [0, 2] }
-palettes.telephone = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [16, 2] }
-palettes.box = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [32, 2] }
-palettes.marker_key = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [48, 2] }
-palettes.objective = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [64, 2] }
-palettes.arrow = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [80, 2] }
-palettes.marker_cross = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [96, 2] }
-palettes.help = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [112, 2] }
+palettes.pattern = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [0, 0] }
+palettes.picture = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [0, 1] }
+palettes.cursor = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [0, 2] }
+palettes.telephone = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [16, 2] }
+palettes.box = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [32, 2] }
+palettes.marker_key = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [48, 2] }
+palettes.objective = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [64, 2] }
+palettes.arrow = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [80, 2] }
+palettes.marker_cross = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [96, 2] }
+palettes.help = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [112, 2] }
 cells.picture = { rect = [1, 32, 254, 208], palette = "picture" }
 cells.area_pattern = { rect = [0, 0, 32, 32], palette = "pattern" }
 cells.telephone = { rect = [64, 0, 16, 16], palette = "telephone", mode = "indexed_4bpp" }
@@ -148,21 +148,21 @@ sha1 = "45f14e53f83689ae3305eca0ee2b478832606af8"
 palettes = { pattern = "d8772328ef45f930a9a7d0c65f7ae7c8caa9ef1d", picture = "11e47ae1f8f8e6a6da5d1c4f14ad0678de7476b1", cursor = "fe1f74ebd9848eb4663dee12bbc7890f216a9219", telephone = "1c5956ce599e47e88400ec01e72a30c0d524ed36", box = "72128bef2c203cd776022593aba8acac2ff159dd", marker_key = "c6e69ae5d4555fc8383def8f4586a13d629cee82", objective = "02509c388153634aef38849273933a1626727054", arrow = "47ff3b5d5d17d79a23313c1910e6d227461c5d64", marker_cross = "21e42843da88413fe260e39363c1594625ce9797", help = "fc60f54047d17737be3a0465ced7a5d6d36de9f2" }
 
 [page_4]
-uid = "uid://hbouyepd8w09"
+uid = "uid://1z9ab6kg55s89"
 template = "texture"
-page = { slot = { uid = "uid://qy0eoildj00s", path = "res://engine/vram/map_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://32dy0p96qthyw", path = "res://engine/vram/map_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [256, 240]
-palettes.pattern = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [0, 0] }
-palettes.picture = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [0, 1] }
-palettes.cursor = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [0, 2] }
-palettes.telephone = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [16, 2] }
-palettes.box = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [32, 2] }
-palettes.marker_key = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [48, 2] }
-palettes.objective = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [64, 2] }
-palettes.arrow = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [80, 2] }
-palettes.marker_cross = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [96, 2] }
-palettes.help = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [112, 2] }
+palettes.pattern = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [0, 0] }
+palettes.picture = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [0, 1] }
+palettes.cursor = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [0, 2] }
+palettes.telephone = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [16, 2] }
+palettes.box = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [32, 2] }
+palettes.marker_key = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [48, 2] }
+palettes.objective = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [64, 2] }
+palettes.arrow = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [80, 2] }
+palettes.marker_cross = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [96, 2] }
+palettes.help = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [112, 2] }
 cells.picture = { rect = [1, 32, 254, 208], palette = "picture" }
 cells.area_pattern = { rect = [0, 0, 32, 32], palette = "pattern" }
 cells.telephone = { rect = [64, 0, 16, 16], palette = "telephone", mode = "indexed_4bpp" }
@@ -197,21 +197,21 @@ sha1 = "76eb74a58340901781c1292fdf9a4666be46f4d9"
 palettes = { pattern = "d8772328ef45f930a9a7d0c65f7ae7c8caa9ef1d", picture = "60ed3a1c5e7e86b8d7b8f4d6ea94d07d2cb97f5a", cursor = "fe1f74ebd9848eb4663dee12bbc7890f216a9219", telephone = "1c5956ce599e47e88400ec01e72a30c0d524ed36", box = "72128bef2c203cd776022593aba8acac2ff159dd", marker_key = "c6e69ae5d4555fc8383def8f4586a13d629cee82", objective = "02509c388153634aef38849273933a1626727054", arrow = "47ff3b5d5d17d79a23313c1910e6d227461c5d64", marker_cross = "21e42843da88413fe260e39363c1594625ce9797", help = "fc60f54047d17737be3a0465ced7a5d6d36de9f2" }
 
 [page_5]
-uid = "uid://12rc3q8gi9k4y"
+uid = "uid://4dk3b3zgtrr1j"
 template = "texture"
-page = { slot = { uid = "uid://qy0eoildj00s", path = "res://engine/vram/map_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://32dy0p96qthyw", path = "res://engine/vram/map_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [256, 240]
-palettes.pattern = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [0, 0] }
-palettes.picture = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [0, 1] }
-palettes.cursor = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [0, 2] }
-palettes.telephone = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [16, 2] }
-palettes.box = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [32, 2] }
-palettes.marker_key = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [48, 2] }
-palettes.objective = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [64, 2] }
-palettes.arrow = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [80, 2] }
-palettes.marker_cross = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [96, 2] }
-palettes.help = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [112, 2] }
+palettes.pattern = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [0, 0] }
+palettes.picture = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [0, 1] }
+palettes.cursor = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [0, 2] }
+palettes.telephone = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [16, 2] }
+palettes.box = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [32, 2] }
+palettes.marker_key = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [48, 2] }
+palettes.objective = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [64, 2] }
+palettes.arrow = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [80, 2] }
+palettes.marker_cross = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [96, 2] }
+palettes.help = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [112, 2] }
 cells.picture = { rect = [1, 32, 254, 208], palette = "picture" }
 cells.area_pattern = { rect = [0, 0, 32, 32], palette = "pattern" }
 cells.telephone = { rect = [64, 0, 16, 16], palette = "telephone", mode = "indexed_4bpp" }
@@ -246,21 +246,21 @@ sha1 = "9d07526504bf05a50bc3f01c585fe2f674a55cfd"
 palettes = { pattern = "d8772328ef45f930a9a7d0c65f7ae7c8caa9ef1d", picture = "707b7b20c56a66cf9567d1caefa0f1241b4268d1", cursor = "fe1f74ebd9848eb4663dee12bbc7890f216a9219", telephone = "1c5956ce599e47e88400ec01e72a30c0d524ed36", box = "72128bef2c203cd776022593aba8acac2ff159dd", marker_key = "c6e69ae5d4555fc8383def8f4586a13d629cee82", objective = "02509c388153634aef38849273933a1626727054", arrow = "47ff3b5d5d17d79a23313c1910e6d227461c5d64", marker_cross = "21e42843da88413fe260e39363c1594625ce9797", help = "fc60f54047d17737be3a0465ced7a5d6d36de9f2" }
 
 [page_6]
-uid = "uid://1rffdcz8c2662"
+uid = "uid://77q0mxcnatsxt"
 template = "texture"
-page = { slot = { uid = "uid://qy0eoildj00s", path = "res://engine/vram/map_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://32dy0p96qthyw", path = "res://engine/vram/map_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [256, 240]
-palettes.pattern = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [0, 0] }
-palettes.picture = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [0, 1] }
-palettes.cursor = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [0, 2] }
-palettes.telephone = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [16, 2] }
-palettes.box = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [32, 2] }
-palettes.marker_key = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [48, 2] }
-palettes.objective = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [64, 2] }
-palettes.arrow = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [80, 2] }
-palettes.marker_cross = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [96, 2] }
-palettes.help = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [112, 2] }
+palettes.pattern = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [0, 0] }
+palettes.picture = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [0, 1] }
+palettes.cursor = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [0, 2] }
+palettes.telephone = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [16, 2] }
+palettes.box = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [32, 2] }
+palettes.marker_key = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [48, 2] }
+palettes.objective = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [64, 2] }
+palettes.arrow = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [80, 2] }
+palettes.marker_cross = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [96, 2] }
+palettes.help = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [112, 2] }
 cells.picture = { rect = [1, 32, 254, 208], palette = "picture" }
 cells.area_pattern = { rect = [0, 0, 32, 32], palette = "pattern" }
 cells.telephone = { rect = [64, 0, 16, 16], palette = "telephone", mode = "indexed_4bpp" }
@@ -295,21 +295,21 @@ sha1 = "dba7dadeded93a28f4a6b9c82a59e870cd27f344"
 palettes = { pattern = "122cce8726f9f5d8750aa4318bf7f913e7fb93a9", picture = "fca80bd4d3cdbed1c19da5d855fac2dd21bbf663", cursor = "fe1f74ebd9848eb4663dee12bbc7890f216a9219", telephone = "1c5956ce599e47e88400ec01e72a30c0d524ed36", box = "72128bef2c203cd776022593aba8acac2ff159dd", marker_key = "c6e69ae5d4555fc8383def8f4586a13d629cee82", objective = "02509c388153634aef38849273933a1626727054", arrow = "47ff3b5d5d17d79a23313c1910e6d227461c5d64", marker_cross = "21e42843da88413fe260e39363c1594625ce9797", help = "fc60f54047d17737be3a0465ced7a5d6d36de9f2" }
 
 [page_7]
-uid = "uid://9g2tlt3m09zu"
+uid = "uid://12gazzjewj14t"
 template = "texture"
-page = { slot = { uid = "uid://qy0eoildj00s", path = "res://engine/vram/map_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://32dy0p96qthyw", path = "res://engine/vram/map_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [256, 240]
-palettes.pattern = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [0, 0] }
-palettes.picture = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [0, 1] }
-palettes.cursor = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [0, 2] }
-palettes.telephone = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [16, 2] }
-palettes.box = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [32, 2] }
-palettes.marker_key = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [48, 2] }
-palettes.objective = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [64, 2] }
-palettes.arrow = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [80, 2] }
-palettes.marker_cross = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [96, 2] }
-palettes.help = { slot = { uid = "uid://fsmv9ev0ri61", path = "res://engine/vram/map_palettes.node" }, at = [112, 2] }
+palettes.pattern = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [0, 0] }
+palettes.picture = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [0, 1] }
+palettes.cursor = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [0, 2] }
+palettes.telephone = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [16, 2] }
+palettes.box = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [32, 2] }
+palettes.marker_key = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [48, 2] }
+palettes.objective = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [64, 2] }
+palettes.arrow = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [80, 2] }
+palettes.marker_cross = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [96, 2] }
+palettes.help = { slot = { uid = "uid://1spha49drf45s", path = "res://engine/vram/map_palettes.node" }, at = [112, 2] }
 cells.picture = { rect = [1, 32, 254, 208], palette = "picture" }
 cells.area_pattern = { rect = [0, 0, 32, 32], palette = "pattern" }
 cells.telephone = { rect = [64, 0, 16, 16], palette = "telephone", mode = "indexed_4bpp" }

@@ -1,7 +1,7 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [base]
-uid = "uid://1dz025bqmq3ic"
+uid = "uid://5phxybsdqm0j4"
 template = "file"
 
 [[base.slots]]
@@ -16,41 +16,41 @@ type = "sound_bank"
 name = "image_0"
 type = "image"
 pages = [
-    { image = { uid = "uid://1fppvcnosvlr9", path = "res://stages/mine_shelter/rooms/b1_underground_parking/image_0.node" } },
+    { image = { uid = "uid://5wxk4dgbaqtz5", path = "res://stages/mine_shelter/rooms/b1_underground_parking/image_0.node" } },
 ]
 
 [[base.slots]]
 name = "dialogue_2_atlas"
 type = "image"
 pages = [
-    { image = { uid = "uid://tvczgafvxx9k", path = "res://stages/mine_shelter/rooms/b1_underground_parking/dialogue_2_atlas.node" } },
+    { image = { uid = "uid://3d41abr15zrd8", path = "res://stages/mine_shelter/rooms/b1_underground_parking/dialogue_2_atlas.node" } },
 ]
 
 [[base.slots]]
 name = "palette"
 type = "palette"
 palettes = [
-    { palette = { uid = "uid://78u9qvsagvui", path = "res://stages/akropolis/rooms/cafeteria/props/model.node", output = "palettes/loose_prop" } },
-    { palette = { uid = "uid://1kh9tjaccx59w", path = "res://stages/akropolis/rooms/cafeteria/props/container.node", output = "palettes/pain_reliever" } },
-    { palette = { uid = "uid://1kh9tjaccx59w", path = "res://stages/akropolis/rooms/cafeteria/props/container.node", output = "palettes/stim" } },
-    { name = "unread_261_32", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [32, 0] },
-    { name = "unread_261_48", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [48, 0] },
-    { name = "unread_261_64", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [64, 0] },
-    { name = "unread_261_80", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [80, 0] },
-    { palette = { uid = "uid://1kh9tjaccx59w", path = "res://stages/akropolis/rooms/cafeteria/props/container.node", output = "palettes/ammunition" } },
-    { name = "unread_261_112", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [112, 0] },
-    { name = "unread_261_128", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [128, 0] },
-    { name = "unread_261_144", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [144, 0] },
-    { name = "unread_261_160", entries = 16, slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [160, 0] },
-    { palette = { uid = "uid://1kh9tjaccx59w", path = "res://stages/akropolis/rooms/cafeteria/props/container.node", output = "palettes/default" } },
+    { palette = { uid = "uid://0tf12srf6sbst", path = "res://stages/akropolis/rooms/cafeteria/props/model.node", output = "palettes/loose_prop" } },
+    { palette = { uid = "uid://6eap20xgk2d7m", path = "res://stages/akropolis/rooms/cafeteria/props/container.node", output = "palettes/pain_reliever" } },
+    { palette = { uid = "uid://6eap20xgk2d7m", path = "res://stages/akropolis/rooms/cafeteria/props/container.node", output = "palettes/stim" } },
+    { name = "unread_261_32", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [32, 0] },
+    { name = "unread_261_48", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [48, 0] },
+    { name = "unread_261_64", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [64, 0] },
+    { name = "unread_261_80", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [80, 0] },
+    { palette = { uid = "uid://6eap20xgk2d7m", path = "res://stages/akropolis/rooms/cafeteria/props/container.node", output = "palettes/ammunition" } },
+    { name = "unread_261_112", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [112, 0] },
+    { name = "unread_261_128", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [128, 0] },
+    { name = "unread_261_144", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [144, 0] },
+    { name = "unread_261_160", entries = 16, slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [160, 0] },
+    { palette = { uid = "uid://6eap20xgk2d7m", path = "res://stages/akropolis/rooms/cafeteria/props/container.node", output = "palettes/default" } },
 ]
-upload = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 0], size = [256, 2] }
+upload = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 0], size = [256, 2] }
 
 [[base.slots]]
 name = "image_1"
 type = "image"
 pages = [
-    { image = { uid = "uid://1kh9tjaccx59w", path = "res://stages/akropolis/rooms/cafeteria/props/container.node" } },
+    { image = { uid = "uid://6eap20xgk2d7m", path = "res://stages/akropolis/rooms/cafeteria/props/container.node" } },
 ]
 
 [[base.slots]]
@@ -60,7 +60,7 @@ type = "package"
 [[base.slots]]
 name = "bundle"
 type = "bundle"
-bundle = { uid = "uid://vys6t49arvz6", path = "res://stages/mine_shelter/rooms/b1_underground_parking/files/bundle.node" }
+bundle = { uid = "uid://3mrys0mwg6t52", path = "res://stages/mine_shelter/rooms/b1_underground_parking/files/bundle.node" }
 
 [base.from.USA]
 at = [{ stage = 4, folder = 2001, file = 0 }]
@@ -71,10 +71,10 @@ at = [{ stage = 4, folder = 2001, file = 0 }]
 chunks = { palette = "8185f05dc401ff3c20eefa98bb339ba00a7e3b56", image_1 = "aee85f413feca9ecc33727ae76582e9d5b700129", image_0 = "58375604ff0de0a3861dd5b8f41630c71bc2a791", dialogue_2_atlas = "15699f14a0de99525d5b0989c22341efc4ff7ad7" }
 
 [view1]
-uid = "uid://lkgi2fqgr35a"
+uid = "uid://2esd3f3ja4w5e"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://1o1v7nenfjqg0", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view1_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://6vc8ttt2h1nx0", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view1_background.node" } },
 ]
 
 [view1.from.USA]
@@ -84,10 +84,10 @@ at = [{ stage = 4, folder = 2001, file = 1 }]
 at = [{ stage = 4, folder = 2001, file = 1 }]
 
 [view2]
-uid = "uid://1vvlb4ey5lbd"
+uid = "uid://06wde99kmmn99"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://b2mw7v31rp9j", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view2_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://18efyy84mqxd7", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view2_background.node" } },
 ]
 
 [view2.from.USA]
@@ -97,20 +97,20 @@ at = [{ stage = 4, folder = 2001, file = 2 }]
 at = [{ stage = 4, folder = 2001, file = 2 }]
 
 [view3]
-uid = "uid://n8sib3pw1slx"
+uid = "uid://2mxakx6gdpprn"
 template = "file"
 
 [[view3.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1fss8bexfjw6a", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view3.node" } },
+    { image = { uid = "uid://5x7hp685faq52", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view3.node" } },
 ]
 
 [[view3.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://28lyg1gwt0ic", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view3_background.node" }
+asset = { uid = "uid://085rgmv22r5ym", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view3_background.node" }
 
 [view3.from.USA]
 at = [{ stage = 4, folder = 2001, file = 3 }]
@@ -121,20 +121,20 @@ at = [{ stage = 4, folder = 2001, file = 3 }]
 chunks = { image = "b27c303d5d64f80da9cf3b729b09cb8b2ea24918" }
 
 [view4]
-uid = "uid://b3ecee4iwn8z"
+uid = "uid://18gz6czkxtzxk"
 template = "file"
 
 [[view4.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1xexp3lxpgqjs", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view4.node" } },
+    { image = { uid = "uid://7xjv3vpbxznv8", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view4.node" } },
 ]
 
 [[view4.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://qkym7y7bv38s", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view4_background.node" }
+asset = { uid = "uid://313hyyz9zrt9c", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view4_background.node" }
 
 [view4.from.USA]
 at = [{ stage = 4, folder = 2001, file = 4 }]
@@ -145,10 +145,10 @@ at = [{ stage = 4, folder = 2001, file = 4 }]
 chunks = { image = "3168d551896f904b7001f7f7636b019dc07a6c4f" }
 
 [view5]
-uid = "uid://14or7tm0d92al"
+uid = "uid://4mmh1vq3zyg6x"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://qykuqi3vcxkx", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view5_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://32fs185kg6g01", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view5_background.node" } },
 ]
 
 [view5.from.USA]
@@ -158,10 +158,10 @@ at = [{ stage = 4, folder = 2001, file = 5 }]
 at = [{ stage = 4, folder = 2001, file = 5 }]
 
 [view6]
-uid = "uid://f4x7arlk3mhn"
+uid = "uid://1q9h6h9zz5k4v"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://7u0n0gbo5c0f", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view6_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://0wksne5w7fw0f", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view6_background.node" } },
 ]
 
 [view6.from.USA]
@@ -171,20 +171,20 @@ at = [{ stage = 4, folder = 2001, file = 6 }]
 at = [{ stage = 4, folder = 2001, file = 6 }]
 
 [view7]
-uid = "uid://1qeprog4xuzxl"
+uid = "uid://73zsttwmn8rk9"
 template = "file"
 
 [[view7.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1fss8bexfjw6a", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view3.node" } },
+    { image = { uid = "uid://5x7hp685faq52", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view3.node" } },
 ]
 
 [[view7.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://vy8de56jjfre", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view11_background.node" }
+asset = { uid = "uid://3mq5jhhyw8wca", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view11_background.node" }
 
 [view7.from.USA]
 at = [{ stage = 4, folder = 2001, file = 7 }]
@@ -195,20 +195,20 @@ at = [{ stage = 4, folder = 2001, file = 7 }]
 chunks = { image = "b27c303d5d64f80da9cf3b729b09cb8b2ea24918" }
 
 [view8]
-uid = "uid://1dofzxdjc0xgz"
+uid = "uid://5nfmwqkywewbk"
 template = "file"
 
 [[view8.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1xexp3lxpgqjs", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view4.node" } },
+    { image = { uid = "uid://7xjv3vpbxznv8", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view4.node" } },
 ]
 
 [[view8.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://np2gz1sruezu", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view8_background.node" }
+asset = { uid = "uid://2pj608wh7trka", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view8_background.node" }
 
 [view8.from.USA]
 at = [{ stage = 4, folder = 2001, file = 8 }]
@@ -219,10 +219,10 @@ at = [{ stage = 4, folder = 2001, file = 8 }]
 chunks = { image = "3168d551896f904b7001f7f7636b019dc07a6c4f" }
 
 [view9]
-uid = "uid://jzl23oduintb"
+uid = "uid://290q4pwvd5erf"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://rvv59hsy56x7", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view9_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://35vvxdfgjcn2b", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view9_background.node" } },
 ]
 
 [view9.from.USA]
@@ -232,20 +232,20 @@ at = [{ stage = 4, folder = 2001, file = 9 }]
 at = [{ stage = 4, folder = 2001, file = 9 }]
 
 [view10]
-uid = "uid://2svqiy1fxfc"
+uid = "uid://00936847syqzr"
 template = "file"
 
 [[view10.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://kb67zdxpkc7f", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view10.node" } },
+    { image = { uid = "uid://2a6b9bjde7syb", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view10.node" } },
 ]
 
 [[view10.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://wvfr1r0txeiz", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view10_background.node" }
+asset = { uid = "uid://3r301mbhenx6b", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view10_background.node" }
 
 [view10.from.USA]
 at = [{ stage = 4, folder = 2001, file = 10 }]
@@ -256,20 +256,20 @@ at = [{ stage = 4, folder = 2001, file = 10 }]
 chunks = { image = "e4d75dfe02165b11988408debe8796589791da8e" }
 
 [view11]
-uid = "uid://xidcfq04sy68"
+uid = "uid://3tdf4a142h000"
 template = "file"
 
 [[view11.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1fss8bexfjw6a", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view3.node" } },
+    { image = { uid = "uid://5x7hp685faq52", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view3.node" } },
 ]
 
 [[view11.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://vy8de56jjfre", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view11_background.node" }
+asset = { uid = "uid://3mq5jhhyw8wca", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view11_background.node" }
 
 [view11.from.USA]
 at = [{ stage = 4, folder = 2001, file = 11 }]
@@ -280,20 +280,20 @@ at = [{ stage = 4, folder = 2001, file = 11 }]
 chunks = { image = "b27c303d5d64f80da9cf3b729b09cb8b2ea24918" }
 
 [view12]
-uid = "uid://1ie9ptmjkauzd"
+uid = "uid://66q467xr1g6ts"
 template = "file"
 
 [[view12.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://iz5kel0c18a3", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view12.node" } },
+    { image = { uid = "uid://25adghbz80f1b", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view12.node" } },
 ]
 
 [[view12.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://1qdx2crtkf9i3", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view12_background.node" }
+asset = { uid = "uid://73x6zhp6sfdev", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view12_background.node" }
 
 [view12.from.USA]
 at = [{ stage = 4, folder = 2001, file = 12 }]
@@ -304,20 +304,20 @@ at = [{ stage = 4, folder = 2001, file = 12 }]
 chunks = { image = "97099ab2c90da98501d7d22ba177d6a4ef9cb1b1" }
 
 [view13]
-uid = "uid://ai3a3y9dvnx"
+uid = "uid://0123bkm9520md"
 template = "file"
 
 [[view13.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://lo2oo7n4y6e1", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view13.node" } },
+    { image = { uid = "uid://2f54w99cs616s", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view13.node" } },
 ]
 
 [[view13.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://leap6e5bh7kr", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view13_background.node" }
+asset = { uid = "uid://2e5cvyvzv9fwv", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view13_background.node" }
 
 [view13.from.USA]
 at = [{ stage = 4, folder = 2001, file = 13 }]
@@ -328,20 +328,20 @@ at = [{ stage = 4, folder = 2001, file = 13 }]
 chunks = { image = "ec31b34e20c7ae772d15ef2c9f032dac72ba81a1" }
 
 [view14]
-uid = "uid://1gklbmu3psal1"
+uid = "uid://601vba57e2acn"
 template = "file"
 
 [[view14.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://lo2oo7n4y6e1", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view13.node" } },
+    { image = { uid = "uid://2f54w99cs616s", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view13.node" } },
 ]
 
 [[view14.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://lxl9o2eylt06", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view14_background.node" }
+asset = { uid = "uid://2g41r36wwt00p", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view14_background.node" }
 
 [view14.from.USA]
 at = [{ stage = 4, folder = 2001, file = 14 }]
@@ -352,10 +352,10 @@ at = [{ stage = 4, folder = 2001, file = 14 }]
 chunks = { image = "ec31b34e20c7ae772d15ef2c9f032dac72ba81a1" }
 
 [view15]
-uid = "uid://1r5hcv6yuqdcz"
+uid = "uid://76pq7t7x83313"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://rtuyyr622892", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view15_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://35nbjqxqekr26", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view15_background.node" } },
 ]
 
 [view15.from.USA]
@@ -365,10 +365,10 @@ at = [{ stage = 4, folder = 2001, file = 15 }]
 at = [{ stage = 4, folder = 2001, file = 15 }]
 
 [view16]
-uid = "uid://15ppyuibqcv2n"
+uid = "uid://4rcj8z08vjbjf"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://cib03e50jggi", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view16_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://1dp95t8pwsbgj", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view16_background.node" } },
 ]
 
 [view16.from.USA]
@@ -378,20 +378,20 @@ at = [{ stage = 4, folder = 2001, file = 16 }]
 at = [{ stage = 4, folder = 2001, file = 16 }]
 
 [view17]
-uid = "uid://1q9ci7i03ug2z"
+uid = "uid://73ebzf0ykevzb"
 template = "file"
 
 [[view17.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1b5blvqor9wf1", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view17.node" } },
+    { image = { uid = "uid://5c7r0vp3qshtx", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view17.node" } },
 ]
 
 [[view17.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://1oyx4c3g2vcxq", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view17_background.node" }
+asset = { uid = "uid://6yqkghc1p819y", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view17_background.node" }
 
 [view17.from.USA]
 at = [{ stage = 4, folder = 2001, file = 17 }]
@@ -402,10 +402,10 @@ at = [{ stage = 4, folder = 2001, file = 17 }]
 chunks = { image = "1d84817eb1d565c43a21e8b99532a3ca47b5fb70" }
 
 [view18]
-uid = "uid://13hfizqmgdfbg"
+uid = "uid://4g7v02623c5pc"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://5vx4ch8eieum", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view18_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://0ng5gf5ykr6de", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view18_background.node" } },
 ]
 
 [view18.from.USA]
@@ -415,10 +415,10 @@ at = [{ stage = 4, folder = 2001, file = 18 }]
 at = [{ stage = 4, folder = 2001, file = 18 }]
 
 [view19]
-uid = "uid://1v1762hdpgao3"
+uid = "uid://7mwdtmec2adr3"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://1x72rtz1nmu2w", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view19_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://7wsaen7fhfk68", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view19_background.node" } },
 ]
 
 [view19.from.USA]
@@ -428,20 +428,20 @@ at = [{ stage = 4, folder = 2001, file = 19 }]
 at = [{ stage = 4, folder = 2001, file = 19 }]
 
 [view20]
-uid = "uid://9t9nji4ip31p"
+uid = "uid://13v5kaz7657dd"
 template = "file"
 
 [[view20.slots]]
 name = "dryfield_night_motel_lobby_dialogue_2_atlas"
 type = "image"
 pages = [
-    { image = { uid = "uid://tofj6iahxkyj", path = "res://stages/dryfield/rooms/motel_lobby/night/dialogue_2_atlas.node" } },
+    { image = { uid = "uid://3cdh8xka2k8av", path = "res://stages/dryfield/rooms/motel_lobby/night/dialogue_2_atlas.node" } },
 ]
 
 [[view20.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://cbtdvadtfnu2", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view20_background.node" }
+asset = { uid = "uid://1d16tzvh3w5va", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view20_background.node" }
 
 [view20.from.USA]
 at = [{ stage = 4, folder = 2001, file = 20 }]
@@ -452,10 +452,10 @@ at = [{ stage = 4, folder = 2001, file = 20 }]
 chunks = { dryfield_night_motel_lobby_dialogue_2_atlas = "3466986b13f4301989f183c569d6e4d23b6a9fa8" }
 
 [view21]
-uid = "uid://9n91myu28rgk"
+uid = "uid://137mbk8pgenr4"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://ba0o2s15id2x", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view21_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://196f409g446xs", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view21_background.node" } },
 ]
 
 [view21.from.USA]
@@ -465,10 +465,10 @@ at = [{ stage = 4, folder = 2001, file = 21 }]
 at = [{ stage = 4, folder = 2001, file = 21 }]
 
 [view22]
-uid = "uid://1txyul2yel1ub"
+uid = "uid://7gx156y0pxwmk"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://144zzgmkv5v6m", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view22_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://4jmc2k0fs3q0y", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view22_background.node" } },
 ]
 
 [view22.from.USA]
@@ -478,10 +478,10 @@ at = [{ stage = 4, folder = 2001, file = 22 }]
 at = [{ stage = 4, folder = 2001, file = 22 }]
 
 [view23]
-uid = "uid://owbjoxrayr1b"
+uid = "uid://2tymgkenkwrtz"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://1dgswpd9rdek", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view23_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://050m9mm0b22cw", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view23_background.node" } },
 ]
 
 [view23.from.USA]
@@ -491,10 +491,10 @@ at = [{ stage = 4, folder = 2001, file = 23 }]
 at = [{ stage = 4, folder = 2001, file = 23 }]
 
 [view24]
-uid = "uid://1xhbah13jf5mo"
+uid = "uid://7xtj604athya0"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://1a3eximb5wk35", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view24_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://58cmw26652fnh", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view24_background.node" } },
 ]
 
 [view24.from.USA]
@@ -504,42 +504,42 @@ at = [{ stage = 4, folder = 2001, file = 24 }]
 at = [{ stage = 4, folder = 2001, file = 24 }]
 
 [bundle]
-uid = "uid://vys6t49arvz6"
+uid = "uid://3mrys0mwg6t52"
 template = "bundle"
 resources = [
     { index = 2, type = "palette", palettes = [
-        { palette = { uid = "uid://1fss8bexfjw6a", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view3.node", output = "palettes/row_0" } },
-    ], upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } } },
+        { palette = { uid = "uid://5x7hp685faq52", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view3.node", output = "palettes/row_0" } },
+    ], upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } } },
     { index = 3, type = "palette", palettes = [
-        { palette = { uid = "uid://1xexp3lxpgqjs", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view4.node", output = "palettes/row_0" } },
-    ], upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } } },
+        { palette = { uid = "uid://7xjv3vpbxznv8", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view4.node", output = "palettes/row_0" } },
+    ], upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } } },
     { index = 6, type = "palette", palettes = [
-        { palette = { uid = "uid://1fss8bexfjw6a", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view3.node", output = "palettes/row_0" } },
-    ], upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } } },
+        { palette = { uid = "uid://5x7hp685faq52", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view3.node", output = "palettes/row_0" } },
+    ], upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } } },
     { index = 7, type = "palette", palettes = [
-        { palette = { uid = "uid://1xexp3lxpgqjs", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view4.node", output = "palettes/row_0" } },
-    ], upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } } },
+        { palette = { uid = "uid://7xjv3vpbxznv8", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view4.node", output = "palettes/row_0" } },
+    ], upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } } },
     { index = 9, type = "palette", palettes = [
-        { palette = { uid = "uid://kb67zdxpkc7f", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view10.node", output = "palettes/row_0" } },
-    ], upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } } },
+        { palette = { uid = "uid://2a6b9bjde7syb", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view10.node", output = "palettes/row_0" } },
+    ], upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } } },
     { index = 10, type = "palette", palettes = [
-        { palette = { uid = "uid://1fss8bexfjw6a", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view3.node", output = "palettes/row_0" } },
-    ], upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } } },
+        { palette = { uid = "uid://5x7hp685faq52", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view3.node", output = "palettes/row_0" } },
+    ], upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } } },
     { index = 11, type = "palette", palettes = [
-        { palette = { uid = "uid://iz5kel0c18a3", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view12.node", output = "palettes/row_0" } },
-    ], upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } } },
+        { palette = { uid = "uid://25adghbz80f1b", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view12.node", output = "palettes/row_0" } },
+    ], upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } } },
     { index = 12, type = "palette", palettes = [
-        { palette = { uid = "uid://lo2oo7n4y6e1", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view13.node", output = "palettes/row_0" } },
-    ], upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } } },
+        { palette = { uid = "uid://2f54w99cs616s", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view13.node", output = "palettes/row_0" } },
+    ], upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } } },
     { index = 13, type = "palette", palettes = [
-        { palette = { uid = "uid://lo2oo7n4y6e1", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view13.node", output = "palettes/row_0" } },
-    ], upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } } },
+        { palette = { uid = "uid://2f54w99cs616s", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view13.node", output = "palettes/row_0" } },
+    ], upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } } },
     { index = 16, type = "palette", palettes = [
-        { palette = { uid = "uid://1b5blvqor9wf1", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view17.node", output = "palettes/row_0" } },
-    ], upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } } },
-    { index = 24, type = "dialogue", dialogue = { uid = "uid://1vde8g5qxsxkx", path = "res://stages/mine_shelter/rooms/b1_underground_parking/dialogue_0.node" } },
-    { index = 25, type = "dialogue", dialogue = { uid = "uid://fktw5lkxvkqn", path = "res://stages/shared/motel_lobby_night_dialogue_2.node" } },
-    { index = 26, type = "dialogue", dialogue = { uid = "uid://1aozofk1f9dgs", path = "res://stages/mine_shelter/rooms/b1_underground_parking/dialogue_2.node" } },
+        { palette = { uid = "uid://5c7r0vp3qshtx", path = "res://stages/mine_shelter/rooms/b1_underground_parking/views/view17.node", output = "palettes/row_0" } },
+    ], upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } } },
+    { index = 24, type = "dialogue", dialogue = { uid = "uid://7p416cxh4cmg1", path = "res://stages/mine_shelter/rooms/b1_underground_parking/dialogue_0.node" } },
+    { index = 25, type = "dialogue", dialogue = { uid = "uid://1rx68yexb16xz", path = "res://stages/shared/motel_lobby_night_dialogue_2.node" } },
+    { index = 26, type = "dialogue", dialogue = { uid = "uid://5ajpyw7s1hfvc", path = "res://stages/mine_shelter/rooms/b1_underground_parking/dialogue_2.node" } },
 ]
 
 [bundle.from.USA]

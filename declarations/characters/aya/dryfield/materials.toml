@@ -1,17 +1,17 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the asset
 
 [page_0]
-uid = "uid://j5zz2yowhexx"
+uid = "uid://260mrs84bq1f5"
 template = "material"
 shader = "textured"
 surface = "opaque"
 blend = "add"
-main = { uid = "uid://ia3kabh7feir", path = "res://characters/aya/dryfield/texture.node", output = "cells/page_0", query = { palette = "default" } }
+main = { uid = "uid://22s1w2p8rewj3", path = "res://characters/aya/dryfield/texture.node", output = "cells/page_0", query = { palette = "default" } }
 
 [page_1]
-uid = "uid://19uczqssg3cp1"
+uid = "uid://57f81qhqb38r5"
 template = "material"
 shader = "textured"
 surface = "opaque"
 blend = "add"
-main = { uid = "uid://ia3kabh7feir", path = "res://characters/aya/dryfield/texture.node", output = "cells/page_1", query = { palette = "default_2" } }
+main = { uid = "uid://22s1w2p8rewj3", path = "res://characters/aya/dryfield/texture.node", output = "cells/page_1", query = { palette = "default_2" } }

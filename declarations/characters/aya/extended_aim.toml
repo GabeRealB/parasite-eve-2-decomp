@@ -1,9 +1,9 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [aim_enter]
-uid = "uid://u3px49dw9iz4"
+uid = "uid://3dz5z70hxnk2g"
 template = "clip"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [aim_enter.from.USA]
 at = [{ stage = 0, file = 10301, slot = "package" }]
@@ -20,9 +20,9 @@ address = 2148707620
 sha1 = "d684b6ed2d4e77e4af6aa86154ead53630a139bd"
 
 [aim_exit]
-uid = "uid://bzusqgzrxinb"
+uid = "uid://1btbydmvbfgx7"
 template = "clip"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [aim_exit.from.USA]
 at = [{ stage = 0, file = 10301, slot = "package" }]
@@ -39,9 +39,9 @@ address = 2148709280
 sha1 = "f86b7f003d355d5489e6b84b584bf9bf9836593e"
 
 [aim_idle]
-uid = "uid://1487a0hij8qab"
+uid = "uid://4jyrw0fqr5ggk"
 template = "clip"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [aim_idle.from.USA]
 at = [{ stage = 0, file = 10301, slot = "package" }]
@@ -58,9 +58,9 @@ address = 2148698996
 sha1 = "29b4b08fcfcf6b0fc40e04353840deee1317032d"
 
 [fire]
-uid = "uid://19p6ljp0wrxkr"
+uid = "uid://56ye0t366rmnv"
 template = "clip"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [fire.from.USA]
 at = [{ stage = 0, file = 10301, slot = "package" }]
@@ -77,9 +77,9 @@ address = 2148706644
 sha1 = "1ff9394f45049cf50b5cef665b5d553783ae80fb"
 
 [aim_backward]
-uid = "uid://yqngli5do5rq"
+uid = "uid://3yx8hyyjqkx1p"
 template = "clip"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [aim_backward.from.USA]
 at = [{ stage = 0, file = 10301, slot = "package" }]
@@ -96,9 +96,9 @@ address = 2148699472
 sha1 = "3049bdb1bcd086b31d2a2f0cd972c3292b32c245"
 
 [reload]
-uid = "uid://1pa7spbt8ws6u"
+uid = "uid://6zw9cj93mnrnp"
 template = "clip"
-skeleton = { slot = { uid = "uid://1f2rkjlfoicx3", path = "res://characters/aya/skeleton.node" } }
+skeleton = { slot = { uid = "uid://5tk20gsa6xnf7", path = "res://characters/aya/skeleton.node" } }
 
 [reload.from.USA]
 at = [{ stage = 0, file = 10301, slot = "package" }]
@@ -115,15 +115,15 @@ address = 2148704300
 sha1 = "0fc34b1bdefe87ed82eff1d94c4c120d2424d342"
 
 [bank]
-uid = "uid://13bmkpffm32ar"
+uid = "uid://4fmzvg2fwfm33"
 template = "animation_bank"
-base = { uid = "uid://146uebys7wyb3", path = "res://characters/aya/handgun/bank.node" }
-clips.aim_enter = { uid = "uid://u3px49dw9iz4", path = "res://characters/aya/extended_aim/aim_enter.node" }
-clips.aim_exit = { uid = "uid://bzusqgzrxinb", path = "res://characters/aya/extended_aim/aim_exit.node" }
-clips.aim_idle = { uid = "uid://1487a0hij8qab", path = "res://characters/aya/extended_aim/aim_idle.node" }
-clips.fire = { uid = "uid://19p6ljp0wrxkr", path = "res://characters/aya/extended_aim/fire.node" }
-clips.secondary_fire = { uid = "uid://19p6ljp0wrxkr", path = "res://characters/aya/extended_aim/fire.node" }
-clips.aim_backward = { uid = "uid://yqngli5do5rq", path = "res://characters/aya/extended_aim/aim_backward.node" }
-clips.reload = { uid = "uid://1pa7spbt8ws6u", path = "res://characters/aya/extended_aim/reload.node" }
-clips.secondary_reload = { uid = "uid://1pa7spbt8ws6u", path = "res://characters/aya/extended_aim/reload.node" }
-clips.reload_battle_end = { uid = "uid://1pa7spbt8ws6u", path = "res://characters/aya/extended_aim/reload.node" }
+base = { uid = "uid://4jtbs1p2cfb5f", path = "res://characters/aya/handgun/bank.node" }
+clips.aim_enter = { uid = "uid://3dz5z70hxnk2g", path = "res://characters/aya/extended_aim/aim_enter.node" }
+clips.aim_exit = { uid = "uid://1btbydmvbfgx7", path = "res://characters/aya/extended_aim/aim_exit.node" }
+clips.aim_idle = { uid = "uid://4jyrw0fqr5ggk", path = "res://characters/aya/extended_aim/aim_idle.node" }
+clips.fire = { uid = "uid://56ye0t366rmnv", path = "res://characters/aya/extended_aim/fire.node" }
+clips.secondary_fire = { uid = "uid://56ye0t366rmnv", path = "res://characters/aya/extended_aim/fire.node" }
+clips.aim_backward = { uid = "uid://3yx8hyyjqkx1p", path = "res://characters/aya/extended_aim/aim_backward.node" }
+clips.reload = { uid = "uid://6zw9cj93mnrnp", path = "res://characters/aya/extended_aim/reload.node" }
+clips.secondary_reload = { uid = "uid://6zw9cj93mnrnp", path = "res://characters/aya/extended_aim/reload.node" }
+clips.reload_battle_end = { uid = "uid://6zw9cj93mnrnp", path = "res://characters/aya/extended_aim/reload.node" }

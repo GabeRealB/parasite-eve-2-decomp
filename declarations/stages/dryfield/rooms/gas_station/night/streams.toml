@@ -1,7 +1,7 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [scene_51]
-uid = "uid://1i68h609l7ne"
+uid = "uid://05fxbtad74rqt"
 template = "scene_audio"
 format = "mts"
 

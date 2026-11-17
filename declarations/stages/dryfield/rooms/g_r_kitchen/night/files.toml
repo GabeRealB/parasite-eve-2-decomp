@@ -1,7 +1,7 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [base]
-uid = "uid://15ezq9mo7vbok"
+uid = "uid://4q9qct0hjncz4"
 template = "file"
 
 [[base.slots]]
@@ -16,7 +16,7 @@ type = "sound_bank"
 name = "dryfield_g_r_kitchen_dialogue_0_atlas"
 type = "image"
 pages = [
-    { image = { uid = "uid://6umhm43op2wf", path = "res://stages/dryfield/rooms/g_r_kitchen/night/dialogue_0_atlas.node" } },
+    { image = { uid = "uid://0s0vtee6jf7qf", path = "res://stages/dryfield/rooms/g_r_kitchen/night/dialogue_0_atlas.node" } },
 ]
 
 [[base.slots]]
@@ -26,7 +26,7 @@ type = "package"
 [[base.slots]]
 name = "bundle"
 type = "bundle"
-bundle = { uid = "uid://14qi3q7quu8wz", path = "res://stages/dryfield/rooms/g_r_kitchen/night/files/bundle.node" }
+bundle = { uid = "uid://4mt6jhxvr3zn3", path = "res://stages/dryfield/rooms/g_r_kitchen/night/files/bundle.node" }
 
 [base.from.USA]
 at = [{ stage = 3, folder = 1901, file = 0 }]
@@ -37,10 +37,10 @@ at = [{ stage = 3, folder = 1901, file = 0 }]
 chunks = { dryfield_g_r_kitchen_dialogue_0_atlas = "7e419747df96f8ba84600b5bce9b66efeaf91ef8" }
 
 [view1]
-uid = "uid://uvbrqzfm4w5s"
+uid = "uid://3grtqf8mcz7eg"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://1s74gsgpz9wdk", path = "res://stages/dryfield/rooms/g_r_kitchen/day/views/view1_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://7agyrve0z44s8", path = "res://stages/dryfield/rooms/g_r_kitchen/day/views/view1_background.node" } },
 ]
 
 [view1.from.USA]
@@ -50,20 +50,20 @@ at = [{ stage = 3, folder = 1901, file = 1 }]
 at = [{ stage = 3, folder = 1901, file = 1 }]
 
 [view2]
-uid = "uid://13ichebfnmo1r"
+uid = "uid://4gat442xtpshz"
 template = "file"
 
 [[view2.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://ul7bthg6hfa4", path = "res://stages/dryfield/rooms/g_r_kitchen/night/views/view2.node" } },
+    { image = { uid = "uid://3fqyrj02c9fcw", path = "res://stages/dryfield/rooms/g_r_kitchen/night/views/view2.node" } },
 ]
 
 [[view2.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://youer6au7gvj", path = "res://stages/dryfield/rooms/g_r_kitchen/night/views/view2_background.node" }
+asset = { uid = "uid://3yqcs9qgc3dsf", path = "res://stages/dryfield/rooms/g_r_kitchen/night/views/view2_background.node" }
 
 [view2.from.USA]
 at = [{ stage = 3, folder = 1901, file = 2 }]
@@ -74,10 +74,10 @@ at = [{ stage = 3, folder = 1901, file = 2 }]
 chunks = { image = "64ecdbb8b5ab0cdadb5bd68cfdd4108206d73a28" }
 
 [view3]
-uid = "uid://1euh5bmh4f6nj"
+uid = "uid://5sr4kqf5venvf"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://13thvt118rejg", path = "res://stages/dryfield/rooms/g_r_kitchen/night/views/view3_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://4hf0rrcw3mzjw", path = "res://stages/dryfield/rooms/g_r_kitchen/night/views/view3_background.node" } },
 ]
 
 [view3.from.USA]
@@ -87,13 +87,13 @@ at = [{ stage = 3, folder = 1901, file = 3 }]
 at = [{ stage = 3, folder = 1901, file = 3 }]
 
 [bundle]
-uid = "uid://14qi3q7quu8wz"
+uid = "uid://4mt6jhxvr3zn3"
 template = "bundle"
 resources = [
     { index = 1, type = "palette", palettes = [
-        { palette = { uid = "uid://ul7bthg6hfa4", path = "res://stages/dryfield/rooms/g_r_kitchen/night/views/view2.node", output = "palettes/row_0" } },
-    ], upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } } },
-    { index = 3, type = "dialogue", dialogue = { uid = "uid://1qhobalye2tkx", path = "res://stages/dryfield/rooms/g_r_kitchen/dialogue_0.node" } },
+        { palette = { uid = "uid://3fqyrj02c9fcw", path = "res://stages/dryfield/rooms/g_r_kitchen/night/views/view2.node", output = "palettes/row_0" } },
+    ], upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } } },
+    { index = 3, type = "dialogue", dialogue = { uid = "uid://749dc6gf0gt21", path = "res://stages/dryfield/rooms/g_r_kitchen/dialogue_0.node" } },
 ]
 
 [bundle.from.USA]

@@ -5,14 +5,14 @@
 # extraction holds its movies, joined, to its sha1.
 
 [inter_0]                       # INTER0.STR
-uid = "uid://1pucxqjuau6zg"
+uid = "uid://71xpgetdjdc6w"
 template = "stream"
 disc = 1
 stages = [
-    { uid = "uid://6y4ofuju8glz", path = "res://disc/USA/stage0.node" },
-    { uid = "uid://1tqt929f2t16d", path = "res://disc/USA/stage1.node" },
-    { uid = "uid://zygbezs8hr4g", path = "res://disc/USA/stage2.node" },
-    { uid = "uid://1wcpm47vl56d1", path = "res://disc/USA/stage3.node" },
+    { uid = "uid://0sc82bmkk5c0q", path = "res://disc/USA/stage0.node" },
+    { uid = "uid://7g5skbc60h69n", path = "res://disc/USA/stage1.node" },
+    { uid = "uid://43bg5cj9zajwg", path = "res://disc/USA/stage2.node" },
+    { uid = "uid://7spq1ga7p8c3n", path = "res://disc/USA/stage3.node" },
 ]
 
 [inter_0.from.USA]
@@ -24,14 +24,14 @@ at = [{ disc = "disk1", slot = "INTER0.STR" }]
 sha1 = "34a744a7a9896ff966373b507dd35e95c336b406"
 
 [inter_1]                       # INTER1.STR
-uid = "uid://e5or642we8nj"
+uid = "uid://1kq3t76qb0jtf"
 template = "stream"
 disc = 2
 stages = [
-    { uid = "uid://6y4ofuju8glz", path = "res://disc/USA/stage0.node" },
-    { uid = "uid://1wcpm47vl56d1", path = "res://disc/USA/stage3.node" },
-    { uid = "uid://1jmuik9hncwsr", path = "res://disc/USA/stage4.node" },
-    { uid = "uid://1oppn2fubwsqg", path = "res://disc/USA/stage5.node" },
+    { uid = "uid://0sc82bmkk5c0q", path = "res://disc/USA/stage0.node" },
+    { uid = "uid://7spq1ga7p8c3n", path = "res://disc/USA/stage3.node" },
+    { uid = "uid://6b7wemrt9m70b", path = "res://disc/USA/stage4.node" },
+    { uid = "uid://6xsppb4k2kv3r", path = "res://disc/USA/stage5.node" },
 ]
 
 [inter_1.from.USA]

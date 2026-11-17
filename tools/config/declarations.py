@@ -16,6 +16,9 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Iterator
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import uids  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[2]
 DECLARATIONS = ROOT / "declarations"
 UID = "uid://"
@@ -52,7 +55,8 @@ class Declaration:
 
     @property
     def uid(self) -> str:
-        return self.table["uid"]
+        """Its uid, as it is written however the declaration writes it."""
+        return uids.canonical(self.table["uid"])
 
     @property
     def template(self) -> str | None:
@@ -325,13 +329,13 @@ class Package:
 
 
 def uid_of(reference: str | dict) -> tuple[str, str | None]:
-    """A reference's uid and the output it names, if it does: `uid://a/outfit/mist/body` (its query left out), or
-    `{ uid, path, output }`."""
+    """A reference's uid, as it is written however the reference writes it, and the output it names, if it does:
+    `uid://a/outfit/mist/body` (its query left out), or `{ uid, path, output }`."""
     if isinstance(reference, str):
         named = reference.partition("#")[0].partition("?")[0]
         digits, _, output = named.removeprefix(UID).partition("/")
-        return UID + digits, output or None
-    return reference["uid"], reference.get("output")
+        return uids.canonical(UID + digits), output or None
+    return uids.canonical(reference["uid"]), reference.get("output")
 
 
 def references(value: object) -> Iterator[str | dict]:

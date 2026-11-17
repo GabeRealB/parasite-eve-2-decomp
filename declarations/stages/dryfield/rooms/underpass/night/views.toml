@@ -1,7 +1,7 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [view1_background]
-uid = "uid://1eabhqyn7lpe6"
+uid = "uid://5qpp08pm9edpe"
 template = "background"
 format = "bs"
 
@@ -17,7 +17,7 @@ at = [{ stage = 2, folder = 3801, file = 1, slot = "background" }, { stage = 3, 
 sha1 = "1d31ed6c7f4ff5fcaeb569e5f2727200e5dbdfda"
 
 [view2_background]
-uid = "uid://13puu8r6tlpgg"
+uid = "uid://4h36ggccdae90"
 template = "background"
 format = "bs"
 
@@ -33,7 +33,7 @@ at = [{ stage = 2, folder = 3801, file = 2, slot = "background" }, { stage = 3, 
 sha1 = "d898d1b9f2ff718a80c7a63714614c468bce6bc5"
 
 [view3_background]
-uid = "uid://1nqcpaw47mczw"
+uid = "uid://6t6wb9wxjerjc"
 template = "background"
 format = "bs"
 
@@ -49,7 +49,7 @@ at = [{ stage = 2, folder = 3801, file = 3, slot = "background" }, { stage = 3, 
 sha1 = "5dc967bf364cd0a94ed4e0c64659fde898c6725c"
 
 [view4_background]
-uid = "uid://18laysruyy62i"
+uid = "uid://52wy20p56x79t"
 template = "background"
 format = "bs"
 
@@ -65,7 +65,7 @@ at = [{ stage = 2, folder = 3801, file = 4, slot = "background" }, { stage = 3, 
 sha1 = "a54629420f90e9dbf9f530a1b87a251f534d2d76"
 
 [view5_background]
-uid = "uid://jhcprk4xwibu"
+uid = "uid://275gkfvd0cxea"
 template = "background"
 format = "bs"
 
@@ -81,7 +81,7 @@ at = [{ stage = 3, folder = 3801, file = 5, slot = "background" }]
 sha1 = "47a0d899ed37ca031b0284603cbd87046add935e"
 
 [view6_background]
-uid = "uid://zdd5ozap9ukw"
+uid = "uid://4170v6v030n0g"
 template = "background"
 format = "bs"
 
@@ -97,7 +97,7 @@ at = [{ stage = 2, folder = 3801, file = 6, slot = "background" }, { stage = 3, 
 sha1 = "584529e6b0199c608174509e26e6d009efe8bb1a"
 
 [view7_background]
-uid = "uid://1dr9k2bjg7nk1"
+uid = "uid://5nrt1k56n7qr1"
 template = "background"
 format = "bs"
 
@@ -113,7 +113,7 @@ at = [{ stage = 3, folder = 3801, file = 7, slot = "background" }]
 sha1 = "4ef81e21fba1bdc88ed051e761b63d02a2053df0"
 
 [view8_background]
-uid = "uid://t4ehqkdhm876"
+uid = "uid://3acfzq1hed602"
 template = "background"
 format = "bs"
 
@@ -129,7 +129,7 @@ at = [{ stage = 2, folder = 3801, file = 8, slot = "background" }, { stage = 3, 
 sha1 = "03231ff5c58183ad6c42023265c354692dcad13c"
 
 [view9_background]
-uid = "uid://180igmpwr0t33"
+uid = "uid://50sdfyqp667hz"
 template = "background"
 format = "bs"
 
@@ -145,7 +145,7 @@ at = [{ stage = 2, folder = 3801, file = 9, slot = "background" }, { stage = 3, 
 sha1 = "8c8d1b4cb7802a10d6fadc0af2f1b01f2908cbff"
 
 [view10_background]
-uid = "uid://1n8xugvuutuc1"
+uid = "uid://6reaxnnqvwh6h"
 template = "background"
 format = "bs"
 
@@ -161,7 +161,7 @@ at = [{ stage = 2, folder = 3801, file = 10, slot = "background" }, { stage = 3,
 sha1 = "ca0a3d340773e3f8030350974d86e901e801b671"
 
 [view11_background]
-uid = "uid://1purh1jqnfclq"
+uid = "uid://71z0f4w1ncz4e"
 template = "background"
 format = "bs"
 
@@ -177,7 +177,7 @@ at = [{ stage = 2, folder = 3801, file = 11, slot = "background" }, { stage = 3,
 sha1 = "7f89d52f0b5a4a26605b7989d0548fbb9e2062eb"
 
 [view12_background]
-uid = "uid://6i88n07wz4kw"
+uid = "uid://0qrkq5z74eqfg"
 template = "background"
 format = "bs"
 
@@ -193,7 +193,7 @@ at = [{ stage = 2, folder = 3801, file = 12, slot = "background" }, { stage = 3,
 sha1 = "80fc916b47b8ecd198af8d1e486db27bbe4f85e6"
 
 [view13_background]
-uid = "uid://vq2ivwlszvid"
+uid = "uid://3kwncc5esrpj5"
 template = "background"
 format = "bs"
 
@@ -209,7 +209,7 @@ at = [{ stage = 2, folder = 3801, file = 13, slot = "background" }, { stage = 3,
 sha1 = "ee780fa109b5c2a671d71f9b046f8d196a239a04"
 
 [view14_background]
-uid = "uid://i2spelqy7v1k"
+uid = "uid://221b4bvpxwwq8"
 template = "background"
 format = "bs"
 
@@ -225,7 +225,7 @@ at = [{ stage = 2, folder = 3801, file = 14, slot = "background" }, { stage = 3,
 sha1 = "aa7ff03962857b4bca67c2265213df216328bd14"
 
 [view15_background]
-uid = "uid://1cd4qj5gocv0b"
+uid = "uid://5gp0dgfs4x3zv"
 template = "background"
 format = "bs"
 
@@ -241,7 +241,7 @@ at = [{ stage = 3, folder = 3801, file = 15, slot = "background" }]
 sha1 = "bc27e9a3bcb3f00b10a99f0e58843688c5157171"
 
 [view16_background]
-uid = "uid://4bjxz4pq3my6"
+uid = "uid://0fs48yvmx5x7e"
 template = "background"
 format = "bs"
 
@@ -257,7 +257,7 @@ at = [{ stage = 2, folder = 3801, file = 16, slot = "background" }, { stage = 3,
 sha1 = "cf0c42569da8aa7df0bdc78a4582a1d1abbc6209"
 
 [view17_background]
-uid = "uid://177nvwsrm9ops"
+uid = "uid://4xvqmhz9r5hv0"
 template = "background"
 format = "bs"
 
@@ -273,7 +273,7 @@ at = [{ stage = 3, folder = 3801, file = 17, slot = "background" }]
 sha1 = "2fd41d46258df9b76374d8736f1b0a8b28e496ac"
 
 [view18_background]
-uid = "uid://bovwnreu43k9"
+uid = "uid://1apr319r56c89"
 template = "background"
 format = "bs"
 
@@ -289,7 +289,7 @@ at = [{ stage = 2, folder = 3801, file = 18, slot = "background" }, { stage = 3,
 sha1 = "db2150eb911e8679084b224ed744cb189e8489a7"
 
 [view19_background]
-uid = "uid://pl32mk6oafed"
+uid = "uid://2xf1x9bn9673n"
 template = "background"
 format = "bs"
 
@@ -305,7 +305,7 @@ at = [{ stage = 2, folder = 3801, file = 19, slot = "background" }, { stage = 3,
 sha1 = "bbf057f8fb6412547290a31abe6ff9c245483b03"
 
 [view20_background]
-uid = "uid://1vitadfp5v4he"
+uid = "uid://7pnm74r4tk0bj"
 template = "background"
 format = "bs"
 
@@ -321,7 +321,7 @@ at = [{ stage = 2, folder = 3801, file = 20, slot = "background" }, { stage = 3,
 sha1 = "6e2985719b59ac923960895bea88eef37f306be5"
 
 [view21_background]
-uid = "uid://1gd4sv5oavy2k"
+uid = "uid://5z9m8f33vey1w"
 template = "background"
 format = "bs"
 
@@ -337,7 +337,7 @@ at = [{ stage = 2, folder = 3801, file = 21, slot = "background" }, { stage = 3,
 sha1 = "ffca62a0a50279b6a299867c539b58b8bd908457"
 
 [view22_background]
-uid = "uid://1bpe0tzdhbgcn"
+uid = "uid://5e8x9346jn747"
 template = "background"
 format = "bs"
 
@@ -353,7 +353,7 @@ at = [{ stage = 2, folder = 3801, file = 22, slot = "background" }, { stage = 3,
 sha1 = "f6430816ed7126cd848816c4d1fd43ee6ac196eb"
 
 [view23_background]
-uid = "uid://13d7b6jz4p3pm"
+uid = "uid://4ft3m1rb5ezra"
 template = "background"
 format = "bs"
 
@@ -369,7 +369,7 @@ at = [{ stage = 2, folder = 3801, file = 23, slot = "background" }, { stage = 3,
 sha1 = "d133e338a67de4318b1bcdc930b3f689b1990850"
 
 [view24_background]
-uid = "uid://2pxg0gctzs8k"
+uid = "uid://09y074f3fasnm"
 template = "background"
 format = "bs"
 
@@ -385,7 +385,7 @@ at = [{ stage = 2, folder = 3801, file = 24, slot = "background" }, { stage = 3,
 sha1 = "acfd761fcd17451285d439a0335f2b77c4d36bc3"
 
 [view25_background]
-uid = "uid://st1z6a0k5u0y"
+uid = "uid://397msv3jrfpt2"
 template = "background"
 format = "bs"
 
@@ -401,7 +401,7 @@ at = [{ stage = 2, folder = 3801, file = 25, slot = "background" }, { stage = 3,
 sha1 = "17fd1a2e046de91ceb3c1340d8be1ca5b6f21991"
 
 [view26_background]
-uid = "uid://16cao7vq5b504"
+uid = "uid://4tnw52hgk6trm"
 template = "background"
 format = "bs"
 

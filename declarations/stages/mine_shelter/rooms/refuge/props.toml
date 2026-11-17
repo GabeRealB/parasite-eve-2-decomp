@@ -1,9 +1,9 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [main_power_panel]
-uid = "uid://5m23z6q6zwg0"
+uid = "uid://0mg4rsmbz0780"
 template = "texture"
-page = { slot = { uid = "uid://tifo5i55y0n5", path = "res://engine/vram/character_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://3bt264hfzfw61", path = "res://engine/vram/character_sheet.node" }, at = [0, 0] }
 mode = "direct_16bpp"
 size = [112, 240]
 

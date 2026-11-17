@@ -1,15 +1,15 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [debris]
-uid = "uid://xx1a18oafijp"
+uid = "uid://3vx30jkxnyxd5"
 template = "texture"
-page = { slot = { uid = "uid://17nhe5wbc0j3b", path = "res://engine/vram/effect_sheet.node" }, at = [192, 0] }
+page = { slot = { uid = "uid://4zf3gxjjk8e57", path = "res://engine/vram/effect_sheet.node" }, at = [192, 0] }
 mode = "indexed_4bpp"
 size = [256, 256]
-palettes.effect_row_9_19 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [304, 9] }
-palettes.effect_row_10_17 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [272, 10] }
-palettes.effect_row_10_18 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [288, 10] }
-palettes.effect_row_10_19 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [304, 10] }
+palettes.effect_row_9_19 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [304, 9] }
+palettes.effect_row_10_17 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [272, 10] }
+palettes.effect_row_10_18 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [288, 10] }
+palettes.effect_row_10_19 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [304, 10] }
 
 [debris.import]
 importer = "pe2.images@ora"
@@ -26,12 +26,12 @@ sha1 = "aae4b0a58dc878ed009fdbac78b73b5330e62a7b"
 palettes = { effect_row_9_19 = "733590e2c3b8c95a2e7d305c1171fbd28e58ca42", effect_row_10_17 = "0ce9f2cc888e5a973f8142442a1f755dd699f00a", effect_row_10_18 = "0ce9f2cc888e5a973f8142442a1f755dd699f00a", effect_row_10_19 = "ab2ca41f4e99b35904ffb4de2e3e0c37db9dfa85" }
 
 [wall]
-uid = "uid://18i6iyzj6xtxm"
+uid = "uid://52jsg5csnkdya"
 template = "texture"
-page = { slot = { uid = "uid://xi3z21iyfb30", path = "res://engine/vram/room_sprite_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://3tcm2nd97rqyw", path = "res://engine/vram/room_sprite_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [128, 128]
-palettes.effect_row_2 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 2] }
+palettes.effect_row_2 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 2] }
 cells.model_07220 = { rect = [0, 0, 128, 128], palette = "effect_row_2" }
 
 [wall.import]

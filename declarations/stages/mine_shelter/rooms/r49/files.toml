@@ -1,7 +1,7 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [base]
-uid = "uid://2pxo6yi2hnam"
+uid = "uid://09y0w44p81yhe"
 template = "file"
 
 [[base.slots]]
@@ -12,7 +12,7 @@ type = "sound_bank"
 name = "dialogue_0_atlas"
 type = "image"
 pages = [
-    { image = { uid = "uid://17kt3nuhhw02m", path = "res://stages/mine_shelter/rooms/r49/dialogue_0_atlas.node" } },
+    { image = { uid = "uid://4z6djm3v43zay", path = "res://stages/mine_shelter/rooms/r49/dialogue_0_atlas.node" } },
 ]
 
 [[base.slots]]
@@ -22,12 +22,12 @@ type = "package"
 [[base.slots]]
 name = "bundle"
 type = "bundle"
-bundle = { uid = "uid://2j9fmhv3b1uw", path = "res://stages/mine_shelter/rooms/r49/files/bundle.node" }
+bundle = { uid = "uid://098bdrh49pb98", path = "res://stages/mine_shelter/rooms/r49/files/bundle.node" }
 
 [[base.streams]]
 name = "movie_100"
 type = "movie"
-asset = { uid = "uid://1nhazy6sv8a9b", path = "res://stages/mine_shelter/rooms/r49/movies/movie_100.node" }
+asset = { uid = "uid://6s9g6jjm28d7f", path = "res://stages/mine_shelter/rooms/r49/movies/movie_100.node" }
 vram_x = 0
 vram_y = 24
 frame_limit = 367
@@ -46,10 +46,10 @@ at = [{ stage = 4, folder = 4901, file = 0 }]
 chunks = { dialogue_0_atlas = "856b583b758e2eb0599a76feb9ddcad4ff2aaf4f" }
 
 [view1]
-uid = "uid://7sca33smyrcm"
+uid = "uid://0webe5twcgx7p"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://199fyvjfqr8wp", path = "res://stages/shelter_neo_ark/rooms/r26/views/view1_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://55bae72tp6jys", path = "res://stages/shelter_neo_ark/rooms/r26/views/view1_background.node" } },
 ]
 
 [view1.from.USA]
@@ -59,20 +59,20 @@ at = [{ stage = 4, folder = 4901, file = 1 }]
 at = [{ stage = 4, folder = 4901, file = 1 }]
 
 [view2]
-uid = "uid://14m2tgiiqsspr"
+uid = "uid://4mbtsn4fed0jz"
 template = "file"
 
 [[view2.slots]]
 name = "image"
 type = "image"
 pages = [
-    { image = { uid = "uid://1p031lgw0ss0y", path = "res://stages/mine_shelter/rooms/r49/views/view2.node" } },
+    { image = { uid = "uid://6yvcgzbdr4f72", path = "res://stages/mine_shelter/rooms/r49/views/view2.node" } },
 ]
 
 [[view2.slots]]
 name = "background"
 type = "bs"
-asset = { uid = "uid://13tjbrhxjhoyh", path = "res://stages/mine_shelter/rooms/r49/views/view2_background.node" }
+asset = { uid = "uid://4hf4y2c20mzws", path = "res://stages/mine_shelter/rooms/r49/views/view2_background.node" }
 
 [view2.from.USA]
 at = [{ stage = 4, folder = 4901, file = 2 }]
@@ -83,10 +83,10 @@ at = [{ stage = 4, folder = 4901, file = 2 }]
 chunks = { image = "5de5d3a4a98af016183ec5827e7c6bf81dd7b90a" }
 
 [view3]
-uid = "uid://1e8qvpfqjdz67"
+uid = "uid://5qhjk30th5fjf"
 template = "file"
 slots = [
-    { name = "background", type = "bs", asset = { uid = "uid://13qofo8zpt8it", path = "res://stages/mine_shelter/rooms/r49/views/view3_background.node" } },
+    { name = "background", type = "bs", asset = { uid = "uid://4h5vy5n5hexb5", path = "res://stages/mine_shelter/rooms/r49/views/view3_background.node" } },
 ]
 
 [view3.from.USA]
@@ -96,13 +96,13 @@ at = [{ stage = 4, folder = 4901, file = 3 }]
 at = [{ stage = 4, folder = 4901, file = 3 }]
 
 [bundle]
-uid = "uid://2j9fmhv3b1uw"
+uid = "uid://098bdrh49pb98"
 template = "bundle"
 resources = [
     { index = 1, type = "palette", palettes = [
-        { palette = { uid = "uid://1p031lgw0ss0y", path = "res://stages/mine_shelter/rooms/r49/views/view2.node", output = "palettes/row_0" } },
-    ], upload = { slot = { uid = "uid://rjjf0tst9g36", path = "res://engine/vram/room_sprite_palettes.node" } } },
-    { index = 3, type = "dialogue", dialogue = { uid = "uid://37dg89bf300v", path = "res://stages/mine_shelter/rooms/r49/dialogue_0.node" } },
+        { palette = { uid = "uid://6yvcgzbdr4f72", path = "res://stages/mine_shelter/rooms/r49/views/view2.node", output = "palettes/row_0" } },
+    ], upload = { slot = { uid = "uid://34kv2yryyfdnj", path = "res://engine/vram/room_sprite_palettes.node" } } },
+    { index = 3, type = "dialogue", dialogue = { uid = "uid://0bpmyyf4eabez", path = "res://stages/mine_shelter/rooms/r49/dialogue_0.node" } },
 ]
 
 [bundle.from.USA]

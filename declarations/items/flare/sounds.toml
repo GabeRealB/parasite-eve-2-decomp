@@ -2,17 +2,17 @@
 # under the first bank binding it (tools/config/editor/sounds.py).
 
 [effect]
-uid = "uid://s6xbrk4v3i5x"
+uid = "uid://36zs8n82b93dn"
 template = "sound_bank"
 instruments = [
-    { uid = "uid://1esu94zcqsxd7", path = "res://items/flare/sounds/instrument_0.node" },
+    { uid = "uid://5sjtksg44fmfb", path = "res://items/flare/sounds/instrument_0.node" },
 ]
 scripts = [
-    { uid = "uid://ketchn3cw233", path = "res://items/flare/sounds/script_0.node" },
+    { uid = "uid://2aj5s59mgdymf", path = "res://items/flare/sounds/script_0.node" },
 ]
 samples = [
-    { uid = "uid://g1o7a2epnhaw", path = "res://items/flare/sounds/sample_0.node" },
-    { uid = "uid://qf9vx7s9eo6c", path = "res://items/flare/sounds/sample_1.node" },
+    { uid = "uid://1tkwcmrm6m22r", path = "res://items/flare/sounds/sample_0.node" },
+    { uid = "uid://30h30bw34veq4", path = "res://items/flare/sounds/sample_1.node" },
 ]
 
 [effect.from.USA]
@@ -20,22 +20,22 @@ at = [{ stage = 0, file = 50146, slot = "sounds" }]
 sha1 = "6e01cab1454a37210f6f753ecbc743d7a837de3a"
 
 [script_0]
-uid = "uid://ketchn3cw233"
+uid = "uid://2aj5s59mgdymf"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1esu94zcqsxd7", path = "res://items/flare/sounds/instrument_0.node" },
+    { uid = "uid://5sjtksg44fmfb", path = "res://items/flare/sounds/instrument_0.node" },
 ]
 
 [instrument_0]
-uid = "uid://1esu94zcqsxd7"
+uid = "uid://5sjtksg44fmfb"
 template = "instrument"
 samples = [
-    { uid = "uid://g1o7a2epnhaw", path = "res://items/flare/sounds/sample_0.node" },
-    { uid = "uid://qf9vx7s9eo6c", path = "res://items/flare/sounds/sample_1.node" },
+    { uid = "uid://1tkwcmrm6m22r", path = "res://items/flare/sounds/sample_0.node" },
+    { uid = "uid://30h30bw34veq4", path = "res://items/flare/sounds/sample_1.node" },
 ]
 
 [sample_0]
-uid = "uid://g1o7a2epnhaw"
+uid = "uid://1tkwcmrm6m22r"
 template = "sound"
 rate = 11025
 mode = "low"
@@ -48,7 +48,7 @@ source = "sound.wav"
 sha1 = "c65e9d02ced5fe9cece076bb26758bcdb4dbbb33"
 
 [sample_1]
-uid = "uid://qf9vx7s9eo6c"
+uid = "uid://30h30bw34veq4"
 template = "sound"
 rate = 11025
 mode = "low"

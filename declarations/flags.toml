@@ -4,7 +4,7 @@
 
 # The game's own mechanisms: what every stage, the map and the load screen read.
 [game]
-uid = "uid://hurgb6azdj53"
+uid = "uid://21786kjz9gb97"
 template = "flag_registry"
 description = "The game's own mechanisms: the story's progress, the telephone, the map, and what the bank keeps besides flags."
 
@@ -50,7 +50,7 @@ verified = true
 
 # Akropolis and the MIST: the stage's own flags, its map doors among them.
 [akropolis]
-uid = "uid://wg0vt4ft4kfl"
+uid = "uid://3pgydf74g56bh"
 template = "flag_registry"
 description = "Akropolis and the MIST, stage 1: its routes, scenes and doors."
 

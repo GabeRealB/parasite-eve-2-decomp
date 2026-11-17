@@ -1,12 +1,12 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [logo]
-uid = "uid://1gb2yj5qn6crk"
+uid = "uid://5z2z3rbpdnd90"
 template = "texture"
-page = { slot = { uid = "uid://yjoa5nyt3fs0", path = "res://engine/vram/screen_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://3y6kh0fa8y9x0", path = "res://engine/vram/screen_sheet.node" }, at = [0, 0] }
 mode = "indexed_4bpp"
 size = [120, 24]
-palettes.default = { slot = { uid = "uid://155w90bcvxfkw", path = "res://engine/vram/screen_palettes.node" }, at = [0, 0] }
+palettes.default = { slot = { uid = "uid://4pc643pag1b10", path = "res://engine/vram/screen_palettes.node" }, at = [0, 0] }
 
 [logo.import]
 importer = "pe2.images@ora"

@@ -1,23 +1,23 @@
 # Declarations: where extraction finds each asset on the discs (pe2-cli project extract); slots name the assets that fill them.
 
 [glows]
-uid = "uid://1od4pyxfji25o"
+uid = "uid://6wgvazd0y3ykc"
 template = "texture"
-page = { slot = { uid = "uid://17nhe5wbc0j3b", path = "res://engine/vram/effect_sheet.node" }, at = [192, 0] }
+page = { slot = { uid = "uid://4zf3gxjjk8e57", path = "res://engine/vram/effect_sheet.node" }, at = [192, 0] }
 mode = "indexed_4bpp"
 size = [120, 40]
-palettes.effect_row_2 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 2] }
-palettes.effect_row_2_1 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [16, 2] }
-palettes.effect_row_2_2 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [32, 2] }
-palettes.effect_row_2_3 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [48, 2] }
-palettes.effect_row_2_4 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [64, 2] }
-palettes.effect_row_2_5 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [80, 2] }
-palettes.effect_row_2_6 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [96, 2] }
-palettes.effect_row_2_7 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [112, 2] }
-palettes.effect_row_2_8 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [128, 2] }
-palettes.effect_row_2_9 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [144, 2] }
-palettes.effect_row_2_10 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [160, 2] }
-palettes.effect_row_2_11 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [176, 2] }
+palettes.effect_row_2 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 2] }
+palettes.effect_row_2_1 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [16, 2] }
+palettes.effect_row_2_2 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [32, 2] }
+palettes.effect_row_2_3 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [48, 2] }
+palettes.effect_row_2_4 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [64, 2] }
+palettes.effect_row_2_5 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [80, 2] }
+palettes.effect_row_2_6 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [96, 2] }
+palettes.effect_row_2_7 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [112, 2] }
+palettes.effect_row_2_8 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [128, 2] }
+palettes.effect_row_2_9 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [144, 2] }
+palettes.effect_row_2_10 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [160, 2] }
+palettes.effect_row_2_11 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [176, 2] }
 
 [glows.import]
 importer = "pe2.images@ora"
@@ -34,13 +34,13 @@ sha1 = "06a072a33a7c1bc559d03ade253a1f60aec87410"
 palettes = { effect_row_2 = "01bbd9090cc3c7aff25ec4b9610233b8f4443fb6", effect_row_2_1 = "27327949c35d5c11cc3a292dee2eaa22c1beb8e2", effect_row_2_2 = "5471df75499dc501e4ccafa156c4ae75684015fb", effect_row_2_3 = "54cda19adfb8fc8b2f77a90ec77c504f4cbc29c2", effect_row_2_4 = "4f56e2631a45460b2dd2639a2c1de3d9a1d9608f", effect_row_2_5 = "f068acc4717dda15a533adb491e7fa94290910f3", effect_row_2_6 = "8d118cd2e565dbb9b6f7436189574be4e15afafe", effect_row_2_7 = "9953b0d6a3f5fe67f33377110d38d4617c3835f6", effect_row_2_8 = "45feb58337ea99ee9c40b8a64320fe0a004eb35b", effect_row_2_9 = "b0b07b71caa9225a7822e8cbd1bf5e808b4c623a", effect_row_2_10 = "5f42b772ba1a05b28c5318280beabd2acd3c1d53", effect_row_2_11 = "13b0708515c6acea53ffd104f0cc1e20c2c7d0f1" }
 
 [lattice]
-uid = "uid://hyg42d0nxp5r"
+uid = "uid://21k745f27kh4z"
 template = "texture"
-page = { slot = { uid = "uid://xi3z21iyfb30", path = "res://engine/vram/room_sprite_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://3tcm2nd97rqyw", path = "res://engine/vram/room_sprite_sheet.node" }, at = [0, 0] }
 mode = "indexed_8bpp"
 size = [64, 64]
-palettes.effect_row_2 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 2] }
-palettes.effect_row_9 = { slot = { uid = "uid://1gp7leszhiipc", path = "res://engine/vram/effect_palettes.node" }, at = [0, 9] }
+palettes.effect_row_2 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 2] }
+palettes.effect_row_9 = { slot = { uid = "uid://60gv9h02d731g", path = "res://engine/vram/effect_palettes.node" }, at = [0, 9] }
 
 [lattice.import]
 importer = "pe2.images@ora"

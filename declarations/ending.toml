@@ -3,9 +3,9 @@
 # The credits' three faces: their cells are the credits document's (resource 0 of the ending's bundle), 60 each, a
 # glyph's code its place in the order the credits first use them.
 [credits_serif]
-uid = "uid://4oeaq8zsg3ab"
+uid = "uid://0h2tvt2a8mz53"
 template = "font"
-encoding = { uid = "uid://tqqcxn90i84x", path = "res://ui/encoding/credits.node" }
+encoding = { uid = "uid://3cn0bet0e2vdh", path = "res://ui/encoding/credits.node" }
 first = 0
 count = 60
 format = "stf_glyph"
@@ -25,9 +25,9 @@ start = 0
 sha1 = "d56f3164656412c665e21b05f4dbd5b62482202c"
 
 [credits_sans]
-uid = "uid://mx60hjc7a9zu"
+uid = "uid://2kqjm8byn5p0t"
 template = "font"
-encoding = { uid = "uid://tqqcxn90i84x", path = "res://ui/encoding/credits.node" }
+encoding = { uid = "uid://3cn0bet0e2vdh", path = "res://ui/encoding/credits.node" }
 first = 0
 count = 60
 format = "stf_glyph"
@@ -47,9 +47,9 @@ start = 60
 sha1 = "e8e59b10a9c0641dad3f0841993c8f036eeee44e"
 
 [credits_display]
-uid = "uid://vce002bqfcli"
+uid = "uid://3jg7pr1j40ww6"
 template = "font"
-encoding = { uid = "uid://tqqcxn90i84x", path = "res://ui/encoding/credits.node" }
+encoding = { uid = "uid://3cn0bet0e2vdh", path = "res://ui/encoding/credits.node" }
 first = 0
 count = 60
 format = "stf_glyph"
@@ -72,7 +72,7 @@ sha1 = "d9608bf74eba8ce9cc2a67800e63354816d7f38e"
 # the face's cells and wrapping where a cell would pass 254, each face from the row below the last one's, a row that
 # would run onto the next page starting it (the display face's last two). Each space is a cell of its own.
 [credits_atlas]
-uid = "uid://mqx83o2dpgme"
+uid = "uid://2k39ry7ky9nb6"
 template = "font_atlas"
 size = [256, 256]
 pages = 2
@@ -81,9 +81,9 @@ gap = 0
 mode = "generated"
 wrap = 254
 faces = [
-    { font = { uid = "uid://4oeaq8zsg3ab", path = "res://ending/credits_serif.node" }, bias = 0, band = [0, 47] },
-    { font = { uid = "uid://mx60hjc7a9zu", path = "res://ending/credits_sans.node" }, bias = 0, band = [48, 110] },
-    { font = { uid = "uid://vce002bqfcli", path = "res://ending/credits_display.node" }, bias = 0, band = [111, 294] },
+    { font = { uid = "uid://0h2tvt2a8mz53", path = "res://ending/credits_serif.node" }, bias = 0, band = [0, 47] },
+    { font = { uid = "uid://2kqjm8byn5p0t", path = "res://ending/credits_sans.node" }, bias = 0, band = [48, 110] },
+    { font = { uid = "uid://3jg7pr1j40ww6", path = "res://ending/credits_display.node" }, bias = 0, band = [111, 294] },
 ]
 
 [credits_atlas.from.USA]
@@ -100,21 +100,21 @@ pages = [
 
 # The credits' page 1, drawn from the atlas.
 [credits_font_0]
-uid = "uid://binbyhfa0ewz"
+uid = "uid://1a2fvdzp2qgc3"
 template = "font_texture"
-atlas = { uid = "uid://mqx83o2dpgme", path = "res://ending/credits_atlas.node" }
+atlas = { uid = "uid://2k39ry7ky9nb6", path = "res://ending/credits_atlas.node" }
 atlas_page = 0
-page = { slot = { uid = "uid://1t7dq37x7a7u4", path = "res://engine/vram/credits_font.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://7e6pd8q2sr09c", path = "res://engine/vram/credits_font.node" }, at = [0, 0] }
 mode = "indexed_4bpp"
 size = [256, 256]
-palettes.gray = { slot = { uid = "uid://1t7dq37x7a7u4", path = "res://engine/vram/credits_font.node" }, at = [0, 254] }
-palettes.violet = { slot = { uid = "uid://1t7dq37x7a7u4", path = "res://engine/vram/credits_font.node" }, at = [16, 254] }
-palettes.red = { slot = { uid = "uid://1t7dq37x7a7u4", path = "res://engine/vram/credits_font.node" }, at = [32, 254] }
-palettes.magenta = { slot = { uid = "uid://1t7dq37x7a7u4", path = "res://engine/vram/credits_font.node" }, at = [48, 254] }
-palettes.blue = { slot = { uid = "uid://1t7dq37x7a7u4", path = "res://engine/vram/credits_font.node" }, at = [0, 255] }
-palettes.aqua = { slot = { uid = "uid://1t7dq37x7a7u4", path = "res://engine/vram/credits_font.node" }, at = [16, 255] }
-palettes.yellow = { slot = { uid = "uid://1t7dq37x7a7u4", path = "res://engine/vram/credits_font.node" }, at = [32, 255] }
-palettes.light_gray = { slot = { uid = "uid://1t7dq37x7a7u4", path = "res://engine/vram/credits_font.node" }, at = [48, 255] }
+palettes.gray = { slot = { uid = "uid://7e6pd8q2sr09c", path = "res://engine/vram/credits_font.node" }, at = [0, 254] }
+palettes.violet = { slot = { uid = "uid://7e6pd8q2sr09c", path = "res://engine/vram/credits_font.node" }, at = [16, 254] }
+palettes.red = { slot = { uid = "uid://7e6pd8q2sr09c", path = "res://engine/vram/credits_font.node" }, at = [32, 254] }
+palettes.magenta = { slot = { uid = "uid://7e6pd8q2sr09c", path = "res://engine/vram/credits_font.node" }, at = [48, 254] }
+palettes.blue = { slot = { uid = "uid://7e6pd8q2sr09c", path = "res://engine/vram/credits_font.node" }, at = [0, 255] }
+palettes.aqua = { slot = { uid = "uid://7e6pd8q2sr09c", path = "res://engine/vram/credits_font.node" }, at = [16, 255] }
+palettes.yellow = { slot = { uid = "uid://7e6pd8q2sr09c", path = "res://engine/vram/credits_font.node" }, at = [32, 255] }
+palettes.light_gray = { slot = { uid = "uid://7e6pd8q2sr09c", path = "res://engine/vram/credits_font.node" }, at = [48, 255] }
 variants.gray = { palette = "gray" }
 variants.violet = { palette = "violet" }
 variants.red = { palette = "red" }
@@ -127,21 +127,21 @@ variants.light_gray = { palette = "light_gray" }
 
 # The credits' page 2, drawn from the atlas.
 [credits_font_1]
-uid = "uid://j5ynvx2x8i0x"
+uid = "uid://260gzp7xc5sj1"
 template = "font_texture"
-atlas = { uid = "uid://mqx83o2dpgme", path = "res://ending/credits_atlas.node" }
+atlas = { uid = "uid://2k39ry7ky9nb6", path = "res://ending/credits_atlas.node" }
 atlas_page = 1
-page = { slot = { uid = "uid://yjoa5nyt3fs0", path = "res://engine/vram/screen_sheet.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://3y6kh0fa8y9x0", path = "res://engine/vram/screen_sheet.node" }, at = [0, 0] }
 mode = "indexed_4bpp"
 size = [256, 256]
-palettes.gray = { slot = { uid = "uid://1t7dq37x7a7u4", path = "res://engine/vram/credits_font.node" }, at = [0, 254] }
-palettes.violet = { slot = { uid = "uid://1t7dq37x7a7u4", path = "res://engine/vram/credits_font.node" }, at = [16, 254] }
-palettes.red = { slot = { uid = "uid://1t7dq37x7a7u4", path = "res://engine/vram/credits_font.node" }, at = [32, 254] }
-palettes.magenta = { slot = { uid = "uid://1t7dq37x7a7u4", path = "res://engine/vram/credits_font.node" }, at = [48, 254] }
-palettes.blue = { slot = { uid = "uid://1t7dq37x7a7u4", path = "res://engine/vram/credits_font.node" }, at = [0, 255] }
-palettes.aqua = { slot = { uid = "uid://1t7dq37x7a7u4", path = "res://engine/vram/credits_font.node" }, at = [16, 255] }
-palettes.yellow = { slot = { uid = "uid://1t7dq37x7a7u4", path = "res://engine/vram/credits_font.node" }, at = [32, 255] }
-palettes.light_gray = { slot = { uid = "uid://1t7dq37x7a7u4", path = "res://engine/vram/credits_font.node" }, at = [48, 255] }
+palettes.gray = { slot = { uid = "uid://7e6pd8q2sr09c", path = "res://engine/vram/credits_font.node" }, at = [0, 254] }
+palettes.violet = { slot = { uid = "uid://7e6pd8q2sr09c", path = "res://engine/vram/credits_font.node" }, at = [16, 254] }
+palettes.red = { slot = { uid = "uid://7e6pd8q2sr09c", path = "res://engine/vram/credits_font.node" }, at = [32, 254] }
+palettes.magenta = { slot = { uid = "uid://7e6pd8q2sr09c", path = "res://engine/vram/credits_font.node" }, at = [48, 254] }
+palettes.blue = { slot = { uid = "uid://7e6pd8q2sr09c", path = "res://engine/vram/credits_font.node" }, at = [0, 255] }
+palettes.aqua = { slot = { uid = "uid://7e6pd8q2sr09c", path = "res://engine/vram/credits_font.node" }, at = [16, 255] }
+palettes.yellow = { slot = { uid = "uid://7e6pd8q2sr09c", path = "res://engine/vram/credits_font.node" }, at = [32, 255] }
+palettes.light_gray = { slot = { uid = "uid://7e6pd8q2sr09c", path = "res://engine/vram/credits_font.node" }, at = [48, 255] }
 variants.gray = { palette = "gray" }
 variants.violet = { palette = "violet" }
 variants.red = { palette = "red" }
@@ -153,13 +153,13 @@ variants.light_gray = { palette = "light_gray" }
 
 
 [logos]
-uid = "uid://t0wkc20tu0i5"
+uid = "uid://3a14fzghvkerd"
 template = "texture"
-page = { slot = { uid = "uid://qnx1brk2em4b", path = "res://engine/vram/credits_logos.node" }, at = [0, 0] }
+page = { slot = { uid = "uid://31d54raqdntbv", path = "res://engine/vram/credits_logos.node" }, at = [0, 0] }
 mode = "indexed_4bpp"
 size = [248, 80]
-palettes.square = { slot = { uid = "uid://ikv3llus3jwg", path = "res://engine/vram/credits_logo_palettes.node" }, at = [0, 224] }
-palettes.squartz = { slot = { uid = "uid://ikv3llus3jwg", path = "res://engine/vram/credits_logo_palettes.node" }, at = [0, 225] }
+palettes.square = { slot = { uid = "uid://23w0g4r3bbtw0", path = "res://engine/vram/credits_logo_palettes.node" }, at = [0, 224] }
+palettes.squartz = { slot = { uid = "uid://23w0g4r3bbtw0", path = "res://engine/vram/credits_logo_palettes.node" }, at = [0, 225] }
 cells.square = { rect = [5, 1, 243, 38], palette = "square" }
 cells.squartz = { rect = [2, 46, 226, 29], palette = "squartz" }
 

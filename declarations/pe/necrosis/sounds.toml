@@ -2,16 +2,16 @@
 # under the first bank binding it (tools/config/editor/sounds.py).
 
 [level_1]
-uid = "uid://ugpabnrdgeqb"
+uid = "uid://3f9b128sytnwk"
 template = "sound_bank"
 instruments = [
-    { uid = "uid://wx7zyau2owhq", path = "res://pe/necrosis/sounds/level_1_instrument_0.node" },
+    { uid = "uid://3r8sg1k64wn3y", path = "res://pe/necrosis/sounds/level_1_instrument_0.node" },
 ]
 scripts = [
-    { uid = "uid://g3lkj09030a1", path = "res://pe/necrosis/sounds/level_1_script_0.node" },
+    { uid = "uid://1tt4m1kbjha19", path = "res://pe/necrosis/sounds/level_1_script_0.node" },
 ]
 samples = [
-    { uid = "uid://v1y1bqq4eykg", path = "res://pe/necrosis/sounds/level_1_sample_0.node" },
+    { uid = "uid://3heafp2zz6cm0", path = "res://pe/necrosis/sounds/level_1_sample_0.node" },
 ]
 
 [level_1.from.USA]
@@ -19,17 +19,17 @@ at = [{ stage = 0, file = 50110, slot = "sounds" }]
 sha1 = "88483a4b68a5440598c12b4f316e1baac7f352f2"
 
 [level_2]
-uid = "uid://16a92a3u62y9s"
+uid = "uid://4tf7nx328sj00"
 template = "sound_bank"
 instruments = [
-    { uid = "uid://1nm397vpfqpaw", path = "res://pe/necrosis/sounds/level_2_instrument_0.node" },
+    { uid = "uid://6ss1dpe1bj9cr", path = "res://pe/necrosis/sounds/level_2_instrument_0.node" },
 ]
 scripts = [
-    { uid = "uid://38io00km4w39", path = "res://pe/necrosis/sounds/level_2_script_0.node" },
+    { uid = "uid://0btbxzmr2r8bn", path = "res://pe/necrosis/sounds/level_2_script_0.node" },
 ]
 samples = [
-    { uid = "uid://b255q7dhjmy2", path = "res://pe/necrosis/sounds/level_2_sample_0.node" },
-    { uid = "uid://1rp87ixfrt2pu", path = "res://pe/necrosis/sounds/level_2_sample_1.node" },
+    { uid = "uid://18cwrpxj41vza", path = "res://pe/necrosis/sounds/level_2_sample_0.node" },
+    { uid = "uid://78pv3y0351pg2", path = "res://pe/necrosis/sounds/level_2_sample_1.node" },
 ]
 
 [level_2.from.USA]
@@ -37,16 +37,16 @@ at = [{ stage = 0, file = 50111, slot = "sounds" }]
 sha1 = "e58f98969e2b302fe59b9eb42997bd91edba9312"
 
 [level_3]
-uid = "uid://126zqq6e6jwln"
+uid = "uid://4bh1c6rt8zjeb"
 template = "sound_bank"
 instruments = [
-    { uid = "uid://wx7zyau2owhq", path = "res://pe/necrosis/sounds/level_1_instrument_0.node" },
+    { uid = "uid://3r8sg1k64wn3y", path = "res://pe/necrosis/sounds/level_1_instrument_0.node" },
 ]
 scripts = [
-    { uid = "uid://6gtsdjbrfbad", path = "res://pe/necrosis/sounds/level_3_script_0.node" },
+    { uid = "uid://0qm231g9rpqf5", path = "res://pe/necrosis/sounds/level_3_script_0.node" },
 ]
 samples = [
-    { uid = "uid://v1y1bqq4eykg", path = "res://pe/necrosis/sounds/level_1_sample_0.node" },
+    { uid = "uid://3heafp2zz6cm0", path = "res://pe/necrosis/sounds/level_1_sample_0.node" },
 ]
 
 [level_3.from.USA]
@@ -54,43 +54,43 @@ at = [{ stage = 0, file = 50112, slot = "sounds" }]
 sha1 = "89cbf04cd68324045489345f50051d0534713cff"
 
 [level_1_script_0]
-uid = "uid://g3lkj09030a1"
+uid = "uid://1tt4m1kbjha19"
 template = "sound_script"
 instruments = [
-    { uid = "uid://wx7zyau2owhq", path = "res://pe/necrosis/sounds/level_1_instrument_0.node" },
+    { uid = "uid://3r8sg1k64wn3y", path = "res://pe/necrosis/sounds/level_1_instrument_0.node" },
 ]
 
 [level_2_script_0]
-uid = "uid://38io00km4w39"
+uid = "uid://0btbxzmr2r8bn"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1nm397vpfqpaw", path = "res://pe/necrosis/sounds/level_2_instrument_0.node" },
+    { uid = "uid://6ss1dpe1bj9cr", path = "res://pe/necrosis/sounds/level_2_instrument_0.node" },
 ]
 
 [level_3_script_0]
-uid = "uid://6gtsdjbrfbad"
+uid = "uid://0qm231g9rpqf5"
 template = "sound_script"
 instruments = [
-    { uid = "uid://wx7zyau2owhq", path = "res://pe/necrosis/sounds/level_1_instrument_0.node" },
+    { uid = "uid://3r8sg1k64wn3y", path = "res://pe/necrosis/sounds/level_1_instrument_0.node" },
 ]
 
 [level_1_instrument_0]
-uid = "uid://wx7zyau2owhq"
+uid = "uid://3r8sg1k64wn3y"
 template = "instrument"
 samples = [
-    { uid = "uid://v1y1bqq4eykg", path = "res://pe/necrosis/sounds/level_1_sample_0.node" },
+    { uid = "uid://3heafp2zz6cm0", path = "res://pe/necrosis/sounds/level_1_sample_0.node" },
 ]
 
 [level_2_instrument_0]
-uid = "uid://1nm397vpfqpaw"
+uid = "uid://6ss1dpe1bj9cr"
 template = "instrument"
 samples = [
-    { uid = "uid://b255q7dhjmy2", path = "res://pe/necrosis/sounds/level_2_sample_0.node" },
-    { uid = "uid://1rp87ixfrt2pu", path = "res://pe/necrosis/sounds/level_2_sample_1.node" },
+    { uid = "uid://18cwrpxj41vza", path = "res://pe/necrosis/sounds/level_2_sample_0.node" },
+    { uid = "uid://78pv3y0351pg2", path = "res://pe/necrosis/sounds/level_2_sample_1.node" },
 ]
 
 [level_1_sample_0]
-uid = "uid://v1y1bqq4eykg"
+uid = "uid://3heafp2zz6cm0"
 template = "sound"
 rate = 22050
 mode = "high"
@@ -103,7 +103,7 @@ source = "sound.wav"
 sha1 = "832a327c95f57ff433e53a189699edcf44ccf4fe"
 
 [level_2_sample_0]
-uid = "uid://b255q7dhjmy2"
+uid = "uid://18cwrpxj41vza"
 template = "sound"
 rate = 22050
 
@@ -115,7 +115,7 @@ source = "sound.wav"
 sha1 = "d7eedab3c037068d0ca9f950722d27f01b9046ab"
 
 [level_2_sample_1]
-uid = "uid://1rp87ixfrt2pu"
+uid = "uid://78pv3y0351pg2"
 template = "sound"
 rate = 11025
 

@@ -2,10 +2,10 @@
 
 # The UI font's page: the atlas's (below), which the faces make; extraction reads it there.
 [texture]
-uid = "uid://1lszyuxlyyz77"
+uid = "uid://6k5ngag9pmk5k"
 template = "font_texture"
-atlas = { uid = "uid://1nqpk8onk6hlb", path = "res://ui/font/atlas.node" }
-page = { slot = { uid = "uid://1woctxwwnoy2p", path = "res://engine/vram/ui_font.node" }, at = [0, 0] }
+atlas = { uid = "uid://6t81f3h1vtvmf", path = "res://ui/font/atlas.node" }
+page = { slot = { uid = "uid://7twh3w5nchyc1", path = "res://engine/vram/ui_font.node" }, at = [0, 0] }
 mode = "indexed_4bpp"
 size = [256, 256]
 palettes.fill = { executable = "ui/font/glyph_palettes" }
@@ -14,9 +14,9 @@ variants.translucent_outline = { palette = "fill" }
 variants.opaque_outline = { palette = "fill" }
 
 [medium]
-uid = "uid://1trik7y1sdfg9"
+uid = "uid://7g82n63173bvs"
 template = "font"
-encoding = { uid = "uid://tmob68t9j6a5", path = "res://ui/encoding/ui.node" }
+encoding = { uid = "uid://3c7ts5s473rwd", path = "res://ui/encoding/ui.node" }
 first = 0x20
 count = 224
 kerning = 2
@@ -32,9 +32,9 @@ address = 0x8005EFB0
 sha1 = "23a9089e7290ebbe9a9b9127862c8b8b36622f25"
 
 [large]
-uid = "uid://cmo8xsrsj0ff"
+uid = "uid://1e4f2agbqww7b"
 template = "font"
-encoding = { uid = "uid://tmob68t9j6a5", path = "res://ui/encoding/ui.node" }
+encoding = { uid = "uid://3c7ts5s473rwd", path = "res://ui/encoding/ui.node" }
 first = 0x20
 count = 224
 kerning = 2
@@ -50,9 +50,9 @@ address = 0x8005FA30
 sha1 = "968713a4c4410e4e1a3148623dda5e10e63ce127"
 
 [small]
-uid = "uid://hwngnup2vy2m"
+uid = "uid://21dcghsnmq91y"
 template = "font"
-encoding = { uid = "uid://tmob68t9j6a5", path = "res://ui/encoding/ui.node" }
+encoding = { uid = "uid://3c7ts5s473rwd", path = "res://ui/encoding/ui.node" }
 first = 0x20
 count = 91
 kerning = 1
@@ -69,16 +69,16 @@ sha1 = "ba753c05a5b39e019d9d071a1f52290ea0a3c589"
 # The page the three UI faces are drawn from, and their tables: each face's rows of the page (its band), which its V bias
 # reaches; a band's background index 5, the rows of none 0; a glyph without art (the space) draws the 1 x 1 cell at 0, 0.
 [atlas]
-uid = "uid://1nqpk8onk6hlb"
+uid = "uid://6t81f3h1vtvmf"
 template = "font_atlas"
 size = [256, 256]
 background = 5
 gap = 0
 blank = [0, 0]
 faces = [
-    { font = { uid = "uid://1trik7y1sdfg9", path = "res://ui/font/medium.node" }, bias = 38, band = [38, 125] },
-    { font = { uid = "uid://cmo8xsrsj0ff", path = "res://ui/font/large.node" }, bias = -128, band = [128, 255] },
-    { font = { uid = "uid://hwngnup2vy2m", path = "res://ui/font/small.node" }, bias = 0, band = [0, 32] },
+    { font = { uid = "uid://7g82n63173bvs", path = "res://ui/font/medium.node" }, bias = 38, band = [38, 125] },
+    { font = { uid = "uid://1e4f2agbqww7b", path = "res://ui/font/large.node" }, bias = -128, band = [128, 255] },
+    { font = { uid = "uid://21dcghsnmq91y", path = "res://ui/font/small.node" }, bias = 0, band = [0, 32] },
 ]
 
 [atlas.from.USA]

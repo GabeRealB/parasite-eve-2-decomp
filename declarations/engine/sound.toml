@@ -4,7 +4,7 @@
 # its 32 registers (`_spu_rev_param[3]`, past its mask) and the word saying where its work area starts
 # (`_spu_rev_startaddr[3]`).
 [reverb]
-uid = "uid://14c5y76lfuqrh"
+uid = "uid://4kbmpbjkeksfx"
 template = "reverb"
 
 [reverb.from.USA]

@@ -2,19 +2,19 @@
 # under the first bank binding it (tools/config/editor/sounds.py).
 
 [level_1]
-uid = "uid://1nu2gmbhuie9e"
+uid = "uid://6tjyec1csm2nj"
 template = "sound_bank"
 instruments = [
-    { uid = "uid://tgx51gmjq7ts", path = "res://pe/combustion/sounds/level_1_instrument_0.node" },
-    { uid = "uid://c0njqbo3pu5j", path = "res://pe/combustion/sounds/level_1_instrument_1.node" },
+    { uid = "uid://3bn4s7083qx90", path = "res://pe/combustion/sounds/level_1_instrument_0.node" },
+    { uid = "uid://1bwyy033vbnz7", path = "res://pe/combustion/sounds/level_1_instrument_1.node" },
 ]
 scripts = [
-    { uid = "uid://6nb8jzy8ss2a", path = "res://pe/combustion/sounds/level_1_script_0.node" },
-    { uid = "uid://12vvolh2wrxcr", path = "res://pe/combustion/sounds/level_1_script_1.node" },
+    { uid = "uid://0r93ybhdrtf8j", path = "res://pe/combustion/sounds/level_1_script_0.node" },
+    { uid = "uid://4e1vgp2t4s6cv", path = "res://pe/combustion/sounds/level_1_script_1.node" },
 ]
 samples = [
-    { uid = "uid://py1wahbk60md", path = "res://pe/combustion/sounds/level_1_sample_0.node" },
-    { uid = "uid://1n44mij340g52", path = "res://pe/combustion/sounds/level_1_sample_1.node" },
+    { uid = "uid://2ys5d06ctry55", path = "res://pe/combustion/sounds/level_1_sample_0.node" },
+    { uid = "uid://6qypxj00jpwdp", path = "res://pe/combustion/sounds/level_1_sample_1.node" },
 ]
 
 [level_1.from.USA]
@@ -22,19 +22,19 @@ at = [{ stage = 0, file = 50104, slot = "sounds" }]
 sha1 = "918e8348f4824975a3c0145f85fd3b6ed9f0c6ff"
 
 [level_2]
-uid = "uid://q60kyhorsr9l"
+uid = "uid://2zk0xkmd70s09"
 template = "sound_bank"
 instruments = [
-    { uid = "uid://1dhy75ynhv670", path = "res://pe/combustion/sounds/level_2_instrument_0.node" },
-    { uid = "uid://odft8sew564w", path = "res://pe/combustion/sounds/level_2_instrument_1.node" },
+    { uid = "uid://5mtj14hc49zgw", path = "res://pe/combustion/sounds/level_2_instrument_0.node" },
+    { uid = "uid://2s1aepq4cv1jg", path = "res://pe/combustion/sounds/level_2_instrument_1.node" },
 ]
 scripts = [
-    { uid = "uid://12m7zyjfhp3ut", path = "res://pe/combustion/sounds/level_2_script_0.node" },
-    { uid = "uid://e25fy64ya0a2", path = "res://pe/combustion/sounds/level_2_script_1.node" },
+    { uid = "uid://4d2fxp9cmdq65", path = "res://pe/combustion/sounds/level_2_script_0.node" },
+    { uid = "uid://1kbmanctznwfa", path = "res://pe/combustion/sounds/level_2_script_1.node" },
 ]
 samples = [
-    { uid = "uid://1d4z2umde3zuj", path = "res://pe/combustion/sounds/level_2_sample_0.node" },
-    { uid = "uid://18boednapsa0", path = "res://pe/combustion/sounds/level_2_sample_1.node" },
+    { uid = "uid://5kgdp37pthphv", path = "res://pe/combustion/sounds/level_2_sample_0.node" },
+    { uid = "uid://04fxxyd83dcb8", path = "res://pe/combustion/sounds/level_2_sample_1.node" },
 ]
 
 [level_2.from.USA]
@@ -42,19 +42,19 @@ at = [{ stage = 0, file = 50105, slot = "sounds" }]
 sha1 = "25c3f1272ed299740781dbb51e052f24cce0c66e"
 
 [level_3]
-uid = "uid://ldnmb714u6br"
+uid = "uid://2e3a84fhbxmw7"
 template = "sound_bank"
 instruments = [
-    { uid = "uid://1dhy75ynhv670", path = "res://pe/combustion/sounds/level_2_instrument_0.node" },
-    { uid = "uid://odft8sew564w", path = "res://pe/combustion/sounds/level_2_instrument_1.node" },
+    { uid = "uid://5mtj14hc49zgw", path = "res://pe/combustion/sounds/level_2_instrument_0.node" },
+    { uid = "uid://2s1aepq4cv1jg", path = "res://pe/combustion/sounds/level_2_instrument_1.node" },
 ]
 scripts = [
-    { uid = "uid://1x5yqid7kn8z0", path = "res://pe/combustion/sounds/level_3_script_0.node" },
-    { uid = "uid://gx1pjh1c1p3e", path = "res://pe/combustion/sounds/level_3_script_1.node" },
+    { uid = "uid://7wnpwh9ts3v9c", path = "res://pe/combustion/sounds/level_3_script_0.node" },
+    { uid = "uid://1xsrq7zb8pdaa", path = "res://pe/combustion/sounds/level_3_script_1.node" },
 ]
 samples = [
-    { uid = "uid://1d4z2umde3zuj", path = "res://pe/combustion/sounds/level_2_sample_0.node" },
-    { uid = "uid://18boednapsa0", path = "res://pe/combustion/sounds/level_2_sample_1.node" },
+    { uid = "uid://5kgdp37pthphv", path = "res://pe/combustion/sounds/level_2_sample_0.node" },
+    { uid = "uid://04fxxyd83dcb8", path = "res://pe/combustion/sounds/level_2_sample_1.node" },
 ]
 
 [level_3.from.USA]
@@ -62,80 +62,80 @@ at = [{ stage = 0, file = 50106, slot = "sounds" }]
 sha1 = "cffae3f2147b46644cd6d0eabb63a4754223832d"
 
 [level_1_script_0]
-uid = "uid://6nb8jzy8ss2a"
+uid = "uid://0r93ybhdrtf8j"
 template = "sound_script"
 instruments = [
-    { uid = "uid://tgx51gmjq7ts", path = "res://pe/combustion/sounds/level_1_instrument_0.node" },
+    { uid = "uid://3bn4s7083qx90", path = "res://pe/combustion/sounds/level_1_instrument_0.node" },
 ]
 
 [level_1_script_1]
-uid = "uid://12vvolh2wrxcr"
+uid = "uid://4e1vgp2t4s6cv"
 template = "sound_script"
 instruments = [
-    { uid = "uid://tgx51gmjq7ts", path = "res://pe/combustion/sounds/level_1_instrument_0.node" },
-    { uid = "uid://c0njqbo3pu5j", path = "res://pe/combustion/sounds/level_1_instrument_1.node" },
+    { uid = "uid://3bn4s7083qx90", path = "res://pe/combustion/sounds/level_1_instrument_0.node" },
+    { uid = "uid://1bwyy033vbnz7", path = "res://pe/combustion/sounds/level_1_instrument_1.node" },
 ]
 
 [level_2_script_0]
-uid = "uid://12m7zyjfhp3ut"
+uid = "uid://4d2fxp9cmdq65"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1dhy75ynhv670", path = "res://pe/combustion/sounds/level_2_instrument_0.node" },
+    { uid = "uid://5mtj14hc49zgw", path = "res://pe/combustion/sounds/level_2_instrument_0.node" },
 ]
 
 [level_2_script_1]
-uid = "uid://e25fy64ya0a2"
+uid = "uid://1kbmanctznwfa"
 template = "sound_script"
 instruments = [
-    { uid = "uid://odft8sew564w", path = "res://pe/combustion/sounds/level_2_instrument_1.node" },
-    { uid = "uid://1dhy75ynhv670", path = "res://pe/combustion/sounds/level_2_instrument_0.node" },
+    { uid = "uid://2s1aepq4cv1jg", path = "res://pe/combustion/sounds/level_2_instrument_1.node" },
+    { uid = "uid://5mtj14hc49zgw", path = "res://pe/combustion/sounds/level_2_instrument_0.node" },
 ]
 
 [level_3_script_0]
-uid = "uid://1x5yqid7kn8z0"
+uid = "uid://7wnpwh9ts3v9c"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1dhy75ynhv670", path = "res://pe/combustion/sounds/level_2_instrument_0.node" },
+    { uid = "uid://5mtj14hc49zgw", path = "res://pe/combustion/sounds/level_2_instrument_0.node" },
 ]
 
 [level_3_script_1]
-uid = "uid://gx1pjh1c1p3e"
+uid = "uid://1xsrq7zb8pdaa"
 template = "sound_script"
 instruments = [
-    { uid = "uid://1dhy75ynhv670", path = "res://pe/combustion/sounds/level_2_instrument_0.node" },
-    { uid = "uid://odft8sew564w", path = "res://pe/combustion/sounds/level_2_instrument_1.node" },
+    { uid = "uid://5mtj14hc49zgw", path = "res://pe/combustion/sounds/level_2_instrument_0.node" },
+    { uid = "uid://2s1aepq4cv1jg", path = "res://pe/combustion/sounds/level_2_instrument_1.node" },
 ]
 
 [level_1_instrument_0]
-uid = "uid://tgx51gmjq7ts"
+uid = "uid://3bn4s7083qx90"
 template = "instrument"
 samples = [
-    { uid = "uid://py1wahbk60md", path = "res://pe/combustion/sounds/level_1_sample_0.node" },
+    { uid = "uid://2ys5d06ctry55", path = "res://pe/combustion/sounds/level_1_sample_0.node" },
 ]
 
 [level_1_instrument_1]
-uid = "uid://c0njqbo3pu5j"
+uid = "uid://1bwyy033vbnz7"
 template = "instrument"
 samples = [
-    { uid = "uid://1n44mij340g52", path = "res://pe/combustion/sounds/level_1_sample_1.node" },
+    { uid = "uid://6qypxj00jpwdp", path = "res://pe/combustion/sounds/level_1_sample_1.node" },
 ]
 
 [level_2_instrument_0]
-uid = "uid://1dhy75ynhv670"
+uid = "uid://5mtj14hc49zgw"
 template = "instrument"
 samples = [
-    { uid = "uid://1d4z2umde3zuj", path = "res://pe/combustion/sounds/level_2_sample_0.node" },
+    { uid = "uid://5kgdp37pthphv", path = "res://pe/combustion/sounds/level_2_sample_0.node" },
 ]
 
 [level_2_instrument_1]
-uid = "uid://odft8sew564w"
+uid = "uid://2s1aepq4cv1jg"
 template = "instrument"
 samples = [
-    { uid = "uid://18boednapsa0", path = "res://pe/combustion/sounds/level_2_sample_1.node" },
+    { uid = "uid://04fxxyd83dcb8", path = "res://pe/combustion/sounds/level_2_sample_1.node" },
 ]
 
 [level_1_sample_0]
-uid = "uid://py1wahbk60md"
+uid = "uid://2ys5d06ctry55"
 template = "sound"
 rate = 22050
 mode = "high"
@@ -148,7 +148,7 @@ source = "sound.wav"
 sha1 = "2f4de092098bb87766288d6c0c993939a9ffd89c"
 
 [level_1_sample_1]
-uid = "uid://1n44mij340g52"
+uid = "uid://6qypxj00jpwdp"
 template = "sound"
 rate = 22050
 
@@ -160,7 +160,7 @@ source = "sound.wav"
 sha1 = "0b85ea306735ec8808980ccab3423e42d08b7909"
 
 [level_2_sample_0]
-uid = "uid://1d4z2umde3zuj"
+uid = "uid://5kgdp37pthphv"
 template = "sound"
 rate = 22050
 mode = "low"
@@ -173,7 +173,7 @@ source = "sound.wav"
 sha1 = "cac6abf76bef2dc871a939a90e81e21a387ee861"
 
 [level_2_sample_1]
-uid = "uid://18boednapsa0"
+uid = "uid://04fxxyd83dcb8"
 template = "sound"
 rate = 11025
 mode = "high"

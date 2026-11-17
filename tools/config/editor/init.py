@@ -18,7 +18,6 @@ assets - a folder's uid is the layer's own, not compared.
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 import sys
 import tomllib
@@ -28,6 +27,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent))   # tools/config: declarations
 import build  # noqa: E402
+import uids  # noqa: E402
 import declarations as declared  # noqa: E402
 import nodes  # noqa: E402
 import plan as plans  # noqa: E402
@@ -37,24 +37,13 @@ NODE = ".node"
 HEADER = "# A node, written by extraction."
 LAYOUT_HEADER = "# A node, written by extraction: the layout and its slots."
 CHANGESET = "# A layer's changeset: what it creates, and what it does to the layers below."
-DIGITS = "0123456789abcdefghijklmnopqrstuvwxyz"
-
-
-def uid_text(n: int) -> str:
-    out = ""
-    while True:
-        out = DIGITS[n % 36] + out
-        n //= 36
-        if n == 0:
-            return "uid://" + out
 
 
 def derived_uid(path: str, taken: set[str]) -> str:
     """A folder's uid, the same for the same path: 63 bits of a hash of it, drawn again where held."""
     salt = 0
     while True:
-        digest = hashlib.sha1(f"folder:{path}:{salt}".encode()).digest()
-        uid = uid_text(int.from_bytes(digest[:8], "big") >> 1)
+        uid = uids.hashed(f"folder:{path}:{salt}")
         if uid not in taken:
             return uid
         salt += 1
