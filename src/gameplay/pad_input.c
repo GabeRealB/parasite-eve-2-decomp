@@ -590,16 +590,36 @@ void padInputResetSuppression(void)
 }
 
 #ifdef PC_PORT
-/* The PC port's Discord presence (the host's discord.rs): where the player
- * is (stage 0 before a game has started) and their EXP and BP. The host
- * reads it from its own thread now and then; a torn read only shows for a
- * few seconds. */
-void pc_presence_state(s32* stage, s32* area, s32* exp, s32* bp)
+/* The PC port's Discord presence (the host's discord.rs Snapshot, field for
+ * field): where the player is, their EXP, BP, HP and MP, the game mode and
+ * how many times the game was cleared. All zero (stage 0) outside play: at
+ * the title, in a demo or before a game has started. The host calls it on
+ * the game thread each pad frame; its Discord thread only reads the copy. */
+typedef struct {
+    s32 stage, area, exp, bp;
+    s32 hp, maxHp, mp, maxMp;
+    s32 mode, clears;
+} PcPresence;
+
+void pc_presence_snapshot(PcPresence* out)
 {
-    *stage = gGameSession->location.stage;
-    *area  = gGameSession->location.area;
-    *exp   = gPlayerStatus.exp;
-    *bp    = gPlayerStatus.bp;
+    const McSaveData* save = &gMcSaveData[MEMORY_CARD_SAVE_LIVE];
+
+    if (gGameSession == NULL || gDisplayState.gameMode != DISPLAY_GAME_ACTIVE || !gDisplayState.gameRunning ||
+        gDisplayState.demoScene != DISPLAY_DEMO_NONE) {
+        *out = (PcPresence){ 0 };
+        return;
+    }
+    out->stage  = gGameSession->location.stage;
+    out->area   = gGameSession->location.area;
+    out->exp    = gPlayerStatus.exp;
+    out->bp     = gPlayerStatus.bp;
+    out->hp     = gPlayerStatus.hp;
+    out->maxHp  = gPlayerStatus.hpMax;
+    out->mp     = gPlayerStatus.mp;
+    out->maxMp  = gPlayerStatus.mpMax;
+    out->mode   = save->state.gameMode;
+    out->clears = save->state.clearCount;
 }
 #endif
 
